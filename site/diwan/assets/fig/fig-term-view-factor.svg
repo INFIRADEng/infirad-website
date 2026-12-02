@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="322" viewBox="0 0 760 322" role="img" aria-labelledby="t">
+<title id="t">مصير إشعاع سطح يرى سطحًا آخر بزاوية 90°</title>
+<rect width="760" height="322" fill="#ffffff"/>
+<g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
+<text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">مصير إشعاع سطح يرى سطحًا آخر بزاوية 90°</text>
+<rect x="80" y="140" width="600" height="50" fill="#c2410c" fill-opacity="0.14" stroke="#c2410c" stroke-opacity="0.45"/>
+<text x="664" y="169" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="start">يصيب السطح المقابل F₁₂</text>
+<text x="96" y="169" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start" direction="ltr">⁨0.293 نسبة⁩</text>
+<rect x="80" y="196" width="600" height="50" fill="#0e7490" fill-opacity="0.14" stroke="#0e7490" stroke-opacity="0.45"/>
+<text x="664" y="225" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="start">يخرج إلى المحيط F₁₃</text>
+<text x="96" y="225" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start" direction="ltr">⁨0.707 نسبة⁩</text>
+<text x="380" y="296" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">سطحان مستويان بعرض 1 م لكل منهما، عمق لا نهائي، أسطح منتشرة؛ ΣF = 1.000</text>
+</g></svg>
