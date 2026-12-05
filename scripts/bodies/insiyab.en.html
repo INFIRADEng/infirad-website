@@ -1,0 +1,157 @@
+  <section class="section page-body" aria-labelledby="offer-title">
+    <div class="wrap">
+      <div class="svc-panel">
+          <div class="panel-head">
+            <h2 id="offer-title">Four questions, one measured answer.</h2>
+            <p>This is not a good-looking picture of a road network. It is a numeric answer to the question that precedes a decision: what happens if we do this, what does it cost in time across the network, and is there a cheaper alternative? Every case is measured against a clear baseline carrying the same demand, so comparison becomes possible rather than a matter of opinion.</p>
+          </div>
+          <div>
+            <h4>What we do</h4>
+            <div class="items">
+              <div><b>Diagnose the bottleneck</b><span>Where delay actually sits, how many edges carry it, and whether the cause is capacity, demand or movement management.</span></div>
+              <div><b>Test closures and detours</b><span>What moves into the surrounding streets, how much, and which alternative actually works rather than relocating the queue.</span></div>
+              <div><b>Urban development impact</b><span>What a new development adds to an existing network: vehicle inflow, its distribution, and saturation points.</span></div>
+              <div><b>Prioritise interventions</b><span>Which improvement deserves the money first — a junction, a lane, a signal, a U-turn — and which changes nothing measurable.</span></div>
+            </div>
+          </div>
+          <div>
+            <h4>What you receive</h4>
+            <ul class="ticks">
+              <li>A numbered, updatable network — not an illustration</li>
+              <li>A baseline calibrated to a documented field measurement</li>
+              <li>Alternatives compared on the same metric, with run-to-run variation</li>
+              <li>A decision memo: the network effect, where it concentrates, and the limits of inference</li>
+            </ul>
+          </div>
+          <p class="panel-note">The project is built on a real corridor in Riyadh: <a href="https://alhuwaidias-arch.github.io/insiyab-demo/#v=map">Anas Bin Malik Road and its surroundings</a>, from a field measurement taken on <span class="num">14/11/2026</span>.</p>
+          <div class="panel-foot">
+            <p><b>Starting point:</b> one corridor, junction or development — and one decision question.</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://wa.me/966557748982?text=Hello%20INFIRAD%2C%20I%20would%20like%20to%20try%20INSYAB%20on%20a%20corridor%20of%20mine.">Message us on WhatsApp</a>
+              <a class="btn btn-ghost" href="https://alhuwaidias-arch.github.io/insiyab-demo/#v=service">Open the demo</a>
+            </div>
+          </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section page-body" aria-labelledby="case-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="label">The case on show</span>
+          <h2 id="case-title">Anas Bin Malik Road: one decision, four alternatives, one measured difference</h2>
+        </div>
+        <p>The authority wants to close the junction of Anas Bin Malik Road with Prince Turki Al-Awwal Road for development works. The question: where does the delay go, and is there a cheaper alternative? Each case was run three to five times with different seeds, and every vehicle's travel time was paired with its own baseline trip — the comparison is per vehicle, not an overall average.</p>
+      </div>
+      <div class="works">
+        <article class="work">
+          <h3>Baseline</h3>
+          <p>The road open with no works, demand as it is in the peak window: <span class="num">6,946</span> trips on the corridor's network (<span class="num">1,603</span> edges).</p>
+          <p class="figure"><strong class="num">26.3</strong><span>minutes — travel time</span></p>
+        </article>
+        <article class="work">
+          <h3>Full closure</h3>
+          <p>Closing the junction outright: travel time rises and the delay spreads into the surrounding streets, most of it on Turki Al-Awwal and Anas Bin Malik.</p>
+          <p class="figure"><strong class="num">38.4</strong><span>minutes — (+12.1)</span></p>
+        </article>
+        <article class="work">
+          <h3>Narrowing instead of closing</h3>
+          <p>Two lanes per direction instead of four across the works section: the network barely registers it — <span class="num">+0.6</span> minutes, smaller than the run-to-run variation itself (<span class="num">±2.5</span>).</p>
+          <p class="figure"><strong class="num">26.8</strong><span>minutes — against 38.4 closed</span></p>
+        </article>
+      </div>
+      <div class="table-scroll" style="margin-block-start:32px">
+        <table class="models">
+          <caption class="label" style="text-align:start;padding:16px 20px 0">Alternatives on the same metric — forced-transfer threshold <span class="num">600</span> s, baseline open</caption>
+          <thead>
+            <tr><th scope="col">Metric</th><th scope="col">Baseline</th><th scope="col">Full closure</th><th scope="col">Narrowed (2 lanes)</th><th scope="col">Detour</th><th scope="col">Forced U-turn</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Travel time (min)</th><td class="num">26.3</td><td class="num">38.4</td><td class="num">26.8</td><td class="num">38.6</td><td class="num">41.6</td></tr>
+            <tr><th scope="row">Difference vs baseline</th><td>—</td><td class="num">+12.1</td><td class="num">+0.6</td><td class="num">+12.3</td><td class="num">+15.3</td></tr>
+            <tr><th scope="row">Run-to-run variation</th><td class="num">±2.8</td><td class="num">±1.0</td><td class="num">±2.5</td><td class="num">±1.1</td><td class="num">±0.3</td></tr>
+            <tr><th scope="row">Runs per case</th><td class="num">5</td><td class="num">5</td><td class="num">5</td><td class="num">3</td><td class="num">3</td></tr>
+            <tr><th scope="row">Affected edges</th><td>—</td><td class="num">68 of 1,603</td><td class="num">48 of 1,603</td><td class="num">85 of 1,603</td><td>—</td></tr>
+            <tr><th scope="row">Delay concentration</th><td>—</td><td class="num">64% on three streets</td><td class="num">84% on three streets</td><td class="num">54% on three streets</td><td>—</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="link-note">Every figure in this table comes from saved simulation runs (<span class="lang" lang="en">runs/results.csv</span>) and is shown in the <a href="https://alhuwaidias-arch.github.io/insiyab-demo/#v=solutions">demo</a> from the same file. Delay is not priced in riyals here, and no financial decision is drawn from it: the metric is engineering — minutes and hours across the network.</p>
+    </div>
+  </section>
+
+  <section class="section on-navy" aria-labelledby="verdict-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="label">The verdict the table carries</span>
+          <h2 id="verdict-title">Delay does not disappear. It moves.</h2>
+        </div>
+        <p>Closure adds about twelve minutes to travel time, most of it on three streets; the detour does not remove that delay — it relocates it. Narrowing the works section reads as an effect smaller than the run-to-run variation itself, so no effect is claimed. That is the service: turning the argument from "which fix is better" into "which alternative was measured, and where its effect lands".</p>
+      </div>
+      <p class="independence">A road decision is not a matter of opinion. It is a measurement: a baseline, an alternative, and one metric to judge by.</p>
+    </div>
+  </section>
+
+  <section class="section page-body" aria-labelledby="how-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="label">How a study runs</span>
+          <h2 id="how-title">From one question to a documented decision</h2>
+        </div>
+        <p>Four steps, each delivered before the next. No simulation starts before the question is settled, and no figure is delivered without an open baseline to measure against.</p>
+      </div>
+      <ol class="steps">
+        <li><span class="label">01</span><h5>Define the question</h5><p>One decision to be taken, and one metric to judge it by: travel time, network delay, or affected edges.</p></li>
+        <li><span class="label">02</span><h5>Data</h5><p>A field measurement of the corridor, or count data from the authority, or both — with gaps and what is not yet measured documented.</p></li>
+        <li><span class="label">03</span><h5>Network and calibration</h5><p>The network is built and the demand calibrated until the baseline matches observed behaviour — not before.</p></li>
+        <li><span class="label">04</span><h5>Alternatives and the decision</h5><p>Each alternative is run several times with different seeds, compared on the same metric, and reported with where the delay moves and the limits of inference.</p></li>
+      </ol>
+      <div class="proof">
+        <strong>The field measurement in this case</strong>
+        <span>A run along the corridor east to west with an in-vehicle logger recording position and speed every second, matched onto the simulation network; gaps in the log are cut, never joined by a straight line. This run is not a random sample of Riyadh, and it is not generalised to a whole city.</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="data-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="label">Data</span>
+          <h2 id="data-title">What "live data" means here</h2>
+        </div>
+        <p>Modelling on real data, not on assumptions. And we state which data level each study rests on, because the difference between a field measurement and a live count is a difference in the strength of the conclusion.</p>
+      </div>
+      <ul class="traits">
+        <li>Base: field measurement<span>A logged run of the corridor, or counts from the authority, on which the network is calibrated. This is what the case on show rests on.</span></li>
+        <li>Stronger: periodic count feed<span>Count data from the authority's systems (detectors, signals, cameras) updated periodically, so calibration is repeated and the model stays valid for the next decision.</span></li>
+        <li>Further: live link<span>Reading instantaneous demand from the authority's interface and re-running the scenario on it. The structure accepts it; it needs a data agreement, not a rebuild.</span></li>
+      </ul>
+      <p class="link-note">What we do not claim: we do not call a network "live" without a source feeding it. Every figure is tied to its file and source, and a figure without a source is not shown.</p>
+    </div>
+  </section>
+
+  <section class="section page-body" aria-labelledby="limits-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="label">Service limits</span>
+          <h2 id="limits-title">What INSYAB does not do</h2>
+        </div>
+        <p>Limits are part of the deliverable, not a footnote to it: whoever knows what the model does not measure can trust what it does.</p>
+      </div>
+      <ul class="ticks">
+        <li>It does not issue a traffic decision or a regulatory approval — it produces the evidence a decision is built on.</li>
+        <li>One corridor is not generalised to a whole city; every expansion needs its own network and calibration.</li>
+        <li>Delay is not converted into riyals without an accepted value-of-time model from the authority.</li>
+        <li>No figure is given without an open baseline to measure against, and no difference smaller than run-to-run variation is announced as an effect.</li>
+      </ul>
+      <div class="actions" style="margin-block-start:32px">
+        <a class="btn btn-primary" href="https://alhuwaidias-arch.github.io/insiyab-demo/#v=service">See the full case in the demo</a>
+        <a class="btn btn-ghost" href="/en/#contact">Contact INFIRAD</a>
+      </div>
+    </div>
+  </section>
