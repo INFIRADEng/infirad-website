@@ -150,26 +150,27 @@ PAGES = {
     "traffic": {
         "kind": "project",
         "related": "simulation",
-        "figure": {"src": "/assets/illustration-road-network.svg", "side": "start",
-                   "ar": "رسم توضيحي: شبكة طرق بتقاطعات ودوّار",
-                   "en": "Illustration: a road network with junctions and a roundabout"},
+        "questions": True,
+        "body_file": {"ar": "scripts/bodies/insiyab.ar.html", "en": "scripts/bodies/insiyab.en.html"},
         "ar": {
             "slug": "projects/insiyab/",
             "card": "انسياب",
             "related_text": "خدمة المحاكاة",
             "crumb": "انسياب",
-            "title": "انسياب: محاكاة مرورية لاختبار القرارات قبل التنفيذ | انفراد",
-            "h1": "انسياب: محاكاة مرورية لاختبار القرارات قبل التنفيذ",
-            "description": "انسياب مشروع من انفراد ينمذج الشبكة المرورية ويعايرها على السلوك المرصود، ثم يحاكي التعديل المقترح ويقيس أثره ويقارن البدائل قبل التنفيذ.",
+            "title": "انسياب: محاكاة قرارات الطرق على بيانات مقيسة | انفراد",
+            "h1": "انسياب: محاكاة قرارات الطرق على بيانات مقيسة",
+            "lead": "إغلاق مقطع، تحويل مسار، إشارة جديدة، تطوير عمراني على شارع مزدحم — قرارات تُتَّخذ اليوم على تقدير. انسياب ينمذج شبكة الطرق، ويعايرها على قياس ميداني حقيقي، ثم يحاكي القرار ويقيس أثره على الشبكة كاملة، ويقارن البدائل بالمقياس نفسه.",
+            "description": "انسياب من انفراد يحوّل قرار الطريق إلى مقارنة مقيسة: تُنمذج شبكة الممر وتُعاير على قياس ميداني، ثم تُختبر الإغلاقات والتحويلات والتحسينات على الشبكة كاملة قبل التنفيذ — وطريق أنس بن مالك نموذج العارض.",
         },
         "en": {
             "slug": "projects/insyab/",
             "card": "INSYAB",
             "related_text": "Simulation service",
             "crumb": "INSYAB",
-            "title": "INSYAB: Traffic Simulation to Test Decisions Before They Are Built | INFIRAD",
-            "h1": "INSYAB: traffic simulation to test decisions before they are built",
-            "description": "INSYAB is an INFIRAD project that models the traffic network, calibrates it to observed behavior, then simulates a proposed change, measures its effect and compares alternatives before construction.",
+            "title": "INSYAB: Road Decisions Measured on Real Data | INFIRAD",
+            "h1": "INSYAB: road decisions measured on real data",
+            "lead": "Closing a section, rerouting traffic, adding a signal, a new development on a busy street — decisions taken today on judgement. INSYAB models the road network, calibrates it to a real field measurement, then simulates the decision, measures its effect across the whole network and compares alternatives on the same metric.",
+            "description": "INSYAB turns a road decision into a measured comparison: the corridor network is modelled and calibrated on a field measurement, then closures, detours and improvements are tested across the whole network before implementation — with Anas Bin Malik Road as the case on show.",
         },
     },
 }
@@ -310,9 +311,26 @@ def build_page(key: str, lang: str, homes: dict) -> str:
         f'      <nav class="crumbs label" aria-label="{L["crumbs_label"]}">{crumb_html}</nav>\n'
         f'      <h1 id="page-title">{html.escape(cfg["h1"], quote=False)}</h1>\n'
         f'{tag}'
-        '    </div>\n  </section>\n'
     )
-    if entry["kind"] == "service":
+    if cfg.get("lead"):
+        hero += f'      <p class="lead">{html.escape(cfg["lead"], quote=False)}</p>\n'
+    hero += '    </div>\n  </section>\n'
+    body_file = entry.get("body_file")
+    if body_file:
+        body = read(ROOT / body_file[lang]).rstrip("\n") + "\n"
+        q = QUESTIONS[lang].get(key) if entry.get("questions") else None
+        if q:
+            questions = "\n".join(
+                f'        <div><h3>{html.escape(question)}</h3><p>{html.escape(answer)}</p></div>'
+                for question, answer in q)
+            body += (
+                '  <section class="section service-questions" aria-labelledby="questions-title">\n    <div class="wrap">\n'
+                f'      <h2 id="questions-title">{html.escape(QUESTIONS[lang]["heading"])}</h2>\n'
+                f'      <p>{html.escape(QUESTIONS[lang]["coverage"])}</p>\n'
+                f'      <div class="questions-list">\n{questions}\n      </div>\n'
+                '    </div>\n  </section>\n'
+            )
+    elif entry["kind"] == "service":
         q = QUESTIONS[lang]
         questions = "\n".join(
             f'        <div><h3>{html.escape(question)}</h3><p>{html.escape(answer)}</p></div>'
