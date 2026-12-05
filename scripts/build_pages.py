@@ -150,27 +150,36 @@ PAGES = {
     "traffic": {
         "kind": "project",
         "related": "simulation",
-        "questions": True,
-        "body_file": {"ar": "scripts/bodies/insiyab.ar.html", "en": "scripts/bodies/insiyab.en.html"},
+        # The project page is a shop window, not a proof sheet: one card, one
+        # illustration, and the demo film at the foot of the page. Every measured
+        # number lives in the demo itself, which the film shows; nothing here is
+        # asserted that a visitor cannot see move.
+        "figure": {"src": "/assets/illustration-road-network.svg", "side": "start",
+                   "ar": "رسم توضيحي: شبكة طرق بتقاطعات ودوّار",
+                   "en": "Illustration: a road network with junctions and a roundabout"},
+        "video": {
+            "src": "/assets/video/insiyab-demo.mp4",
+            "poster": "/assets/video/insiyab-demo.jpg",
+            "ar": {"heading": "شاهد انسياب يعمل — طريق أنس بن مالك"},
+            "en": {"heading": "Watch INSYAB at work — Anas Bin Malik Road"},
+        },
         "ar": {
             "slug": "projects/insiyab/",
             "card": "انسياب",
             "related_text": "خدمة المحاكاة",
             "crumb": "انسياب",
-            "title": "انسياب: محاكاة قرارات الطرق على بيانات مقيسة | انفراد",
-            "h1": "انسياب: محاكاة قرارات الطرق على بيانات مقيسة",
-            "lead": "إغلاق مقطع، تحويل مسار، إشارة جديدة، تطوير عمراني على شارع مزدحم — قرارات تُتَّخذ اليوم على تقدير. انسياب ينمذج شبكة الطرق، ويعايرها على قياس ميداني حقيقي، ثم يحاكي القرار ويقيس أثره على الشبكة كاملة، ويقارن البدائل بالمقياس نفسه.",
-            "description": "انسياب من انفراد يحوّل قرار الطريق إلى مقارنة مقيسة: تُنمذج شبكة الممر وتُعاير على قياس ميداني، ثم تُختبر الإغلاقات والتحويلات والتحسينات على الشبكة كاملة قبل التنفيذ — وطريق أنس بن مالك نموذج العارض.",
+            "title": "انسياب: محاكاة مرورية لاختبار القرارات قبل التنفيذ | انفراد",
+            "h1": "انسياب: محاكاة مرورية لاختبار القرارات قبل التنفيذ",
+            "description": "انسياب مشروع من انفراد ينمذج الشبكة المرورية ويعايرها على السلوك المرصود، ثم يحاكي التعديل المقترح ويقيس أثره ويقارن البدائل قبل التنفيذ.",
         },
         "en": {
             "slug": "projects/insyab/",
             "card": "INSYAB",
             "related_text": "Simulation service",
             "crumb": "INSYAB",
-            "title": "INSYAB: Road Decisions Measured on Real Data | INFIRAD",
-            "h1": "INSYAB: road decisions measured on real data",
-            "lead": "Closing a section, rerouting traffic, adding a signal, a new development on a busy street — decisions taken today on judgement. INSYAB models the road network, calibrates it to a real field measurement, then simulates the decision, measures its effect across the whole network and compares alternatives on the same metric.",
-            "description": "INSYAB turns a road decision into a measured comparison: the corridor network is modelled and calibrated on a field measurement, then closures, detours and improvements are tested across the whole network before implementation — with Anas Bin Malik Road as the case on show.",
+            "title": "INSYAB: Traffic Simulation to Test Decisions Before Implementation | INFIRAD",
+            "h1": "INSYAB: traffic simulation to test decisions before implementation",
+            "description": "INSYAB is an INFIRAD project: it models the road network and calibrates it on observed traffic, then simulates the proposed change, measures its effect and compares the alternatives before implementation.",
         },
     },
 }
@@ -357,10 +366,29 @@ def build_page(key: str, lang: str, homes: dict) -> str:
             f'      <p class="related">{L["related"]} <a href="{path_of(lang, rel["slug"])}">{html.escape(cfg["related_text"], quote=False)}</a></p>\n'
             '    </div>\n  </section>\n'
         )
+    # A project's own film sits at the foot of its page: the visitor stays here
+    # and sees the thing move, instead of being handed off to another site.
+    film = ""
+    if entry.get("video"):
+        v, vt = entry["video"], entry["video"][lang]
+        caption = (f'        <figcaption>{html.escape(vt["caption"], quote=False)}</figcaption>\n'
+                   if vt.get("caption") else "")
+        film = (
+            '\n  <section class="section film" aria-labelledby="film-title">\n    <div class="wrap">\n'
+            f'      <h2 id="film-title">{html.escape(vt["heading"], quote=False)}</h2>\n'
+            '      <figure class="film-frame">\n'
+            '        <video class="film-video" controls playsinline preload="none"'
+            f' poster="{v["poster"]}" width="1600" height="900">\n'
+            f'          <source src="{v["src"]}" type="video/mp4">\n'
+            '        </video>\n'
+            + caption
+            + '      </figure>\n'
+            '    </div>\n  </section>\n'
+        )
     page = (page_head(home, lang, url, alternates, cfg, graph) + "<body>\n"
             + skip_link(home) + "\n\n"
             + page_header(home, lang, path_of(other, entry[other]["slug"])) + '\n\n<main id="main">\n\n'
-            + hero + "\n" + body + "\n</main>\n\n" + footer(home) + "\n</body>\n</html>\n")
+            + hero + "\n" + body + film + "\n</main>\n\n" + footer(home) + "\n</body>\n</html>\n")
     write(SITE / L["prefix"].lstrip("/") / cfg["slug"] / "index.html", page)
     return url
 

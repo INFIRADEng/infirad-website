@@ -353,6 +353,15 @@ table.models { width: 100%; min-width: 560px; border-collapse: collapse; font-si
 .project-layout.figure-start .project-figure { order: -1; }
 .project-figure { margin: 0; }
 .project-figure img { display: block; width: 100%; height: auto; }
+
+/* A project's demo film, at the foot of its own page. The film is a dark
+   interface, so it sits on the light sheet inside a plain navy rule — the same
+   frame the drawings get, no shadow, no glow (Brand System v2.1 §6). */
+.section.film { border-top: 1px solid var(--border); }
+.film-frame { margin: clamp(24px, 3vw, 40px) 0 0; }
+.film-video { display: block; width: 100%; height: auto; background: var(--navy);
+  border: 1px solid var(--navy); border-radius: var(--radius-sm); }
+.film-note { margin: 12px 0 0; font-size: var(--fs-label); color: var(--muted); }
 @media (max-width: 860px) {
   .project-layout { grid-template-columns: minmax(0, 1fr); }
   .project-layout.figure-start .project-figure { order: 0; }
