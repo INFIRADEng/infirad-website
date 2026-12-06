@@ -10,7 +10,7 @@ const circ=(cx,cy,radius,fill=C.cold)=>({t:'circle',cx,cy,r:radius,fill,stroke:C
 const text=(x,y,s,size=18)=>({t:'text',x,y,s:String(s),anchor:'middle',dir:'rtl',size,fill:C.ink});
 const p=(d,stroke=C.cold,width=3)=>({t:'path',d,stroke,width,fill:'none'});
 function arrow(x1,y1,x2,y2,color=C.hot){const a=Math.atan2(y2-y1,x2-x1);return [l(x1,y1,x2,y2,color,4),l(x2,y2,x2-10*Math.cos(a-.45),y2-10*Math.sin(a-.45),color,4),l(x2,y2,x2-10*Math.cos(a+.45),y2-10*Math.sin(a+.45),color,4)];}
-function frame(metrics,caption){return [r(18,12,724,78,'#f4f8fb','#f4f8fb'),...metrics.flatMap(([label,value],i)=>[text(140+i*240,38,label),text(140+i*240,72,'\u2068'+value+'\u2069',21)]),text(380,312,caption,17)];}
+function frame(metrics,caption){const n=metrics.length;return [r(18,12,724,78,'#f4f8fb','#f4f8fb'),...Array.from({length:n-1},(_,i)=>l(140+i*240+120,24,140+i*240+120,80,'#dbe5ec')),...metrics.flatMap(([label,value],i)=>{const x=140+(n-1-i)*240;return [text(x,38,label),text(x,72,'\u2068'+value+'\u2069',21)];}),text(380,312,caption,17)];}
 function beaker(x,level,color){return [r(x,120,100,145,'white'),r(x+4,260-clamp(level,12,132),92,clamp(level,12,132),color,color),l(x,120,x+100,120,'white',4)];}
 function bands(x,y,w,h,hot=1){return Array.from({length:18},(_,i)=>r(x+i*w/18,y,w/18+1,h,`hsl(${15+165*(1-hot+i/18*hot)} 58% 64%)`,'none'));}
 function dots(ops,x,y,w,h,t,speed=1,n=12){for(let i=0;i<n;i++)ops.push(circ(x+((i*47+t*speed/30)%w),y+12+(i*31)%(h-20),3,C.cold));}
@@ -43,7 +43,29 @@ function mixing(v,o){const ops=frame([['ماء ساخن عند التسعين',f
 // ── النماذج الستة (sim-*) ─────────────────────────────────────────────
 // كل مشهد يقرأ **مفاتيح مخرجاته الفعلية** من دالة الحساب، لا مفاتيح مفترضة.
 function simConduction(v,o){const q=finite(o.q),flux=finite(o.flux),res=finite(o.resistance),len=finite(v.length),k=finite(v.k),dT=finite(v.deltaT);const ops=frame([['السماكة',f(len)+' mm'],['المقاومة',f(res,4)+' K/W'],['القدرة العابرة',f(q)+' W']],'السماكة ترفع المقاومة فيقل الفيض عند المادة نفسها');const w=40+clamp(len,10,500)*.5;ops.push(r(120,120,w,145,'#d9cbb5'),r(120+w,120,60,145,'#b7b9bd'));const n=clamp(Math.round(flux/20),1,6);for(let i=0;i<n;i++)ops.push(...arrow(60,150+i*22,110,150+i*22,C.hot),...arrow(190+w,150+i*22,300+w,150+i*22,C.hot));ops.push(text(120+w/2,290,'k = '+f(k,2)+' W/m·K'),text(120+w/2,110,'ΔT = '+f(dT)+' K'));return ops;}
-function simBlackbody(v,o){const q=finite(o.q),qe=finite(o.qemit),qa=finite(o.qabs),em=finite(v.emissivity);const ops=frame([['الانبعاثية',f(em,2)],['الصادر',f(qe)+' W'],['الصافي',f(q)+' W']],'الصافي هو الفرق بين ما يشعّه السطح وما يستقبله من محيطه');ops.push(circ(110,180,42,'#f7ce61'));for(let i=0;i<4;i++)ops.push(...arrow(165,140+i*28,330,150+i*28,'#bd8c27'));ops.push(r(340,130,26,120,'#16324e'));const frac=clamp(qe/Math.max(1,qa),.05,1);for(let i=0;i<4;i++)ops.push(...arrow(380,150+i*26,380+40+frac*140,140+i*26,C.hot));ops.push(text(560,150,'صادر '+f(qe)+' W'),text(560,185,'وارد '+f(qa)+' W'),text(560,220,'صافٍ '+f(q)+' W'));return ops;}
+// صفيحة تشعّ وتستقبل: صفّ لكل تدفّق، سهم واحد فيه بطول ∝ قيمته، والملصقات في عمود واحد يمينًا.
+// الترميز اللوني يربط كل ملصق بسهمه، فلا حاجة لكتابة النص فوق السهم.
+function simBlackbody(v,o){
+  const q=finite(o.q),qe=Math.max(0,finite(o.qemit)),qa=Math.max(0,finite(o.qabs));
+  const em=clamp(finite(v.emissivity),.01,1),tc=finite(v.tempC);
+  const top=Math.max(qe,qa,Math.abs(q),1),iso=(x,d=0)=>'\u2068'+f(x,d)+'\u2069';
+  const ops=frame([['الانبعاثية',f(em,2)],['المساحة',f(clamp(finite(v.area),.1,20),2)+' م²'],['حرارة المحيط',f(finite(v.envC))+' °م']],
+    'الصادر: ما يشعّه السطح · الوارد: ما يستقبله من محيطه · الصافي: الفرق بينهما');
+  const px=110,pw=26,py=118,ph=150,face=px+pw+8;   // الصفيحة ووجهها الأيمن
+  const rows=[145,195,245],col=728;                 // صفّ لكل تدفّق، وعمود ملصقات واحد
+  const len=x=>Math.max(18,clamp(x/top,0,1)*300);   // الطول ∝ التدفّق
+  const lab=(y,s,fill)=>({t:'text',x:col,y,s,anchor:'start',dir:'rtl',size:20,fill});
+  ops.push(r(px,py,pw,ph,'#1f3f5f','#16324e'));
+  ops.push(text(px+pw/2,py-10,'الصفيحة · '+f(tc)+' °م',17));
+  ops.push(...arrow(face,rows[0],face+len(qe),rows[0],C.hot).map(a=>({...a,width:5})));
+  ops.push(...arrow(face+len(qa),rows[1],face,rows[1],C.cold).map(a=>({...a,width:5})));
+  const net=len(Math.abs(q));
+  ops.push(...(q<0?arrow(face+net,rows[2],face,rows[2],C.ink):arrow(face,rows[2],face+net,rows[2],C.ink)).map(a=>({...a,width:6})));
+  ops.push(lab(rows[0]+7,'من السطح: '+iso(qe)+' واط',C.hot));
+  ops.push(lab(rows[1]+7,'من المحيط: '+iso(qa)+' واط',C.cold));
+  ops.push(lab(rows[2]+7,'الصافي: '+iso(q)+' واط',C.ink));
+  return ops;
+}
 function simIdealGas(v,o,t){const p=finite(o.pressure),kel=finite(o.kelvin),lit=finite(v.liters);const w=110+clamp(lit,5,100)*4.2;const ops=frame([['الحجم',f(lit)+' L'],['الحرارة المطلقة',f(kel,2)+' K'],['الضغط',f(p,1)+' kPa']],'عند ثبات الحرارة: تضييق الحجم يرفع الضغط');ops.push(r(150,120,w,140,'white'),r(150+w-8,120,16,140,'#8ba4bc'));dots(ops,155,125,w-20,130,t,Math.sqrt(clamp(kel,1,1000)/298),Math.round(clamp(v.moles,.1,5)*12));return ops;}
 function simLatentHeat(v,o){const q=finite(o.q),qJ=finite(o.qJ),sec=finite(o.seconds);const ops=frame([['الكتلة',f(v.mass,2)+' kg'],['الطاقة',f(q)+' kJ'],['الزمن عند 1000 واط',f(sec)+' s']],'الطاقة الداخلة أثناء تغيّر الطور تكسر الروابط ولا ترفع الحرارة');const total=Math.max(1,q);const w=clamp(total/11300,0,1)*560;ops.push(r(100,175,560,60,'#eef2f5','#94a3b8'));ops.push(r(100,175,Math.max(6,w),60,C.gold));ops.push(text(380,160,'الطاقة الكامنة = '+f(q)+' kJ'),text(380,265,'الزمن = '+f(sec)+' ثانية عند 1000 واط'),text(380,110,'الكتلة = '+f(v.mass,2)+' كجم'));return ops;}
 function simNaturalConvection(v,o,t){const h=finite(o.h),ra=finite(o.ra),flux=finite(o.flux),dT=finite(v.dT);const ops=frame([['فرق الحرارة',f(dT)+' K'],['رقم رالي',ra.toExponential(2)],['معامل الحمل',f(h,2)+' W/m²K']],'المائع الساخن قرب الصفيحة يخفّ فيصعد ويحلّ محله بارد من الجانبين');ops.push(r(360,115,25,155,C.hot));ops.push(p('M410 265Q445 170 410 115',C.cold,4),p('M540 115Q580 200 540 265',C.cold,4));ops.push(...arrow(420,220,420,145,C.cold),...arrow(550,145,550,220,C.cold));for(let i=0;i<5;i++)ops.push(circ(405,260-((t/25+i*31)%130),4,C.hot));ops.push(text(200,290,'الفيض = '+f(flux,1)+' W/m²'));return ops;}
