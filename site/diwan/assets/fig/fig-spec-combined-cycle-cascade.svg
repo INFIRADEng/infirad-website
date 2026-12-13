@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="460" viewBox="0 0 760 460" role="img" aria-labelledby="t">
+<title id="t">ميزانية طاقة الدورة المركبة على 1,000 MW وقود</title>
+<rect width="760" height="460" fill="#ffffff"/>
+<g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
+<text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">ميزانية طاقة الدورة المركبة على 1,000 MW وقود</text>
+<text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">كل رقم بالميغاواط · العادم يدخل دورة البخار عند 615 °م ويخرج عند 90 °م</text>
+<text x="380" y="84" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الكفاءة الكلية 59.4% · معدل الحرارة 6,063 kJ/kWh</text>
+<rect x="505" y="170" width="190" height="72" rx="8" fill="#c2410c" fill-opacity="0.12" stroke="#c2410c" stroke-width="1.5"/>
+<text x="600" y="200" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="middle">طاقة الوقود</text>
+<text x="600" y="226" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="middle" direction="ltr">⁨1000 MW⁩</text>
+<line x1="499" y1="206" x2="491" y2="206" stroke="#5d7079" stroke-width="2"/>
+<path d="M479,206 l14,-7 l0,14 z" fill="#5d7079"/>
+<rect x="285" y="170" width="190" height="72" rx="8" fill="#0e7490" fill-opacity="0.12" stroke="#0e7490" stroke-width="1.5"/>
+<text x="380" y="200" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="middle">توربين غازي</text>
+<text x="380" y="226" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="middle" direction="ltr">⁨410 MW⁩</text>
+<line x1="279" y1="206" x2="271" y2="206" stroke="#5d7079" stroke-width="2"/>
+<path d="M259,206 l14,-7 l0,14 z" fill="#5d7079"/>
+<rect x="65" y="170" width="190" height="72" rx="8" fill="#a16207" fill-opacity="0.12" stroke="#a16207" stroke-width="1.5"/>
+<text x="160" y="200" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="middle">العادم</text>
+<text x="160" y="226" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="middle" direction="ltr">⁨590 MW⁩</text>
+<rect x="505" y="320" width="190" height="72" rx="8" fill="#1e3a5f" fill-opacity="0.12" stroke="#1e3a5f" stroke-width="1.5"/>
+<text x="600" y="350" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="middle">مسترجع في HRSG</text>
+<text x="600" y="376" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="middle" direction="ltr">⁨525 MW⁩</text>
+<line x1="499" y1="356" x2="491" y2="356" stroke="#5d7079" stroke-width="2"/>
+<path d="M479,356 l14,-7 l0,14 z" fill="#5d7079"/>
+<rect x="285" y="320" width="190" height="72" rx="8" fill="#0a7a4a" fill-opacity="0.12" stroke="#0a7a4a" stroke-width="1.5"/>
+<text x="380" y="350" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="middle">دورة البخار</text>
+<text x="380" y="376" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="middle" direction="ltr">⁨184 MW⁩</text>
+<line x1="279" y1="356" x2="271" y2="356" stroke="#5d7079" stroke-width="2"/>
+<path d="M259,356 l14,-7 l0,14 z" fill="#5d7079"/>
+<rect x="65" y="320" width="190" height="72" rx="8" fill="#7c3aed" fill-opacity="0.12" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="160" y="350" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="middle">إجمالي المحطة</text>
+<text x="160" y="376" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="middle" direction="ltr">⁨594 MW⁩</text>
+<path d="M160,246 V281 H600 V302" fill="none" stroke="#5d7079" stroke-width="2"/>
+<path d="M600,316 l-7,-13 l14,0 z" fill="#5d7079"/>
+<text x="380" y="434" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الفرق 65 MW يخرج مع الغاز عند 90 °م، والحرارة الداخلة إلى دورة البخار 525 MW لأن 89.0% من العادم فقط يُستعاد</text>
+</g></svg>

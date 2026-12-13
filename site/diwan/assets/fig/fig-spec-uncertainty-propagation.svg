@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="500" viewBox="0 0 760 500" role="img" aria-labelledby="t">
+<title id="t">عدم يقين الحمل يتحدد بفرق الحرارة لا بدقة العدّاد</title>
+<rect width="760" height="500" fill="#ffffff"/>
+<g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
+<text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">عدم يقين الحمل يتحدد بفرق الحرارة لا بدقة العدّاد</text>
+<text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">حمل 100.3 كيلوواط · تدفق بعدم يقين 2.0٪ · مجسّان بدقة 0.5 كلفن</text>
+<text x="740" y="138" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start">فرق 5 كلفن</text>
+<rect x="270" y="146" width="470" height="14" fill="#c2410c" fill-opacity="0.85" rx="6"/>
+<text x="260" y="158" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="end" direction="ltr">⁨14.28 ٪⁩</text>
+<text x="740" y="196" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start">فرق 20 كلفن</text>
+<rect x="606.4" y="204" width="133.6" height="14" fill="#0e7490" fill-opacity="0.85" rx="6"/>
+<text x="596.4" y="216" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="end" direction="ltr">⁨4.06 ٪⁩</text>
+<text x="740" y="254" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start">فرق 20 · حدّ مستطيل</text>
+<rect x="645.9" y="262" width="94.1" height="14" fill="#a16207" fill-opacity="0.85" rx="6"/>
+<text x="635.9" y="274" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="end" direction="ltr">⁨2.86 ٪⁩</text>
+<text x="740" y="312" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start">فرق 60 كلفن</text>
+<rect x="663.6" y="320" width="76.4" height="14" fill="#1e3a5f" fill-opacity="0.85" rx="6"/>
+<text x="653.6" y="332" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="end" direction="ltr">⁨2.32 ٪⁩</text>
+<line x1="740" y1="366" x2="270" y2="366" stroke="#cbd5d9" stroke-width="1"/>
+<text x="740" y="390" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">0</text>
+<text x="505" y="390" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">7.14</text>
+<text x="270" y="390" font-size="17" font-weight="400" fill="#5d7079" text-anchor="end">14.28</text>
+<text x="505" y="416" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">عدم اليقين النسبي في الحمل</text>
+<text x="380" y="450" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الأجهزة نفسها في الحالات الأربع؛ المتغير هو فرق الحرارة وتفسير ورقة البيانات.</text>
+<text x="380" y="474" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">المصدر: قانون انتشار عدم اليقين — NIST PML / ISO GUM.</text>
+</g></svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="476" viewBox="0 0 760 476" role="img" aria-labelledby="t">
+<title id="t">الإنثالبي المتاح لكل كيلوغرام بخار عند 10 بار</title>
+<rect width="760" height="476" fill="#ffffff"/>
+<g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
+<text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">الإنثالبي المتاح لكل كيلوغرام بخار عند 10 بار</text>
+<text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">h = hf + x·hfg عندما hf = 762.60 وhfg = 2013.56 kJ/kg</text>
+<text x="380" y="84" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الفاقد عند جودة 0.95 يساوي 100.68 kJ/kg</text>
+<text x="740" y="138" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start">بخار جاف x = 1.00</text>
+<rect x="270" y="146" width="470" height="14" fill="#c2410c" fill-opacity="0.85" rx="6"/>
+<text x="260" y="158" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="end" direction="ltr">⁨2776.16 كيلوجول/كيلوغرام⁩</text>
+<text x="740" y="196" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start">x = 0.98</text>
+<rect x="276.8" y="204" width="463.2" height="14" fill="#0e7490" fill-opacity="0.85" rx="6"/>
+<text x="266.8" y="216" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="end" direction="ltr">⁨2735.89 كيلوجول/كيلوغرام⁩</text>
+<text x="740" y="254" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start">x = 0.95</text>
+<rect x="287" y="262" width="453" height="14" fill="#a16207" fill-opacity="0.85" rx="6"/>
+<text x="277" y="274" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="end" direction="ltr">⁨2675.48 كيلوجول/كيلوغرام⁩</text>
+<text x="740" y="312" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start">x = 0.90</text>
+<rect x="304.1" y="320" width="435.9" height="14" fill="#1e3a5f" fill-opacity="0.85" rx="6"/>
+<text x="294.1" y="332" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="end" direction="ltr">⁨2574.8 كيلوجول/كيلوغرام⁩</text>
+<line x1="740" y1="366" x2="270" y2="366" stroke="#cbd5d9" stroke-width="1"/>
+<text x="740" y="390" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">0</text>
+<text x="505" y="390" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">1388.08</text>
+<text x="270" y="390" font-size="17" font-weight="400" fill="#5d7079" text-anchor="end">2776.16</text>
+<text x="505" y="416" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الإنثالبي (kJ/kg)</text>
+<text x="380" y="450" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">القيم محسوبة من جدول البخار المشبع عند 10 بار: hf = 762.60 وhfg = 2013.56 kJ/kg</text>
+</g></svg>
