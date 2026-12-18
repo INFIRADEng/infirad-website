@@ -73,9 +73,31 @@ function simLmtd(v,o){const lmtd=finite(o.lmtd),duty=finite(o.duty),d1=finite(o.
 
 function stokes(v,o,t){const d=clamp(finite(v.particle_d),.02,2),vt=clamp(finite(o.terminal_velocity),0,3600),re=finite(o.reynolds),valid=finite(o.stokes_valid)>0,speed=clamp(4+Math.log10(1+vt)*15,4,80),rp=3+d*4,cy=115+rp+((t/1000*speed)%Math.max(1,160-2*rp)),ops=frame([['قطر الحبة',f(v.particle_d,2)+' mm'],['سرعة الترسيب',f(vt,3)+' mm/s'],['رقم رينولدز',f(re,3)]],valid?'ستوكس صالح: Re<0.1 — الحبة تهبط ببطء':'خارج حدّ ستوكس: Re≥0.1 — السرعة الحقيقية أقل من التقدير');ops.push(r(225,115,44,160,'#dceef2'),l(205,115,205,275,C.line),circ(247,cy,rp,valid?C.cold:C.hot));ops.push(text(170,255,'10 cm'),text(480,150,'μ = '+f(v.viscosity,1)+' mPa·s'),text(480,190,'Δρ = '+f(v.density_gap)+' kg/m³'));return ops;}
 
+function riemann(v,o){
+ const mins=clamp(finite(v.minutes===undefined?30:v.minutes),1,60),n=Math.max(1,Math.round(finite(v.n===undefined?8:v.n)));
+ const scheme=String(v.scheme||'left');
+ const x0=92,x1=688,yb=278,yt=112,tmax=Math.max(30,mins),fmax=5.2;
+ const X=t=>x0+(t/tmax)*(x1-x0),Y=q=>yb-(clamp(q,0,fmax)/fmax)*(yb-yt);
+ const ops=frame([['عدد الشرائح',f(n,0)],['المساحة المحسوبة',f(o.approx)+' K'],['القيمة الدقيقة',f(o.exact)+' K']],'ارتفاع كل مستطيل = معدل عند نقطة الاختيار؛ وعرضه شريحة; والمجموع مساحة');
+ const h=mins/n;
+ for(let i=0;i<n;i++){
+  const a=i*h,b=a+h,tp=scheme==='right'?b:scheme==='midpoint'||scheme==='trapezoid'?(a+b)/2:a;
+  const H=scheme==='trapezoid'?(Math.exp(-0.08*a)+Math.exp(-0.08*b))/2:Math.exp(-0.08*tp);
+  const xa=X(a),xb=X(b),yy=Y(5.2*H);
+  ops.push(r(xa,yy,Math.max(1,xb-xa),yb-yy,i%2?'#d3e9ea':'#e8f4f5',C.cold));
+  if(n<=24||i%Math.ceil(n/24)===0)ops.push(circ(X(tp),yy,3,C.hot));
+ }
+ ops.push(l(x0,yb,x1,yb,C.ink,2),l(x0,yb,x0,yt,C.ink,2));
+ let d='';for(let j=0;j<=96;j++){const t=mins*j/96;d+=(j?'L':'M')+X(t).toFixed(1)+' '+Y(5.2*Math.exp(-0.08*t)).toFixed(1)+' ';}
+ ops.push(p(d,C.ink,2.5));
+ if(Number.isFinite(o.exact)){const avg=o.exact/Math.max(mins,1);ops.push(l(x0,Y(avg),X(mins),Y(avg),C.gold,2));}
+ ops.push(text(x0+6,yt-3,'معدل التبريد °م/د',17));
+ ops.push(text(x1-150,yb+22,'الزمن (دقيقة)',17));
+ return ops;
+}
 export const SCIENCE_SCENES={
  'water-heat-capacity':water,'fin-efficiency':fin,'thermal-expansion':bridge,'pendulum-period':pendulum,'ideal-gas-pressure':gas,'boiling-point-pressure':boil,'pump-power':pump,'pipe-pressure-drop':pipe,'wall-heat-loss':wall,'radiation-equilibrium':planet,'adsorption-chiller-cop':chiller,'balloon-thermal-expansion':balloon,'critical-insulation-radius':insulation,'evaporative-cooling-alcohol':evap,'foil-radiation-shield':radiation,'forced-convection-coefficient':forced,'latent-heat-fusion':fusion,'lmtd-exchanger-duty':exchanger,'natural-convection-dye':natural,'newton-cooling-law':cooling,'orifice-flow':orifice,'psychrometric-humidity':humidity,'rod-heat-conduction':rod,'thermal-equilibrium-mixing':mixing,
  // النماذج الستة (sim-*): كل مشهد يقرأ مفاتيح مخرجاته الفعلية من دالة الحساب نفسها
  'sim-1d-conduction':simConduction,'sim-blackbody':simBlackbody,'sim-ideal-gas':simIdealGas,
- 'sim-latent-heat':simLatentHeat,'sim-natural-convection':simNaturalConvection,'sim-lmtd':simLmtd,'stokes-settling':stokes,
+ 'sim-latent-heat':simLatentHeat,'sim-natural-convection':simNaturalConvection,'sim-lmtd':simLmtd,'stokes-settling':stokes,'integral-area':riemann,
  };
