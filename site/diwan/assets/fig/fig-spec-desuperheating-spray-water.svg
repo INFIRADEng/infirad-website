@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="524" viewBox="0 0 760 524" role="img" aria-labelledby="t">
+<title id="t">ماء الرشّ اللازم لكل 50 طنًا/ساعة من بخار عند 40 بار</title>
+<rect width="760" height="524" fill="#ffffff"/>
+<g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
+<text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">ماء الرشّ اللازم لكل 50 طنًا/ساعة من بخار عند 40 بار</text>
+<text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">البخار الداخل 400 °م، وماء الرشّ عند 25 °م و40 بار</text>
+<text x="380" y="84" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">درجة التشبّع عند 40 بار: 250.36 °م</text>
+<text x="740" y="138" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start">مخرج 380 °م</text>
+<rect x="694.2" y="146" width="45.8" height="14" fill="#c2410c" fill-opacity="0.85" rx="6"/>
+<text x="684.2" y="158" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="end" direction="ltr">⁨0.78 t/h⁩</text>
+<text x="740" y="196" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start">مخرج 350 °م</text>
+<rect x="620.7" y="204" width="119.3" height="14" fill="#0e7490" fill-opacity="0.85" rx="6"/>
+<text x="610.7" y="216" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="end" direction="ltr">⁨2.03 t/h⁩</text>
+<text x="740" y="254" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start">مخرج 320 °م</text>
+<rect x="539.7" y="262" width="200.3" height="14" fill="#a16207" fill-opacity="0.85" rx="6"/>
+<text x="529.7" y="274" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="end" direction="ltr">⁨3.41 t/h⁩</text>
+<text x="740" y="312" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start">مخرج 260 °م</text>
+<rect x="334" y="320" width="406" height="14" fill="#1e3a5f" fill-opacity="0.85" rx="6"/>
+<text x="324" y="332" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="end" direction="ltr">⁨6.91 t/h⁩</text>
+<line x1="740" y1="366" x2="270" y2="366" stroke="#cbd5d9" stroke-width="1"/>
+<text x="740" y="390" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">0</text>
+<text x="505" y="390" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">4</text>
+<text x="270" y="390" font-size="17" font-weight="400" fill="#5d7079" text-anchor="end">8</text>
+<text x="380" y="416" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">طن ماء في الساعة لكل 50 طنًا بخارًا في الساعة</text>
+<text x="380" y="440" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">من m_w = m_s·(h₁ − h₂)/(h₂ − h_w) بحساب IAPWS-IF97</text>
+<text x="380" y="474" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">العمود الأخير يعمل على 9.6 كلفن فقط فوق التشبّع، فلا يبقى هامش</text>
+<text x="380" y="498" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">أي نزول تحت 250.36 °م يُنتج بخارًا رطبًا لا بخارًا أبرد</text>
+</g></svg>

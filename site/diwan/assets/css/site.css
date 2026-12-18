@@ -468,3 +468,20 @@ code { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-siz
  .lab-presets button, .lab-actions button { flex-grow: 1; }
  .lab-controls { grid-template-columns: 1fr; }
 }
+
+/* الحالة: توقّع ← منزلق ← قاعدة ← حالة أصعب */
+.case-predict { border-inline-start: 4px solid #b8860b; background: #fbf4e3; padding: 18px; border-radius: 6px; margin-block-end: 18px; }
+.case-predict[data-verdict="hit"] { border-inline-start-color: #008078; background: #eaf5f3; }
+.case-predict[data-verdict="miss"] { border-inline-start-color: #a13d2d; background: #fbeeea; }
+.case-options { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 8px; }
+.case-opt { width: 100%; text-align: start; font: inherit; padding: 10px 14px; min-height: 44px; color: #16324e; border: 1px solid #8ea5b5; border-radius: 6px; background: white; cursor: pointer; }
+.case-opt:hover { background: #e7f1f6; }
+.case-opt.chosen { border-color: #0a2463; font-weight: 700; }
+.case-reply { margin-block-start: 14px; padding: 12px; background: white; border: 1px solid var(--border); border-radius: 6px; line-height: 1.9; }
+.case-rule { margin-block: 28px; }
+.case-rule .case-term { display: flex; flex-direction: column; gap: 6px; }
+.case-rule .case-role { margin: 0; line-height: 1.8; }
+.case-harder { border: 1px solid var(--border); border-radius: 6px; padding: 18px; background: var(--bg-surface); }
+.case-harder details { margin-block-start: 10px; }
+.case-harder summary { cursor: pointer; font-weight: 700; }
+.related.case-from { border-top: 2px solid #b8860b; padding-top: 18px; }
