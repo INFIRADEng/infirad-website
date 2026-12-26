@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>كم يستغرق خزان حتى يجفّ من ثقبه؟ — ديوان المعرفة</title>
+  <meta name="description" content="خزان أسطواني يفرغ من ثقب قريب من قاعه: السرعة تتبع جذر عمق الماء فوق الثقب فتنقص كلما نزل المستوى، والزمن نتيجة تكامل لا قسمة. جرّب قطر الخزان وقطر الثقب والعمق وشكل الفتحة." />
+  <link rel="stylesheet" href="../assets/css/tokens.css" />
+  <link rel="stylesheet" href="../assets/css/site.css" />
+
+  <link rel="canonical" href="https://infiradev.com/diwan/lab/torricelli-tank-drain.html" />
+  <link rel="icon" href="https://infiradev.com/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" sizes="192x192" href="https://infiradev.com/assets/favicon-192.png" />
+  <link rel="apple-touch-icon" href="https://infiradev.com/assets/apple-touch-icon.png" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://infiradev.com/#organization","name":"INFIRAD","alternateName":["انفِراد","انفراد"],"url":"https://infiradev.com/","logo":{"@type":"ImageObject","url":"https://infiradev.com/assets/logo-bilingual.png","width":990,"height":320},"slogan":"من الفكرة إلى اليقين","foundingDate":"2025","email":"info@infiradeng.com","telephone":"+966557748982","address":{"@type":"PostalAddress","addressLocality":"Riyadh","addressCountry":"SA"},"sameAs":["https://www.linkedin.com/company/infirad/"],"knowsAbout":["Engineering services","Engineering Services Provider (ESP)","Process design","Process simulation","Computational fluid dynamics","Thermal analysis","Independent engineering review","Specialized AI agents","Workflow automation","Traffic simulation"]},{"@type":"WebPage","@id":"https://infiradev.com/diwan/lab/torricelli-tank-drain.html#webpage","url":"https://infiradev.com/diwan/lab/torricelli-tank-drain.html","name":"كم يستغرق خزان حتى يجفّ من ثقبه؟ — ديوان المعرفة","description":"خزان أسطواني يفرغ من ثقب قريب من قاعه: السرعة تتبع جذر عمق الماء فوق الثقب فتنقص كلما نزل المستوى، والزمن نتيجة تكامل لا قسمة. جرّب قطر الخزان وقطر الثقب والعمق وشكل الفتحة.","inLanguage":"ar","isPartOf":{"@id":"https://infiradev.com/#website"},"about":{"@id":"https://infiradev.com/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"انفراد","item":"https://infiradev.com/"},{"@type":"ListItem","position":2,"name":"ديوان المعرفة","item":"https://infiradev.com/diwan/"},{"@type":"ListItem","position":3,"name":"كم يستغرق خزان حتى يجفّ من ثقبه؟ — ديوان المعرفة","item":"https://infiradev.com/diwan/lab/torricelli-tank-drain.html"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+<header class="site-head">
+  <div class="wrap head-in">
+    <div class="brand-lockup">
+      <a class="brand" href="https://infiradev.com/" aria-label="انفراد، الموقع الرئيسي">
+        <img src="https://infiradev.com/assets/logo-bilingual.png" alt="انفراد · INFIRAD" width="990" height="320" />
+      </a>
+      <a class="diwan-name" href="../">ديوان المعرفة</a>
+    </div>
+    <nav class="nav" aria-label="أقسام ديوان المعرفة"><a href="../terms/">المصطلحات</a><a href="../articles/">مقالات</a><a href="../domains/">المجالات</a><a href="../lab/" aria-current="page">المعمل</a><a href="../about.html">عن الديوان</a></nav>
+    <nav class="head-actions" aria-label="الرجوع والموقع الرئيسي">
+      <a href="../" data-back><span aria-hidden="true">→</span> رجوع</a>
+      <a href="https://infiradev.com/">موقع انفراد الرئيسي</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<article class="wrap article experiment">
+  <a class="backlink" href="../lab/" data-back data-label="المعمل"><svg class="backlink-i" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>رجوع إلى المعمل</span></a>
+  <nav class="crumbs" aria-label="المسار"><a href="../lab/">المعمل</a> · <a href="../domains/engineering.html">الهندسة</a></nav>
+  <h1 class="page-h">كم يستغرق خزان حتى يجفّ من ثقبه؟</h1>
+  
+  <section class="lab-panel">
+  <p class="lede">حرّك قطر الخزان وقطر الثقب وعمق الماء فوقه وشكل الفتحة. الحل تحليلي من المعادلة نفسها: زمان بلوغ نصف العمق وزمان الجفاف كاملًا.</p>
+  <div id="lab-root"></div>
+  <div class="lab-readout" id="lab-outputs"></div>
+  <div class="lab-gauge" id="lab-gauge"></div>
+  <figure class="lab-scene-fig">
+    <figcaption class="lab-scene-cap">الماء يخرج أسرع ما دام العمق فوق الثقب أكبر؛ والمستوى يهبط بتباطؤ.</figcaption>
+    <div id="lab-scene" class="lab-scene" role="group" aria-label="مشهد توضيحي متحرك"></div>
+  </figure>
+
+  <p><button class="lab-cta" type="button" id="lab-reset">إعادة الضبط</button></p>
+  <p class="muted small" id="lab-note">محاكاة تعليمية لا قياس فيزيائي حقيقي: القيم تُحسب من المعادلة لحظيًّا ولا تُقاس بأجهزة.</p>
+  <details open>
+    <summary>افتراضات النموذج والمصدر</summary>
+    <p class="lab-equation" dir="ltr">t = (A/(Cd·a))·√(2H₀/g)  ·  A = πD²/4  ·  a = πd²/4  ·  v₀ = Cd√(2gH₀)</p>
+    <p>الخزان أسطواني مفتوح السطح والماء فيه ساكن</p><p>الثقب صغير أمام سعة القاعدة فينزل المستوى بتمهّل</p><p>الماء بلا لزوجة والهواء لا يقاوم الجريان</p><p>Cd ثابت للفتحة الواحدة</p><p><a href="https://en.wikipedia.org/wiki/Torricelli%27s_law">Torricelli's law — Wikipedia</a></p><p><a href="https://en.wikipedia.org/wiki/Discharge_coefficient">Discharge coefficient — Wikipedia</a></p>
+  </details>
+  <noscript>فعّل JavaScript لتحريك المدخلات وحساب النتائج.</noscript>
+  <script type="application/json" id="lab-spec">{"controls":[{"id":"tankD","label_ar":"قطر الخزان","unit":"مم","min":400,"max":2000,"step":50,"value":1200},{"id":"holeD","label_ar":"قطر الثقب","unit":"مم","min":10,"max":60,"step":1,"value":25},{"id":"head","label_ar":"عمق الماء فوق الثقب","unit":"م","min":0.5,"max":5,"step":0.1,"value":2.5},{"id":"edge","label_ar":"شكل الفتحة","value":"sharp","unit":"","type":"select","options":[{"value":"sharp","label_ar":"حافة حادة (0.62)"},{"value":"tube","label_ar":"أنبوب قصير (0.82)"},{"value":"rounded","label_ar":"مدوّر (0.97)"}]}],"outputs":[{"id":"v0","label_ar":"السرعة عند البداية","unit":"م/ث","decimals":2},{"id":"q0","label_ar":"التصريف عند البداية","unit":"لتر/ث","decimals":2},{"id":"tEmpty","label_ar":"زمن التفريغ كاملًا","unit":"دقيقة","decimals":1},{"id":"tHalf","label_ar":"زمن نصف التفريغ (حتى H₀/2)","unit":"دقيقة","decimals":1}],"gauge":{"id":"v0","bind":"v0","label":"السرعة عند البداية — من صفر إلى 10 م/ث","min":0,"max":10,"decimals":2},"scene":{"kind":"torricelli-tank-drain","caption_ar":"الماء يخرج أسرع ما دام العمق فوق الثقب أكبر؛ والمستوى يهبط بتباطؤ."},"note_ar":"محاكاة تعليمية لا قياس فيزيائي حقيقي: القيم تُحسب من المعادلة لحظيًّا ولا تُقاس بأجهزة.","learning":{"question_ar":"أيّ التغييرين ينقص زمن التفريغ أكثر: مضاعفة قطر الثقب أم مضاعفة قطر الخزان؟","explanation_ar":"الزمن يتناسب عكسيًّا مع مربع قطر الثقب (∝1/d²)، فمضاعفة الثقب تقسم الزمن أربعة؛ أما مساحة القاعدة فيه (∝D²) فتضاعف حجم الماء وحده فتضاعف الزمن. والعمق يزيد التصريف والكتلة معًا فلا يبقى من أثره إلا جذر النسبة (√2).","input":"holeD","output":"tEmpty","scenarios":[{"label_ar":"الافتراضي","values":{"tankD":1200,"holeD":25,"head":2.5,"edge":"sharp"}},{"label_ar":"قطر الثقب مضاعف","values":{"tankD":1200,"holeD":50,"head":2.5,"edge":"sharp"}},{"label_ar":"العمق مضاعف","values":{"tankD":1200,"holeD":25,"head":5,"edge":"sharp"}}]}}</script>
+  <script type="module" src="../assets/js/labs/torricelli-tank-drain.mjs"></script>
+</section>
+  <div class="prose"><p>الثقب القريب من القاع يخرج الماء بسرعة v = Cd√(2gh): عمق الماء فوقه هو الذي يحددها، لا حجم الماء كله ولا ارتفاع الخزان من الخارج. فكلما نزل المستوى قلّت السرعة، وقلّ معها ما يخرج في الدقيقة.</p><p>احسب الزمن بقسمة الحجم على معدل البداية: 1.13 م³ ÷ 2.13 لتر/ث ≈ 8.8 دقيقة. وهذا أقل من الخُمس؛ لأن المعدل الذي حسبت به أول لحظة لا يدوم لحظة. يخفض الجريان معدلَه مع نزول العمق، فلا يبقى من الحساب إلا تكامل dV/Q(h)، ومجموعه في الحالة الافتراضية 44.2 دقيقة.</p><p>من هذه المعادلة يخرج حكمان: الزمن يتناسب مع مساحة القاعدة (∝D²) ومع جذر العمق (∝√H₀)، ويتناسب عكسيًّا مع مربع قطر الثقب (∝1/d²)؛ فخزّان بقطر ضعف الآخر يستغرق أربعة أضعافه. وحرّك «شكل الفتحة»: المدوّر يرفع المعامل من 0.62 إلى 0.97 فينقص الزمن بنحو الثلث.</p></div>
+  <div class="depth" aria-label="شرح معمّق"><section class="depth-sec">
+    <h2>كيف تعمل الظاهرة؟</h2>
+    <p>الطاقة الموضعية للماء (g·h) تتحول إلى طاقة حركة عند الثقب فيكون v = Cd√(2gh) والتصريف اللحظي Q = a·Cd√(2gh)؛ ويُحسب من موازنة الحجم A·dh = −a·Cd√(2gh)·dt، وبفصل المتغيرات وتكامل الطرفين يخرج t = (A/(Cd·a))·√(2H₀/g).</p>
+  </section><section class="depth-sec">
+    <h2>العلاقة بالأرقام</h2>
+    <p>المعادلة: t = (A/(Cd·a))·√(2H₀/g)  ·  A = πD²/4  ·  a = πd²/4  ·  v₀ = Cd√(2gH₀). عند قطر الخزان 1,200.00 مم، قطر الثقب 25.00 مم، عمق الماء فوق الثقب 2.50 م، شكل الفتحة حافة حادة (0.62) ، يعطي الحساب: السرعة عند البداية = 4.34 م/ث؛ التصريف عند البداية = 2.13 لتر/ث؛ زمن التفريغ كاملًا = 44.2 دقيقة؛ زمن نصف التفريغ (حتى H₀/2) = 31.3 دقيقة. حالة «الافتراضي» (قطر الخزان 1,200.00 مم، قطر الثقب 25.00 مم، عمق الماء فوق الثقب 2.50 م، شكل الفتحة حافة حادة (0.62) ): السرعة عند البداية = 4.34 م/ث؛ التصريف عند البداية = 2.13 لتر/ث؛ زمن التفريغ كاملًا = 44.2 دقيقة؛ زمن نصف التفريغ (حتى H₀/2) = 31.3 دقيقة. حالة «قطر الثقب مضاعف» (قطر الخزان 1,200.00 مم، قطر الثقب 50.00 مم، عمق الماء فوق الثقب 2.50 م، شكل الفتحة حافة حادة (0.62) ): السرعة عند البداية = 4.34 م/ث؛ التصريف عند البداية = 8.53 لتر/ث؛ زمن التفريغ كاملًا = 11.1 دقيقة؛ زمن نصف التفريغ (حتى H₀/2) = 7.8 دقيقة. حالة «العمق مضاعف» (قطر الخزان 1,200.00 مم، قطر الثقب 25.00 مم، عمق الماء فوق الثقب 5.00 م، شكل الفتحة حافة حادة (0.62) ): السرعة عند البداية = 6.14 م/ث؛ التصريف عند البداية = 3.01 لتر/ث؛ زمن التفريغ كاملًا = 62.5 دقيقة؛ زمن نصف التفريغ (حتى H₀/2) = 44.2 دقيقة. هذه أمثلة مولدة من دالة الحساب نفسها؛ وليست قياسات فعلية أو مواصفات لجهاز تجاري.</p>
+  </section><section class="depth-sec">
+    <h2>مفاهيم متقاربة</h2>
+    <p>في الأنبوب الأفقي يفرض الضغطَ مضخةٌ أو منسوبٌ ثابت فيبقى التصريف شبه ثابت. هنا الوزن وحده يدفع الماء: الضغط عند الثقب يساوي عمود الماء فوقه حصرًا، فيتضاءل بنزوله ويتمهّل الجريان حتى ينقطع. ولذلك لا يصحّ الحل «حجم ÷ معدل» إلا في حدّ الثقب المتناهي الصغر.</p>
+  </section><section class="depth-sec">
+    <h2>حدود التطبيق</h2>
+    <p>نموذج مثالي: خزان أسطواني مفتوح، سطح هادئ، ماء بلا لزوجة، وهواء لا يعيق الجريان. Cd قيمة تجريبية تتوقف على شكل الفتحة وسماكة حافتها (0.62 حافة حادة · 0.82 أنبوب قصير · 0.97 مدوّر)، وتضطرب في الفتحات الكبيرة والعمق الصغير جدًّا حيث يظهر الانقباض الجانبي؛ والثقب في التطبيق أعلى قليلًا من مستوى القاع الأنزل بنصف قطره.</p>
+  </section></div>
+  <section class="figures" aria-label="الرسوم التوضيحية">
+  <figure class="fig" id="fig-1">
+    <img class="fig-img" src="../assets/fig/fig-spec-torricelli-tank-drain.svg" alt="منحنى مقعّر من 2.5 م إلى الصفر عند 44.2 دقيقة، وفوقه خط مستقيم من النقطة نفسها إلى النهاية نفسها." loading="lazy" />
+    <figcaption><b>الشكل 1.</b> عمق الماء فوق الثقب مع الزمن: ينزل 1.88 من 2.5 م في نصف الزمن، ثم يتمهّل حتى الجفاف عند 44.2 دقيقة.
+      <span class="credit muted small">· عمل أصلي — ديوان المعرفة</span>
+    </figcaption>
+  </figure>
+</section>
+  <table class="facts">
+  <caption>أرقام مسنَدة إلى مصادرها</caption>
+  <thead><tr><th scope="col">الكمية</th><th scope="col">القيمة</th><th scope="col">المصدر</th></tr></thead>
+  <tbody><tr>
+      <th scope="row">السرعة عند البداية — الحالة الافتراضية</th>
+      <td>4.34 <span class="unit">م/ث</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">التصريف عند البداية — الحالة الافتراضية</th>
+      <td>2.13 <span class="unit">لتر/ث</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">زمن التفريغ كاملًا — الحالة الافتراضية</th>
+      <td>44.2 <span class="unit">دقيقة</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">زمن نصف التفريغ (حتى H₀/2) — الحالة الافتراضية</th>
+      <td>31.3 <span class="unit">دقيقة</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr></tbody>
+</table>
+  <section class="sources" aria-labelledby="src-h">
+  <h2 id="src-h">المصادر</h2>
+  <ol class="src-list"><li id="src-1">
+      <span class="src-num">1</span>
+      <span>Torricelli's law — Wikipedia.
+      <a href="https://en.wikipedia.org/wiki/Torricelli%27s_law" rel="noopener nofollow" target="_blank">en.wikipedia.org/wiki/Torricelli%27s_law</a>
+      <span class="muted small">· اطُّلع عليه 2026-12-26</span></span>
+    </li><li id="src-2">
+      <span class="src-num">2</span>
+      <span>Discharge coefficient — Wikipedia.
+      <a href="https://en.wikipedia.org/wiki/Discharge_coefficient" rel="noopener nofollow" target="_blank">en.wikipedia.org/wiki/Discharge_coefficient</a>
+      <span class="muted small">· اطُّلع عليه 2026-12-26</span></span>
+    </li></ol>
+</section>
+  
+  
+  <p class="reviewline muted small">راجعه: ديوان · تكليف المالك 2026-12-26 — تجربة المعمل اليومية · 2026-12-26 · آخر تحديث 2026-12-26</p>
+  <a class="backlink backlink-end" href="../lab/" data-back data-label="المعمل"><svg class="backlink-i" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>رجوع إلى المعمل</span></a>
+</article>
+</main>
+<footer class="site-foot">
+  <div class="wrap foot-in">
+    <div>
+      <b>ديوان المعرفة</b> — من المفهوم إلى التجربة
+      <div class="muted small">قسم علمي داخل انفراد · <a href="https://infiradev.com">infiradev.com</a> · <a href="mailto:info@infiradev.com">info@infiradev.com</a></div>
+    </div>
+    <div class="muted small">
+      <a href="../about.html">سياسة التحرير والمصادر</a> ·
+      <a href="../terms/">المصطلحات</a> ·
+      <a href="../lab/">المعمل الافتراضي</a>
+    </div>
+  </div>
+</footer>
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>
