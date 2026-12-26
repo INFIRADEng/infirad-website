@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="384" viewBox="0 0 760 384" role="img" aria-labelledby="t">
+<title id="t">طول المدخل في الأنبوب: صفحي مقابل مضطرب</title>
+<rect width="760" height="384" fill="#ffffff"/>
+<g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
+<text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">طول المدخل في الأنبوب: صفحي مقابل مضطرب</text>
+<text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">El = Le/D — ماء عند 20 °م</text>
+<text x="380" y="84" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">صفحي: 0.06·Re · مضطرب: 4.4·Re^(1/6)</text>
+<text x="740" y="138" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start">صفحي · Re = 99.6</text>
+<rect x="634.7" y="146" width="105.3" height="14" fill="#c2410c" fill-opacity="0.85" rx="6"/>
+<text x="624.7" y="158" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="end" direction="ltr">⁨5.98 قطر⁩</text>
+<text x="740" y="196" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start">مضطرب · Re = 49,830</text>
+<rect x="270" y="204" width="470" height="14" fill="#0e7490" fill-opacity="0.85" rx="6"/>
+<text x="260" y="216" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="end" direction="ltr">⁨26.7 قطر⁩</text>
+<line x1="740" y1="250" x2="270" y2="250" stroke="#cbd5d9" stroke-width="1"/>
+<text x="740" y="274" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">0</text>
+<text x="505" y="274" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">13.3</text>
+<text x="270" y="274" font-size="17" font-weight="400" fill="#5d7079" text-anchor="end">26.7</text>
+<text x="505" y="300" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">طول المدخل مقسومًا على القطر Le/D</text>
+<text x="380" y="334" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">تطبيق ارتباط الصفحي خطأً على Re = 49,830 يعطي 2,990 قطرًا</text>
+<text x="380" y="358" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الماء: D = 10 مم عند 0.01 م/ث صفحي · D = 50 مم عند 1 م/ث مضطرب</text>
+</g></svg>

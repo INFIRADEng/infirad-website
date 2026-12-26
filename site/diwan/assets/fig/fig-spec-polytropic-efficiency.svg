@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="500" viewBox="0 0 760 500" role="img" aria-labelledby="t">
+<title id="t">الكفاءة الأيزونتروبية المكافئة لكفاءة متعددة التغيرات 0.85</title>
+<rect width="760" height="500" fill="#ffffff"/>
+<g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
+<text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">الكفاءة الأيزونتروبية المكافئة لكفاءة متعددة التغيرات 0.85</text>
+<text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">ضاغط هواء جاف من 300 كلفن · k = 1.40</text>
+<text x="380" y="84" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">نسبة الضغط ترتفع والمكافئة تهبط</text>
+<text x="740" y="138" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start">نسبة الضغط 2</text>
+<rect x="303.9" y="146" width="436.1" height="14" fill="#c2410c" fill-opacity="0.85" rx="6"/>
+<text x="293.9" y="158" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="end" direction="ltr">⁨83.5 %⁩</text>
+<text x="740" y="196" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start">نسبة الضغط 4</text>
+<rect x="312.3" y="204" width="427.7" height="14" fill="#0e7490" fill-opacity="0.85" rx="6"/>
+<text x="302.3" y="216" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="end" direction="ltr">⁨81.9 %⁩</text>
+<text x="740" y="254" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start">نسبة الضغط 8</text>
+<rect x="321.2" y="262" width="418.8" height="14" fill="#a16207" fill-opacity="0.85" rx="6"/>
+<text x="311.2" y="274" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="end" direction="ltr">⁨80.2 %⁩</text>
+<text x="740" y="312" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start">نسبة الضغط 20</text>
+<rect x="333.2" y="320" width="406.8" height="14" fill="#1e3a5f" fill-opacity="0.85" rx="6"/>
+<text x="323.2" y="332" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="end" direction="ltr">⁨77.9 %⁩</text>
+<line x1="740" y1="366" x2="270" y2="366" stroke="#cbd5d9" stroke-width="1"/>
+<text x="740" y="390" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">0</text>
+<text x="505" y="390" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">45</text>
+<text x="270" y="390" font-size="17" font-weight="400" fill="#5d7079" text-anchor="end">90</text>
+<text x="505" y="416" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الكفاءة الأيزونتروبية المكافئة (%)</text>
+<text x="380" y="450" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">كفاءة المرحلة 0.85 ثابتة: المكافئة أقل بـ4.8 نقاط عند نسبة 8</text>
+<text x="380" y="474" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">وفي التمدد تنقلب: 0.89 تعطي 91.7% أيزونتروبية عند نسبة 8</text>
+</g></svg>
