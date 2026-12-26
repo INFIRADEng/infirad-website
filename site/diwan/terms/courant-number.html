@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>عدد كورانت: حدّ الخطوة الزمنية في المحاكاة العددية — ديوان المعرفة</title>
+  <meta name="description" content="عدد كورانت هو نسبة المسافة التي يقطعها المائع في خطوة زمنية إلى عرض خلية الشبكة. على خلية 1 مم وسرعة هواء 2 م/ث يكون حدّ الحمل 0.5 ms، بينما يقيّد التوصيل الحراري في الهواء الخطوة بـ22.5 ms وفي الماء السائل عند 100 °م بـ2.98 s." />
+  <link rel="stylesheet" href="../assets/css/tokens.css" />
+  <link rel="stylesheet" href="../assets/css/site.css" />
+
+  <link rel="canonical" href="https://infiradev.com/diwan/terms/courant-number.html" />
+  <link rel="icon" href="https://infiradev.com/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" sizes="192x192" href="https://infiradev.com/assets/favicon-192.png" />
+  <link rel="apple-touch-icon" href="https://infiradev.com/assets/apple-touch-icon.png" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://infiradev.com/#organization","name":"INFIRAD","alternateName":["انفِراد","انفراد"],"url":"https://infiradev.com/","logo":{"@type":"ImageObject","url":"https://infiradev.com/assets/logo-bilingual.png","width":990,"height":320},"slogan":"من الفكرة إلى اليقين","foundingDate":"2025","email":"info@infiradeng.com","telephone":"+966557748982","address":{"@type":"PostalAddress","addressLocality":"Riyadh","addressCountry":"SA"},"sameAs":["https://www.linkedin.com/company/infirad/"],"knowsAbout":["Engineering services","Engineering Services Provider (ESP)","Process design","Process simulation","Computational fluid dynamics","Thermal analysis","Independent engineering review","Specialized AI agents","Workflow automation","Traffic simulation"]},{"@type":"WebPage","@id":"https://infiradev.com/diwan/terms/courant-number.html#webpage","url":"https://infiradev.com/diwan/terms/courant-number.html","name":"عدد كورانت: حدّ الخطوة الزمنية في المحاكاة العددية — ديوان المعرفة","description":"عدد كورانت هو نسبة المسافة التي يقطعها المائع في خطوة زمنية إلى عرض خلية الشبكة. على خلية 1 مم وسرعة هواء 2 م/ث يكون حدّ الحمل 0.5 ms، بينما يقيّد التوصيل الحراري في الهواء الخطوة بـ22.5 ms وفي الماء السائل عند 100 °م بـ2.98 s.","inLanguage":"ar","isPartOf":{"@id":"https://infiradev.com/#website"},"about":{"@id":"https://infiradev.com/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"انفراد","item":"https://infiradev.com/"},{"@type":"ListItem","position":2,"name":"ديوان المعرفة","item":"https://infiradev.com/diwan/"},{"@type":"ListItem","position":3,"name":"عدد كورانت: حدّ الخطوة الزمنية في المحاكاة العددية — ديوان المعرفة","item":"https://infiradev.com/diwan/terms/courant-number.html"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+<header class="site-head">
+  <div class="wrap head-in">
+    <div class="brand-lockup">
+      <a class="brand" href="https://infiradev.com/" aria-label="انفراد، الموقع الرئيسي">
+        <img src="https://infiradev.com/assets/logo-bilingual.png" alt="انفراد · INFIRAD" width="990" height="320" />
+      </a>
+      <a class="diwan-name" href="../">ديوان المعرفة</a>
+    </div>
+    <nav class="nav" aria-label="أقسام ديوان المعرفة"><a href="../terms/" aria-current="page">المصطلحات</a><a href="../articles/">مقالات</a><a href="../domains/">المجالات</a><a href="../lab/">المعمل</a><a href="../about.html">عن الديوان</a></nav>
+    <nav class="head-actions" aria-label="الرجوع والموقع الرئيسي">
+      <a href="../" data-back><span aria-hidden="true">→</span> رجوع</a>
+      <a href="https://infiradev.com/">موقع انفراد الرئيسي</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<article class="wrap article">
+  <a class="backlink" href="../terms/" data-back data-label="المصطلحات"><svg class="backlink-i" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>رجوع إلى المصطلحات</span></a>
+  <nav class="crumbs" aria-label="المسار">
+    <a href="../terms/">المصطلحات</a> · <a href="../domains/engineering.html">الهندسة</a>
+  </nav>
+  <h1 class="page-h">عدد كورانت: حدّ الخطوة الزمنية في المحاكاة العددية</h1>
+  <p class="term-en" dir="ltr">Courant number (CFL condition)</p>
+  <p class="definition">عدد كورانت هو نسبة المسافة التي يقطعها المائع في خطوة زمنية إلى عرض خلية الشبكة. على خلية 1 مم وسرعة هواء 2 م/ث يكون حدّ الحمل 0.5 ms، بينما يقيّد التوصيل الحراري في الهواء الخطوة بـ22.5 ms وفي الماء السائل عند 100 °م بـ2.98 s.</p>
+  <div class="prose"><p>عدد كورانت (Courant number) رقم لامبعد يقيس ما إذا كانت الخطوة الزمنية في شبكة الحلّ تسمح للمعلومة بأن تتبع المعادلة الحاكمة. صورته في الحمل أحادي البعد C = uΔt/Δx؛ فإذا كانت سرعة المائع 2 م/ث وخلية الشبكة 1 مم فإن الخطوة التي تقطع فيها المعلومة خلية كاملة هي 0.5 ms وعندها C = 1، وهو الحدّ الأعلى في أغلب الصيغ الصريحة. واختيار خطوة 0.25 ms على الحالة نفسها يعطي C = 0.5.</p><p>في التوصيل الحراري تقوم الانتشارية الحرارية α مقام السرعة، ويصير شرط الصيغة الصريحة أحادية البعد Δt ≤ Δx²/(2α). للهواء الجاف عند 300 K و1 بار انتشارية 22.18×10⁻⁶ m²/s، فعلى خلية 1 مم يكون أقصى خطوة 22.5 ms. وللماء السائل عند 100 °م انتشارية 0.168×10⁻⁶ m²/s فيكون الحدّ 2.98 s على الخلية نفسها. المقارنة تكشف أي الحدّين يحكم الشبكة: على هذه الخلية يحكم الحملُ الهواءَ بحدّ 0.5 ms قبل أن يقترب حدّ التوصيل 22.5 ms من المطالبة به؛ ولو اختيرت خطوة بينهما لبقي الشرط التوصيلي مستوفًى وخرج حلّ الحمل عن الاستقرار.</p><p>الحدّ ليس خصيصة للمائع وحده بل عقد بين الشبكة والصيغة: تنصيف الخلية يقسّم حدّ الحمل على اثنين ويقسّم حدّ التوصيل على أربعة. ولمّا كان الجريان في الأنظمة الحرارية يجمع الحمل والتوصيل، فإن الخطوة المقبولة هي الأصغر من الحدّين لا أحدهما. وبلوغ C = 1 لا يعني دقة: الحلّ المستقر عند C = 0.8 قد يكون مشوَّهًا بالأخطاء العددية؛ فالشرط استقرار لا إجازة دقة.</p></div>
+  <div class="depth" aria-label="شرح معمّق"><section class="depth-sec">
+    <h2>كيف تعمل الظاهرة؟</h2>
+    <p>في الصيغة الصريحة تُحسب قيمة الخلية في الخطوة التالية من جيرانها في الخطوة الحالية وحدها، فتتقدّم المعلومة العددية خلية واحدة كل خطوة. أما المعادلة الفيزيائية فتتقدّم المعلومة مسافة uΔt. حين تتجاوز uΔt عرض الخلية (C &gt; 1) تصبح الخلية عاجزة عن رؤية ما يؤثر فيها في الوقت نفسه، فيتضخّم الخطأ الأقصى من خطوة إلى أخرى عند أغلب الصيغ. وفي التوصيل تكون آلية التجزيء نفسها: معامل الخلية المجاورة في الصيغة الصريحة يساوي αΔt/Δx²، فإذا تجاوز نصفًا انقلبت إشارة المعامل وفقد الحلّ إيجابيته وبدأ يتضخّم بدل أن يخمد.</p>
+  </section><section class="depth-sec">
+    <h2>العلاقة بالأرقام</h2>
+    <p>C = uΔt/Δx؛ عند u = 2 م/ث وΔt = 0.25 ms وΔx = 1 مم يكون C = 0.5. وحدّ الحمل (C = 1) على الخلية نفسها 0.5 ms. وللتوصيل Δt ≤ Δx²/(2α) في بعد واحد: للهواء عند 300 K (α = 22.18×10⁻⁶ m²/s) الحدّ 22.5 ms، وللماء عند 100 °م (α = 0.168×10⁻⁶ m²/s) الحدّ 2.98 s. وفي بعدين تصبح الصيغة الصريحة خمس نقاط بحدّ Δt ≤ Δx²/(4α)، وفي ثلاثة أبعاد بحدّ Δx²/(6α).</p>
+  </section><section class="depth-sec">
+    <h2>مفاهيم متقاربة</h2>
+    <p>عدد كورانت ليس عددي رينولدز أو بيكليه: تلك أعداد فيزيائية تقارن قوى المائع، أما كورانت فيقارن خطوة الحلّ بعرض الشبكة. وليس الشرط نفسه في كل مكان: في معادلة الحمل والتوصيل معًا يضاف إليه قيد الانتشار αΔt/Δx² ≤ 1/2، وكلاهما يُحسب منفصلًا وقد يحكم أشدّهما. وليس عتبة دقة: C &lt; 1 يضمن الاستقرار الخطي ولا يضمن أن شبكة خشنة تحلّ التدرّج الحاد. ولذلك يُقارن حدّ الشبكة بحدّ الاستقرار ثم تُختار الخطوة الأصغر.</p>
+  </section><section class="depth-sec">
+    <h2>حدود التطبيق</h2>
+    <p>الحدّ يعتمد على الصيغة: الصيغ الضمنية تتجاوز حدّ التوصيل للاستقرار لكن تبقى مقيّدة بدقة التغيّر الزمني؛ والشبكات غير المنتظمة تُحسب خطوتها بأصغر خلية لا بمتوسطها؛ وفي الشبكات غير المنظّمة يُقاس الشرط لكل وجه باتجاهه. وقيمة C ≤ 1 شائعة لصيغ الحمل الصريحة لكنها ليست قانونًا كونيًّا: بيّن ليونارد في تقرير NASA أن صيغ الحجم المحدود المحافظة في بعد واحد يمكن أن تبقى مستقرة عند أعداد كورانت أكبر من واحد، وأن الشرط في جوهره قيد على الاستيفاء لا شرط استقرار. كما أن الحدّ لا يغطي التحوّل الطوري أو خصائص متغيّرة مع الحرارة.</p>
+  </section></div>
+  <section class="figures" aria-label="الرسوم التوضيحية">
+  <figure class="fig" id="fig-1">
+    <img class="fig-img" src="../assets/fig/fig-spec-courant-number.svg" alt="لوحة أعمدة أفقية بعمودين على خلية 1 مم: 0.5 ms للحمل بسرعة 2 م/ث عند عدد كورانت 1، و22.5 ms للتوصيل في الهواء عند 300 K، وفي التذييل حدّ الماء 2.98 s." loading="lazy" />
+    <figcaption><b>الشكل 1.</b> حدّ الخطوة الزمنية على خلية 1 مم: الحمل بسرعة 2 م/ث يقيّدها بـ0.5 ms عند C = 1، والتوصيل الحراري في الهواء عند 300 K يقيّدها بـ22.5 ms.
+      <span class="credit muted small">· من عمل انفراد — رسم مولَّد من أرقام المصدر</span>
+    </figcaption>
+  </figure>
+</section>
+  <table class="facts">
+  <caption>أرقام مسنَدة إلى مصادرها</caption>
+  <thead><tr><th scope="col">الكمية</th><th scope="col">القيمة</th><th scope="col">المصدر</th></tr></thead>
+  <tbody><tr>
+      <th scope="row">الانتشارية الحرارية للهواء الجاف عند 300 K و1 بار</th>
+      <td>22.18 <span class="unit">×10⁻⁶ m²/s</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">الانتشارية الحرارية للماء السائل عند 100 °م</th>
+      <td>0.168 <span class="unit">×10⁻⁶ m²/s</span></td>
+      <td><a class="ref" href="#src-2">[2]</a></td>
+    </tr><tr>
+      <th scope="row">أقصى خطوة زمنية للجريان عند 2 م/ث على خلية 1 مم وعدد كورانت 1</th>
+      <td>0.5 <span class="unit">ms</span></td>
+      <td><a class="ref" href="#src-3">[3]</a></td>
+    </tr><tr>
+      <th scope="row">أقصى خطوة زمنية للتوصيل في الهواء عند 300 K على خلية 1 مم</th>
+      <td>22.5 <span class="unit">ms</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">أقصى خطوة زمنية للتوصيل في الماء عند 100 °م على خلية 1 مم</th>
+      <td>2.98 <span class="unit">s</span></td>
+      <td><a class="ref" href="#src-2">[2]</a></td>
+    </tr><tr>
+      <th scope="row">عدد كورانت عند خطوة 0.25 ms وسرعة 2 م/ث وخلية 1 مم</th>
+      <td>0.5 <span class="unit">بلا بُعد</span></td>
+      <td><a class="ref" href="#src-3">[3]</a></td>
+    </tr></tbody>
+</table>
+  <section class="sources" aria-labelledby="src-h">
+  <h2 id="src-h">المصادر</h2>
+  <ol class="src-list"><li id="src-1">
+      <span class="src-num">1</span>
+      <span>Dry Air - Thermodynamic and Physical Properties — The Engineering ToolBox.
+      <a href="https://www.engineeringtoolbox.com/dry-air-properties-d_973.html" rel="noopener nofollow" target="_blank">www.engineeringtoolbox.com/dry-air-properties-d_973.html</a>
+      <span class="muted small">· اطُّلع عليه 2026-12-17</span></span>
+    </li><li id="src-2">
+      <span class="src-num">2</span>
+      <span>Water - Thermal Diffusivity vs. Temperature and Pressure — The Engineering ToolBox.
+      <a href="https://www.engineeringtoolbox.com/water-steam-thermal-diffusivity-d_2058.html" rel="noopener nofollow" target="_blank">www.engineeringtoolbox.com/water-steam-thermal-diffusivity-d_2058.html</a>
+      <span class="muted small">· اطُّلع عليه 2026-12-17</span></span>
+    </li><li id="src-3">
+      <span class="src-num">3</span>
+      <span>Large time-step stability of explicit one-dimensional advection schemes — NASA Technical Reports Server (NTRS).
+      <a href="https://ntrs.nasa.gov/api/citations/19940005907/downloads/19940005907.pdf" rel="noopener nofollow" target="_blank">ntrs.nasa.gov/api/citations/19940005907/downloads/19940005907.pdf</a>
+      <span class="muted small">· اطُّلع عليه 2026-12-17</span></span>
+    </li><li id="src-4">
+      <span class="src-num">4</span>
+      <span>Coupling a Computational Fluid Dynamics Model to a Spacecraft Thermal System Model for the DraMS Instrument Thermal Analysis (ICES-2024-103) — NASA Technical Reports Server (NTRS).
+      <a href="https://ntrs.nasa.gov/api/citations/20240005590/downloads/ICES-2024-103-Final.pdf" rel="noopener nofollow" target="_blank">ntrs.nasa.gov/api/citations/20240005590/downloads/ICES-2024-103-Final.pdf</a>
+      <span class="muted small">· اطُّلع عليه 2026-12-17</span></span>
+    </li></ol>
+</section>
+  <section class="cite-block" aria-labelledby="cite-h">
+  <h2 id="cite-h">استشهد بهذا المصطلح</h2>
+  <p class="muted small">الصيغتان مبنيتان من بيانات الصفحة نفسها: العنوان والتاريخ ورابط النسخة المنشورة.</p>
+  <div class="cite-row">
+    <span class="cite-label">APA</span>
+    <pre class="cite-text" id="cite-apa" dir="ltr">عدد كورانت: حدّ الخطوة الزمنية في المحاكاة العددية — Courant number (CFL condition). (2026). ديوان المعرفة — انفراد. https://infiradev.com/diwan/terms/courant-number.html</pre>
+    <button type="button" class="cite-copy" data-copy="cite-apa">نسخ</button>
+  </div>
+  <div class="cite-row">
+    <span class="cite-label">BibTeX</span>
+    <pre class="cite-text" id="cite-bib" dir="ltr">@misc{courant-number2026,
+  title        = {عدد كورانت: حدّ الخطوة الزمنية في المحاكاة العددية},
+  titleaddon   = {Courant number (CFL condition)},
+  howpublished = {{ديوان المعرفة — انفراد} — مرجع علمي عربي},
+  year         = {2026},
+  url          = {https://infiradev.com/diwan/terms/courant-number.html},
+  urldate      = {2026-12-26},
+  note         = {مراجعة علمية: ديوان · تكليف المالك 2026-12-26 — العملية اليومية}
+}</pre>
+    <button type="button" class="cite-copy" data-copy="cite-bib">نسخ</button>
+  </div>
+</section>
+  <section class="related">
+    <h2 class="section-h">مصطلحات في المجال نفسه</h2>
+    <div class="grid"><article class="card">
+  <a class="card-link" href="../terms/polytropic-efficiency.html">
+    <h3>الكفاءة متعددة التغيرات: 0.85 في الضاغط تعني 80.2% أيزونتروبية عند نسبة ضغط 8</h3>
+    <p class="clamp">الكفاءة متعددة التغيرات تقيس كل مرحلة ضغط صغيرة على حدة، فلا تتغير بنسبة الضغط الكلية. عند 0.85 يهبط ما يُقرأ على الضاغط أيزونتروبيًّا إلى 80.2% عند نسبة ضغط 8، و77.9% عند 20، و83.5% عند 2؛ وفي التوربين ينقلب الاتجاه: 0.89 تعطي 91.7% أيزونتروبية عند تمدد بنسبة 8.</p>
+  </a>
+  <div class="card-meta">
+    <span class="chip">الهندسة</span>
+    <span class="src-count" title="عدد المصادر">المصادر: 4</span>
+  </div>
+</article>
+    <article class="card">
+  <a class="card-link" href="../terms/rotating-packed-bed.html">
+    <h3>الطبق الحشوي الدوّار: ارتفاع وحدة انتقال أقصر 13–30 ضعفًا من الأبراج التقليدية</h3>
+    <p class="clamp">الطبق الحشوي الدوّار (Higee) متصل غاز–سائل يدير حشوة حلقية فيقوم حقل الطرد المركزي فيها مقام الجاذبية. في تقرير وزارة الطاقة الأمريكية (1992) أعطت حقول 50–272 ضعف g ارتفاع وحدة انتقال (HTU) أقصر 13–30 ضعفًا من الأبراج التقليدية عند معدل تدفق سائل مماثل.</p>
+  </a>
+  <div class="card-meta">
+    <span class="chip">الهندسة</span>
+    <span class="src-count" title="عدد المصادر">المصادر: 4</span>
+  </div>
+</article>
+    <article class="card">
+  <a class="card-link" href="../terms/joule-thomson-coefficient.html">
+    <h3>معامل جول–طومسون: لماذا يبرّد خفضُ الضغط الغازَ ويدفئ الماء</h3>
+    <p class="clamp">معامل جول–طومسون معدّل تغيّر حرارة المائع عند خفض ضغطه بإنثالبي ثابت: للماء السائل عند 298.15 K و0.1 MPa قيمته -0.22147 K/MPa فيدفأ 0.1986 K عند الهبوط من 1.0 إلى 0.1 MPa، وللنيتروجين عند 300 K قيمته 2.1197 K/MPa فيهبط 1.8857 K، وتنقلب إشارته عند 607.3 K.</p>
+  </a>
+  <div class="card-meta">
+    <span class="chip">الهندسة</span>
+    <span class="src-count" title="عدد المصادر">المصادر: 10</span>
+  </div>
+</article></div>
+  </section>
+  
+  <p class="reviewline muted small">راجعه: ديوان · تكليف المالك 2026-12-26 — العملية اليومية · 2026-12-26 · آخر تحديث 2026-12-17</p>
+</article>
+</main>
+<footer class="site-foot">
+  <div class="wrap foot-in">
+    <div>
+      <b>ديوان المعرفة</b> — من المفهوم إلى التجربة
+      <div class="muted small">قسم علمي داخل انفراد · <a href="https://infiradev.com">infiradev.com</a> · <a href="mailto:info@infiradev.com">info@infiradev.com</a></div>
+    </div>
+    <div class="muted small">
+      <a href="../about.html">سياسة التحرير والمصادر</a> ·
+      <a href="../terms/">المصطلحات</a> ·
+      <a href="../lab/">المعمل الافتراضي</a>
+    </div>
+  </div>
+</footer>
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>
