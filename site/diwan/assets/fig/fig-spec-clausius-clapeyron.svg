@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="514" viewBox="0 0 760 514" role="img" aria-labelledby="t">
+<title id="t">ضغط البخار المشبع مقابل الحرارة: الجدول ومعادلة كلاوزيوس وكلابيرون</title>
+<rect width="760" height="514" fill="#ffffff"/>
+<g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
+<text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">ضغط البخار المشبع مقابل الحرارة: الجدول ومعادلة كلاوزيوس وكلابيرون</text>
+<text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">معادلة ك.ك. تمسّ جدول البخار عند مرساتيها (99.6 °م/100 كيلوباسكال و151.8 °م/500) ثم تنحرف خارجَهما</text>
+<text x="380" y="84" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الانحراف نحو 4 في المئة قرب 1000 كيلوباسكال ويتسع كلما ابتعد المدى لأن حرارة التبخير نفسها تتغير مع الحرارة</text>
+<line x1="96" y1="130" x2="96" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="96" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">100</text>
+<line x1="208.4" y1="130" x2="208.4" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="208.4" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">120</text>
+<line x1="320.8" y1="130" x2="320.8" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="320.8" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">140</text>
+<line x1="433.2" y1="130" x2="433.2" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="433.2" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">160</text>
+<line x1="545.6" y1="130" x2="545.6" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="545.6" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">180</text>
+<line x1="658" y1="130" x2="658" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="658" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">200</text>
+<line x1="96" y1="400" x2="658" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="670" y="406" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">0</text>
+<line x1="96" y1="332.5" x2="658" y2="332.5" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="670" y="338.5" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">400</text>
+<line x1="96" y1="265" x2="658" y2="265" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="670" y="271" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">800</text>
+<line x1="96" y1="197.5" x2="658" y2="197.5" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="670" y="203.5" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">1200</text>
+<line x1="96" y1="130" x2="658" y2="130" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="670" y="136" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">1600</text>
+<line x1="96" y1="130" x2="96" y2="400" stroke="#1b2a2f" stroke-width="1.5"/>
+<line x1="96" y1="400" x2="658" y2="400" stroke="#1b2a2f" stroke-width="1.5"/>
+<path d="M93.8,383.1 L108.9,381.4 L135.9,378.1 L160.1,374.7 L181.4,371.3 L200.5,367.9 L226.9,362.9 L257.3,356.1 L271.3,352.8 L297.2,346 L320.2,339.3 L338.2,332.5 L360.7,325.8 L378.7,319 L387.1,315.6 L407.9,307.2 L426.5,298.8 L444.4,290.3 L461.3,281.9 L477,273.4 L491.6,265 L505.7,256.6 L519.7,248.1 L532.7,239.7 L545,231.3 L556.8,222.8 L579.3,205.9 L600.7,189.1 L610.8,180.6 L648.4,146.9" fill="none" stroke="#c2410c" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="106" y1="174" x2="142" y2="174" stroke="#c2410c" stroke-width="2.5"/>
+<text x="150" y="180" font-size="17" font-weight="600" fill="#c2410c" text-anchor="start" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">الجدول</text>
+<path d="M96,382.9 L124.1,379.6 L152.2,375.9 L180.3,371.6 L208.4,366.7 L236.5,361 L264.6,354.6 L292.7,347.3 L320.8,339.1 L348.9,329.8 L377,319.4 L405.1,308.6 L433.2,296.6 L461.3,283.4 L489.4,268.8 L517.5,252.9 L545.6,235.4 L573.7,216.2 L601.8,195.3 L629.9,172.6 L658,147.9" fill="none" stroke="#0e7490" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="106" y1="198" x2="142" y2="198" stroke="#0e7490" stroke-width="2.5"/>
+<text x="150" y="204" font-size="17" font-weight="600" fill="#0e7490" text-anchor="start" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">المعادلة</text>
+<text x="377" y="454" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">حرارة التشبع (°م)</text>
+<text x="96" y="108" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start" direction="ltr">الضغط المطلق (كيلوباسكال)</text>
+<text x="380" y="488" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">المصدر: جدول البخار المشبع من Engineering ToolBox؛ الميل بين 100 و500 يعطي حرارة تبخير 2,253.9 كيلوجول/كغ مقابل 2,258 في الجدول</text>
+</g></svg>

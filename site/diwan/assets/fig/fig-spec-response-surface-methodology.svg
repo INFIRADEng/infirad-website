@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="452" viewBox="0 0 760 452" role="img" aria-labelledby="t">
+<title id="t">مستويات العامل الواحد في تصاميم سطح الاستجابة</title>
+<rect width="760" height="452" fill="#ffffff"/>
+<g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
+<text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">مستويات العامل الواحد في تصاميم سطح الاستجابة</text>
+<text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">المركزي المحيطي والداخلي خمسة مستويات؛ الأوجه وبوكس-بنكن ثلاثة</text>
+<text x="740" y="138" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start">مركزي محيطي CCC</text>
+<rect x="270" y="146" width="470" height="14" fill="#c2410c" fill-opacity="0.85" rx="6"/>
+<text x="260" y="158" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="end" direction="ltr">⁨5 مستوى لكل عامل⁩</text>
+<text x="740" y="196" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start">مركزي داخلي CCI</text>
+<rect x="270" y="204" width="470" height="14" fill="#0e7490" fill-opacity="0.85" rx="6"/>
+<text x="260" y="216" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="end" direction="ltr">⁨5 مستوى لكل عامل⁩</text>
+<text x="740" y="254" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start">مركزي الأوجه CCF</text>
+<rect x="458" y="262" width="282" height="14" fill="#a16207" fill-opacity="0.85" rx="6"/>
+<text x="448" y="274" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="end" direction="ltr">⁨3 مستوى لكل عامل⁩</text>
+<text x="740" y="312" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start">بوكس-بنكن</text>
+<rect x="458" y="320" width="282" height="14" fill="#1e3a5f" fill-opacity="0.85" rx="6"/>
+<text x="448" y="332" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="end" direction="ltr">⁨3 مستوى لكل عامل⁩</text>
+<line x1="740" y1="366" x2="270" y2="366" stroke="#cbd5d9" stroke-width="1"/>
+<text x="740" y="390" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">0</text>
+<text x="505" y="390" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">2.5</text>
+<text x="270" y="390" font-size="17" font-weight="400" fill="#5d7079" text-anchor="end">5</text>
+<text x="380" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">في CCF تقع نقاط النجمة على منتصف أوجه المكعب أي عند ±1؛ والتصاميم الثلاثة المنقسمة تقبل الحذف بلا تغيير في تعريفاتها</text>
+</g></svg>
