@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="514" viewBox="0 0 760 514" role="img" aria-labelledby="t">
+<title id="t">الكفاءة الحرارية المثالية لدورة برايتون مقابل نسبة الضغط</title>
+<rect width="760" height="514" fill="#ffffff"/>
+<g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
+<text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">الكفاءة الحرارية المثالية لدورة برايتون مقابل نسبة الضغط</text>
+<text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">η = 1 − 1/rp^((k−1)/k) بثابت نسبة الحرارة النوعية للهواء k = 1.4</text>
+<text x="380" y="84" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الكفاءة لا تعتمد على حرارة الاحتراق؛ الشغل النوعي هو الذي يتأثر بها</text>
+<line x1="96" y1="130" x2="96" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="96" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">4</text>
+<line x1="139.2" y1="130" x2="139.2" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="139.2" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">6</text>
+<line x1="182.5" y1="130" x2="182.5" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="182.5" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">8</text>
+<line x1="225.7" y1="130" x2="225.7" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="225.7" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">10</text>
+<line x1="268.9" y1="130" x2="268.9" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="268.9" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">12</text>
+<line x1="312.2" y1="130" x2="312.2" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="312.2" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">14</text>
+<line x1="355.4" y1="130" x2="355.4" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="355.4" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">16</text>
+<line x1="398.6" y1="130" x2="398.6" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="398.6" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">18</text>
+<line x1="441.8" y1="130" x2="441.8" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="441.8" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">20</text>
+<line x1="485.1" y1="130" x2="485.1" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="485.1" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">22</text>
+<line x1="528.3" y1="130" x2="528.3" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="528.3" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">24</text>
+<line x1="571.5" y1="130" x2="571.5" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="571.5" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">26</text>
+<line x1="614.8" y1="130" x2="614.8" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="614.8" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">28</text>
+<line x1="658" y1="130" x2="658" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="658" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">30</text>
+<line x1="96" y1="400" x2="658" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="670" y="406" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">0</text>
+<line x1="96" y1="361.4" x2="658" y2="361.4" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="670" y="367.4" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">10</text>
+<line x1="96" y1="322.9" x2="658" y2="322.9" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="670" y="328.9" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">20</text>
+<line x1="96" y1="284.3" x2="658" y2="284.3" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="670" y="290.3" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">30</text>
+<line x1="96" y1="245.7" x2="658" y2="245.7" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="670" y="251.7" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">40</text>
+<line x1="96" y1="207.1" x2="658" y2="207.1" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="670" y="213.1" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">50</text>
+<line x1="96" y1="168.6" x2="658" y2="168.6" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="670" y="174.6" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">60</text>
+<line x1="96" y1="130" x2="658" y2="130" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="670" y="136" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">70</text>
+<line x1="96" y1="130" x2="96" y2="400" stroke="#1b2a2f" stroke-width="1.5"/>
+<line x1="96" y1="400" x2="658" y2="400" stroke="#1b2a2f" stroke-width="1.5"/>
+<path d="M96,273.9 L139.2,245.3 L182.5,227.2 L225.7,214.1 L268.9,204.1 L312.2,195.6 L355.4,189 L398.6,183.2 L441.8,178.2 L485.1,173.6 L528.3,169.7 L571.5,166.3 L614.8,163.2 L658,160.1" fill="none" stroke="#c2410c" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="377" y="454" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">نسبة ضغط الضاغط (rp)</text>
+<text x="96" y="108" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start" direction="ltr">الكفاءة الحرارية المثالية (%)</text>
+<text x="380" y="488" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">المعادلة من صفحة Carnot, Otto, Diesel and Joule Cycles في Engineering ToolBox؛ الحساب: ديوان المعرفة</text>
+</g></svg>

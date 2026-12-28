@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="466" viewBox="0 0 760 466" role="img" aria-labelledby="t">
+<title id="t">كثافة ثاني أكسيد الكربون فوق الحرجة عند 313.15 كلفن</title>
+<rect width="760" height="466" fill="#ffffff"/>
+<g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
+<text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">كثافة ثاني أكسيد الكربون فوق الحرجة عند 313.15 كلفن</text>
+<text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">بيانات NIST WebBook لثلاث استوائيات ضغط عند الحرارة نفسها</text>
+<text x="380" y="84" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الحالة في الصفوف الثلاثة supercritical: لا خطّ تكاثف يفصل الغاز عن السائل</text>
+<text x="740" y="138" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start">7.5 ميغاباسكال</text>
+<rect x="604" y="146" width="136" height="14" fill="#c2410c" fill-opacity="0.85" rx="6"/>
+<text x="594" y="158" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="end" direction="ltr">⁨231.53 كغم/م³⁩</text>
+<text x="740" y="196" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start">10 ميغاباسكال</text>
+<rect x="370.7" y="204" width="369.3" height="14" fill="#0e7490" fill-opacity="0.85" rx="6"/>
+<text x="360.7" y="216" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="end" direction="ltr">⁨628.61 كغم/م³⁩</text>
+<text x="740" y="254" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start">12.5 ميغاباسكال</text>
+<rect x="310.4" y="262" width="429.6" height="14" fill="#a16207" fill-opacity="0.85" rx="6"/>
+<text x="300.4" y="274" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="end" direction="ltr">⁨731.2 كغم/م³⁩</text>
+<line x1="740" y1="308" x2="270" y2="308" stroke="#cbd5d9" stroke-width="1"/>
+<text x="740" y="332" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">0</text>
+<text x="505" y="332" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">400</text>
+<text x="270" y="332" font-size="17" font-weight="400" fill="#5d7079" text-anchor="end">800</text>
+<text x="380" y="358" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الكثافة عند 313.15 كلفن</text>
+<text x="380" y="382" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">رفع الضغط بمقدار الثلث من 7.5 إلى 10 ميغاباسكال ضاعف الكثافة 2.72 مرة</text>
+<text x="380" y="416" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">القيم من حساب NIST Chemistry WebBook لثاني أكسيد الكربون (المعرِّف C124389)،</text>
+<text x="380" y="440" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">والنسبة 2.72 محسوبة من القيمتين الخام 628.61 و231.53</text>
+</g></svg>
