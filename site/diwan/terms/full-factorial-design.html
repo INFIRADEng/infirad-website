@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>التصميم العاملي الكامل 2^k: كل تركيبة تُجرَّب — ديوان المعرفة</title>
+  <meta name="description" content="تصميم يجرّب كل تركيبة من المستويين العالي والمنخفض لكل عامل؛ عدد تشغيلاته 2 مرفوعًا لعدد العوامل، فينمو من 4 عند عاملين إلى 128 عند سبعة، فيُقاطَع بالتجزيء." />
+  <link rel="stylesheet" href="../assets/css/tokens.css" />
+  <link rel="stylesheet" href="../assets/css/site.css" />
+
+  <link rel="canonical" href="https://infiradev.com/diwan/terms/full-factorial-design.html" />
+  <link rel="icon" href="https://infiradev.com/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" sizes="192x192" href="https://infiradev.com/assets/favicon-192.png" />
+  <link rel="apple-touch-icon" href="https://infiradev.com/assets/apple-touch-icon.png" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://infiradev.com/#organization","name":"INFIRAD","alternateName":["انفِراد","انفراد"],"url":"https://infiradev.com/","logo":{"@type":"ImageObject","url":"https://infiradev.com/assets/logo-bilingual.png","width":990,"height":320},"slogan":"من الفكرة إلى اليقين","foundingDate":"2025","email":"info@infiradeng.com","telephone":"+966557748982","address":{"@type":"PostalAddress","addressLocality":"Riyadh","addressCountry":"SA"},"sameAs":["https://www.linkedin.com/company/infirad/"],"knowsAbout":["Engineering services","Engineering Services Provider (ESP)","Process design","Process simulation","Computational fluid dynamics","Thermal analysis","Independent engineering review","Specialized AI agents","Workflow automation","Traffic simulation"]},{"@type":"WebPage","@id":"https://infiradev.com/diwan/terms/full-factorial-design.html#webpage","url":"https://infiradev.com/diwan/terms/full-factorial-design.html","name":"التصميم العاملي الكامل 2^k: كل تركيبة تُجرَّب — ديوان المعرفة","description":"تصميم يجرّب كل تركيبة من المستويين العالي والمنخفض لكل عامل؛ عدد تشغيلاته 2 مرفوعًا لعدد العوامل، فينمو من 4 عند عاملين إلى 128 عند سبعة، فيُقاطَع بالتجزيء.","inLanguage":"ar","isPartOf":{"@id":"https://infiradev.com/#website"},"about":{"@id":"https://infiradev.com/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"انفراد","item":"https://infiradev.com/"},{"@type":"ListItem","position":2,"name":"ديوان المعرفة","item":"https://infiradev.com/diwan/"},{"@type":"ListItem","position":3,"name":"التصميم العاملي الكامل 2^k: كل تركيبة تُجرَّب — ديوان المعرفة","item":"https://infiradev.com/diwan/terms/full-factorial-design.html"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+<header class="site-head">
+  <div class="wrap head-in">
+    <div class="brand-lockup">
+      <a class="brand" href="https://infiradev.com/" aria-label="انفراد، الموقع الرئيسي">
+        <img src="https://infiradev.com/assets/logo-bilingual.png" alt="انفراد · INFIRAD" width="990" height="320" />
+      </a>
+      <a class="diwan-name" href="../">ديوان المعرفة</a>
+    </div>
+    <nav class="nav" aria-label="أقسام ديوان المعرفة"><a href="../terms/" aria-current="page">المصطلحات</a><a href="../articles/">مقالات</a><a href="../domains/">المجالات</a><a href="../lab/">المعمل</a><a href="../about.html">عن الديوان</a></nav>
+    <nav class="head-actions" aria-label="الرجوع والموقع الرئيسي">
+      <a href="../" data-back><span aria-hidden="true">→</span> رجوع</a>
+      <a href="https://infiradev.com/">موقع انفراد الرئيسي</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<article class="wrap article">
+  <a class="backlink" href="../terms/" data-back data-label="المصطلحات"><svg class="backlink-i" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>رجوع إلى المصطلحات</span></a>
+  <nav class="crumbs" aria-label="المسار">
+    <a href="../terms/">المصطلحات</a> · <a href="../domains/engineering.html">الهندسة</a>
+  </nav>
+  <h1 class="page-h">التصميم العاملي الكامل 2^k: كل تركيبة تُجرَّب</h1>
+  <p class="term-en" dir="ltr">Two-level full factorial design (2^k)</p>
+  <p class="definition">تصميم يجرّب كل تركيبة من المستويين العالي والمنخفض لكل عامل؛ عدد تشغيلاته 2 مرفوعًا لعدد العوامل، فينمو من 4 عند عاملين إلى 128 عند سبعة، فيُقاطَع بالتجزيء.</p>
+  <div class="prose"><p>إذا كان على المهندس أن يختبر أثر k عاملٍ على مستويين (عالٍ ومنخفض)، فإن التصميم العاملي الكامل يجري كل التركيبات: 2^k تشغيلة. عاملان يعطيان 4 تشغيلات، وثلاثة 8، وأربعة 16، وخمسة 32، وستة 64، وسبعة 128؛ وهذا هو الجدول 3.2 من دليل NIST/SEMATECH الإحصائي. في الترميز المشفَّر يكون المستويان +1 و−1، فيستوي متوسط كل عمود على الصفر، ثم يجعل التصميم أعمدة العوامل متعامدة زوجيًا؛ أي أن تقدير أثر كل عامل لا يختلط بتقدير آخر، ويُستخرج أثر التفاعل بين عاملين بضرب عموديهما، وهو ما لا يقدّر عليه التجريب بعامل واحد في المرة. ولهذا يُستعمل هذا التصميم للفرز والتحسين، وللإجابة عن سؤال «أي عامل يتغير أثره بوجود العامل الآخر؟».</p></div>
+  <div class="depth" aria-label="شرح معمّق"><section class="depth-sec">
+    <h2>كيف تعمل الظاهرة؟</h2>
+    <p>كل عمود في جدول التصميم متجه من مستوياته ±1، ومجموع عناصره صفر؛ والتصميم الكامل يجعل ضرب أي عمودين في عمود ثالث أو في عمود ثابت مجموع صفري أيضًا، أي أن الأعمدة متعامدة. لذلك تقدر أثر كل عامل كفرق بين متوسط الاستجابة عند مستواه العالي ومتوسطها عند المنخفض، ويُقدَّر التفاعل كفرق بين فرقين. التعامد يحمي التقدير من الخلط: لو أجريت تغييرات لا تؤخذ بالتصميم (عامل واحد في المرة) لاختلط أثر العامل بأثر الزمن أو ما يتغير معه. والتصميم الكامل يسمح بفحص أعلى التفاعلات (ثلاثية وأكثر) بشرط أن تكون التشغيلات كافية، فوجود كل صفّ يجعل موازنة التحليل ممكنة بلا افتراضات شكلية.</p>
+  </section><section class="depth-sec">
+    <h2>العلاقة بالأرقام</h2>
+    <p>جدول NIST: عاملان 2² = 4 تشغيلات، ثلاثة 2³ = 8، أربعة 2⁴ = 16، خمسة 2⁵ = 32، ستة 2⁶ = 64، سبعة 2⁷ = 128. أي أن كل عامل مضاف يضاعف التشغيلات لا يزيدها واحدة؛ فنسبة الزيادة بين 2 عاملين و7 عوامل 128 ÷ 4 = 32 مرة. ولذلك يوصي الدليل نفسه عند خمسة عوامل فأكثر بالتصميمات المجزوءة (نصف التصميم 2^(k−1) أو أقل) أو تصميمات بلَكت-برمن، فتُجرى نصف التشغيلات أو أقل مقابل قبول اختلاط بعض التفاعلات بأثر العامل. ولو رُفع المستويات إلى ثلاثة بثلاثة عوامل لصار الجدول الكامل 3³ = 27 تشغيلة بدل 8، وهذا ثمن تقدير الانحناء التربيعي.</p>
+  </section><section class="depth-sec">
+    <h2>مفاهيم متقاربة</h2>
+    <p>هذا ليس «تجريب عامل واحد في المرة»: ذلك يجرّب تغيير كل عامل على حدة من نقطة أساس ولا يكشف التفاعل، وقد يخطئ في اتجاهه. وهو ليس تصميمًا مجزوءًا: المجزوء يقيّد التشغيلات ويخلط (يُلائِم) بعض التفاعلات مع بعضها تحليلًا يُسمّى الالتباس. وهو ليس تصميم سطح استجابة: العاملي بمستويين يقدّر الخطيات والتفاعلات ولا يرى الانحناء؛ ومن أراد السطح التربيعي أضاف نقاطًا ثلاثية المستويات أو نقاط نجمة. وهو ليس تصميمات بلَكت-برمن التي تُخصص لفرز عوامل كثيرة بأسطر قليلة على حساب تفاعلاتها.</p>
+  </section><section class="depth-sec">
+    <h2>حدود التطبيق</h2>
+    <p>الحدّ الحاكم نموّ التشغيلات أُسّي: ستة عوامل 64، وعشرة عوامل 1,024 تشغيلة، والكلفة والزمن يقطمان الجدول قبل أن يكتمل. ومستويان فقط يعطيان استجابة خطية بين المستويين فلا يظهر الانحناء ولا الدنيا الداخلية، فيُستعمل التصميم للفرز ثم يُتبع بتصميم تربيعي. ويُفترض أن كل تركيبة قابلة للتشغيل وأن ثبات الظروف لا يختلّ أثناء التجربة، فيلزم العشوائية وتكرار نقطة المركز وتقسيم التجارب لدفعات لتقدير الخطأ. وإن استُجيب لضغط الوقت بمقطع مجزوء فليحسب الالتباس كتابةً قبل التجربة لا بعدها.</p>
+  </section></div>
+  <section class="figures" aria-label="الرسوم التوضيحية">
+  <figure class="fig" id="fig-1">
+    <img class="fig-img" src="../assets/fig/fig-spec-full-factorial-design.svg" alt="ستة أعمدة متصاعدة أسّيًّا: 4 و8 و16 و32 و64 و128 تشغيلة لعوامل من اثنين إلى سبعة." loading="lazy" />
+    <figcaption><b>الشكل 1.</b> أعمدة عدد التشغيلات 2^k من 4 عند عاملين إلى 128 عند سبعة عوامل؛ كل عامل مضاف يضاعف التشغيلات.
+      <span class="credit muted small">· من عمل انفراد — رسم مولَّد من أرقام NIST</span>
+    </figcaption>
+  </figure>
+</section>
+  <table class="facts">
+  <caption>أرقام مسنَدة إلى مصادرها</caption>
+  <thead><tr><th scope="col">الكمية</th><th scope="col">القيمة</th><th scope="col">المصدر</th></tr></thead>
+  <tbody><tr>
+      <th scope="row">تشغيلات التصميم العاملي الكامل بعاملين</th>
+      <td>4 <span class="unit">تشغيلة</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">تشغيلات التصميم العاملي الكامل بثلاثة عوامل</th>
+      <td>8 <span class="unit">تشغيلة</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">تشغيلات التصميم العاملي الكامل بأربعة عوامل</th>
+      <td>16 <span class="unit">تشغيلة</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">تشغيلات التصميم العاملي الكامل بخمسة عوامل</th>
+      <td>32 <span class="unit">تشغيلة</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">تشغيلات التصميم العاملي الكامل بستة عوامل</th>
+      <td>64 <span class="unit">تشغيلة</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">تشغيلات التصميم العاملي الكامل بسبعة عوامل</th>
+      <td>128 <span class="unit">تشغيلة</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">نسبة تضخّم التشغيلات من عاملين إلى سبعة (محسوبة)</th>
+      <td>32 <span class="unit">بلا وحدة</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">التصميم الكامل بثلاثة مستويات لثلاثة عوامل (محسوب)</th>
+      <td>27 <span class="unit">تشغيلة</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr></tbody>
+</table>
+  <section class="sources" aria-labelledby="src-h">
+  <h2 id="src-h">المصادر</h2>
+  <ol class="src-list"><li id="src-1">
+      <span class="src-num">1</span>
+      <span>5.3.3.1. What is a full factorial design? — NIST/SEMATECH e-Handbook of Statistical Methods, Table 3.2 — National Institute of Standards and Technology.
+      <a href="https://www.itl.nist.gov/div898/handbook/pri/section3/pri333.htm" rel="noopener nofollow" target="_blank">www.itl.nist.gov/div898/handbook/pri/section3/pri333.htm</a>
+      <span class="muted small">· اطُّلع عليه 2026-12-28</span></span>
+    </li></ol>
+</section>
+  <section class="cite-block" aria-labelledby="cite-h">
+  <h2 id="cite-h">استشهد بهذا المصطلح</h2>
+  <p class="muted small">الصيغتان مبنيتان من بيانات الصفحة نفسها: العنوان والتاريخ ورابط النسخة المنشورة.</p>
+  <div class="cite-row">
+    <span class="cite-label">APA</span>
+    <pre class="cite-text" id="cite-apa" dir="ltr">التصميم العاملي الكامل 2^k: كل تركيبة تُجرَّب — Two-level full factorial design (2^k). (2026). ديوان المعرفة — انفراد. https://infiradev.com/diwan/terms/full-factorial-design.html</pre>
+    <button type="button" class="cite-copy" data-copy="cite-apa">نسخ</button>
+  </div>
+  <div class="cite-row">
+    <span class="cite-label">BibTeX</span>
+    <pre class="cite-text" id="cite-bib" dir="ltr">@misc{full-factorial-design2026,
+  title        = {التصميم العاملي الكامل 2^k: كل تركيبة تُجرَّب},
+  titleaddon   = {Two-level full factorial design (2^k)},
+  howpublished = {{ديوان المعرفة — انفراد} — مرجع علمي عربي},
+  year         = {2026},
+  url          = {https://infiradev.com/diwan/terms/full-factorial-design.html},
+  urldate      = {2026-12-28},
+  note         = {مراجعة علمية: ديوان · تكليف المالك 2026-12-26 — العملية اليومية (بوابة كاملة)}
+}</pre>
+    <button type="button" class="cite-copy" data-copy="cite-bib">نسخ</button>
+  </div>
+</section>
+  <section class="related">
+    <h2 class="section-h">مصطلحات في المجال نفسه</h2>
+    <div class="grid"><article class="card">
+  <a class="card-link" href="../terms/microchannel-heat-exchanger.html">
+    <h3>مبادل الميكروقناة: معامل انتقال الحرارة يتضاعف عشرين مرة عند قطر نصف مليمتر</h3>
+    <p class="clamp">مبادل حراري قنواته بعشرات إلى مئتي الميكرومتر: حين يستقر رقم نسلت على 3.66 في الجريان الصفائحي، يرتفع معامل انتقال الحرارة عكسًا مع القطر، فيبلغ 4,462 واط/م²·كلفن عند نصف مليمتر مقابل 223 عند عشرة مليمترات.</p>
+  </a>
+  <div class="card-meta">
+    <span class="chip">الهندسة</span>
+    <span class="src-count" title="عدد المصادر">المصادر: 3</span>
+  </div>
+</article>
+    <article class="card">
+  <a class="card-link" href="../terms/thermal-runaway-critical-temperature.html">
+    <h3>حرارة الاشتعال الحراري: قفزة الحرارة الحرجة تساوي R·T²/E ولا تعرف حرارة التفاعل</h3>
+    <p class="clamp">في نموذج سيمينوف يلامس خطُّ نزع الحرارة منحنى توليد الحرارة عند حرارة اشتعال حرجة، وقفزة الحرارة عندها R·T²/E: طاقة تنشيط 90 كيلوجول/مول وعند 444.75 كلفن تساوي 18.3 كلفن، فلا تعلق بحرارة التفاعل ولا بمعامل النزع.</p>
+  </a>
+  <div class="card-meta">
+    <span class="chip">الهندسة</span>
+    <span class="src-count" title="عدد المصادر">المصادر: 1</span>
+  </div>
+</article>
+    <article class="card">
+  <a class="card-link" href="../terms/clausius-clapeyron.html">
+    <h3>معادلة كلاوزيوس–كلابيرون</h3>
+    <p class="clamp">علاقة تربط ضغط البخار المشبع بحرارة الغليان عبر حرارة التبخير؛ ميل لوغاريتم الضغط مقابل مقلوب الحرارة يعطي حرارة التبخير نفسها ما دامت ثابتة على المدى.</p>
+  </a>
+  <div class="card-meta">
+    <span class="chip">الهندسة</span>
+    <span class="src-count" title="عدد المصادر">المصادر: 1</span>
+  </div>
+</article></div>
+  </section>
+  
+  <p class="reviewline muted small">راجعه: ديوان · تكليف المالك 2026-12-26 — العملية اليومية (بوابة كاملة) · 2026-12-28 · آخر تحديث 2026-12-28</p>
+</article>
+</main>
+<footer class="site-foot">
+  <div class="wrap foot-in">
+    <div>
+      <b>ديوان المعرفة</b> — من المفهوم إلى التجربة
+      <div class="muted small">قسم علمي داخل انفراد · <a href="https://infiradev.com">infiradev.com</a> · <a href="mailto:info@infiradev.com">info@infiradev.com</a></div>
+    </div>
+    <div class="muted small">
+      <a href="../about.html">سياسة التحرير والمصادر</a> ·
+      <a href="../terms/">المصطلحات</a> ·
+      <a href="../lab/">المعمل الافتراضي</a>
+    </div>
+  </div>
+</footer>
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>

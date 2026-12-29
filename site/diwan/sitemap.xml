@@ -2,6 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://infiradev.com/diwan/</loc><lastmod>2026-12-29</lastmod><priority>1.0</priority></url>
 <url><loc>https://infiradev.com/diwan/terms/</loc><lastmod>2026-12-29</lastmod><priority>0.9</priority></url>
+<url><loc>https://infiradev.com/diwan/terms/desalination-minimum-work.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+<url><loc>https://infiradev.com/diwan/terms/microchannel-heat-exchanger.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+<url><loc>https://infiradev.com/diwan/terms/thermal-runaway-critical-temperature.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+<url><loc>https://infiradev.com/diwan/terms/brayton-cycle.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
+<url><loc>https://infiradev.com/diwan/terms/full-factorial-design.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
+<url><loc>https://infiradev.com/diwan/terms/supercritical-fluid.html</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
+<url><loc>https://infiradev.com/diwan/terms/clausius-clapeyron.html</loc><lastmod>2026-12-27</lastmod><priority>0.8</priority></url>
+<url><loc>https://infiradev.com/diwan/terms/response-surface-methodology.html</loc><lastmod>2026-12-27</lastmod><priority>0.8</priority></url>
+<url><loc>https://infiradev.com/diwan/terms/thermosiphon-loop.html</loc><lastmod>2026-12-27</lastmod><priority>0.8</priority></url>
 <url><loc>https://infiradev.com/diwan/terms/steam-main-warmup-load.html</loc><lastmod>2026-12-26</lastmod><priority>0.8</priority></url>
 <url><loc>https://infiradev.com/diwan/terms/absorption-chiller.html</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
 <url><loc>https://infiradev.com/diwan/terms/polytropic-efficiency.html</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
@@ -404,6 +413,9 @@
 <url><loc>https://infiradev.com/diwan/articles/window-u-value.html</loc><lastmod>2026-11-17</lastmod><priority>0.7</priority></url>
 <url><loc>https://infiradev.com/diwan/articles/winter-pipe-burst.html</loc><lastmod>2026-11-17</lastmod><priority>0.7</priority></url>
 <url><loc>https://infiradev.com/diwan/lab/</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+<url><loc>https://infiradev.com/diwan/lab/thermal-runaway-ignition.html</loc><lastmod>2026-12-29</lastmod><priority>0.7</priority></url>
+<url><loc>https://infiradev.com/diwan/lab/brayton-pressure-ratio.html</loc><lastmod>2026-12-28</lastmod><priority>0.7</priority></url>
+<url><loc>https://infiradev.com/diwan/lab/steam-line-sizing.html</loc><lastmod>2026-12-27</lastmod><priority>0.7</priority></url>
 <url><loc>https://infiradev.com/diwan/lab/torricelli-tank-drain.html</loc><lastmod>2026-12-26</lastmod><priority>0.7</priority></url>
 <url><loc>https://infiradev.com/diwan/lab/integral-area.html</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
 <url><loc>https://infiradev.com/diwan/lab/stokes-settling.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
