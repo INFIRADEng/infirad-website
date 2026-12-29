@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="514" viewBox="0 0 760 514" role="img" aria-labelledby="t">
+<title id="t">أدنى عمل للتناضح العكسي مقابل نسبة الاسترجاع (35 غ/ل، 25 °C)</title>
+<rect width="760" height="514" fill="#ffffff"/>
+<g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
+<text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">أدنى عمل للتناضح العكسي مقابل نسبة الاسترجاع (35 غ/ل، 25 °C)</text>
+<text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الحد الأدنى لا ينزل عند الصفر إلى صفر: يقف عند الضغط الأسموزي للمغذّي</text>
+<text x="380" y="84" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">المنحنى يصعد ببطء عند الاسترجاع المنخفض ويتسارع كلما اقترب المنبذوق من التشبع</text>
+<line x1="96" y1="130" x2="96" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="96" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">0.1</text>
+<line x1="166.3" y1="130" x2="166.3" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="166.3" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">0.2</text>
+<line x1="236.5" y1="130" x2="236.5" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="236.5" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">0.3</text>
+<line x1="306.8" y1="130" x2="306.8" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="306.8" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">0.4</text>
+<line x1="377" y1="130" x2="377" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="377" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">0.5</text>
+<line x1="447.3" y1="130" x2="447.3" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="447.3" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">0.6</text>
+<line x1="517.5" y1="130" x2="517.5" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="517.5" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">0.7</text>
+<line x1="587.8" y1="130" x2="587.8" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="587.8" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">0.8</text>
+<line x1="658" y1="130" x2="658" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="658" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">0.9</text>
+<line x1="96" y1="400" x2="658" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="670" y="406" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">0.8</text>
+<line x1="96" y1="361.4" x2="658" y2="361.4" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="670" y="367.4" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">1</text>
+<line x1="96" y1="322.9" x2="658" y2="322.9" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="670" y="328.9" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">1.2</text>
+<line x1="96" y1="284.3" x2="658" y2="284.3" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="670" y="290.3" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">1.4</text>
+<line x1="96" y1="245.7" x2="658" y2="245.7" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="670" y="251.7" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">1.6</text>
+<line x1="96" y1="207.1" x2="658" y2="207.1" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="670" y="213.1" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">1.8</text>
+<line x1="96" y1="168.6" x2="658" y2="168.6" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="670" y="174.6" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">2</text>
+<line x1="96" y1="130" x2="658" y2="130" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="670" y="136" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">2.2</text>
+<line x1="96" y1="130" x2="96" y2="400" stroke="#1b2a2f" stroke-width="1.5"/>
+<line x1="96" y1="400" x2="658" y2="400" stroke="#1b2a2f" stroke-width="1.5"/>
+<path d="M96,386.7 L166.3,376.9 L236.5,365.1 L306.8,351.2 L377,333.9 L447.3,311.3 L517.5,280.6 L587.8,234.3 L658,147.4" fill="none" stroke="#c2410c" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="377" y="454" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">نسبة الاسترجاع</text>
+<text x="96" y="108" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start" direction="ltr">أدنى عمل (كيلوواط·ساعة/م³)</text>
+<text x="380" y="488" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">π = i·M·R·T عند 25 °م بمحلول 35 غ/ل كلوريد صوديوم (2.97 ميجاباسكال)؛ الحساب: ديوان المعرفة</text>
+</g></svg>
