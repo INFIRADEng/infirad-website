@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="476" viewBox="0 0 760 476" role="img" aria-labelledby="t">
+<title id="t">نسبة الرطوبة في الهواء عند حرارات ورطوبات نسبية مختلفة</title>
+<rect width="760" height="476" fill="#ffffff"/>
+<g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
+<text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">نسبة الرطوبة في الهواء عند حرارات ورطوبات نسبية مختلفة</text>
+<text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">x = 0.62198·p_w/(p − p_w) عند ضغط جوي 101325 باسكال</text>
+<text x="380" y="84" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">رفع الحرارة من 20 إلى 30 °C عند رطوبة نسبية 50% يرفع x من 7.26 إلى 13.3 غم/كغم</text>
+<text x="740" y="138" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start">20 °C · رطوبة 50%</text>
+<rect x="614.6" y="146" width="125.4" height="14" fill="#c2410c" fill-opacity="0.85" rx="6"/>
+<text x="604.6" y="158" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="end" direction="ltr">⁨7.26 غم/كغم⁩</text>
+<text x="740" y="196" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start">30 °C · رطوبة 50%</text>
+<rect x="510.3" y="204" width="229.7" height="14" fill="#0e7490" fill-opacity="0.85" rx="6"/>
+<text x="500.3" y="216" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="end" direction="ltr">⁨13.3 غم/كغم⁩</text>
+<text x="740" y="254" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start">30 °C · رطوبة 60%</text>
+<rect x="463.6" y="262" width="276.4" height="14" fill="#a16207" fill-opacity="0.85" rx="6"/>
+<text x="453.6" y="274" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="end" direction="ltr">⁨16 غم/كغم⁩</text>
+<text x="740" y="312" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start">تشبّع عند 30 °C</text>
+<rect x="270" y="320" width="470" height="14" fill="#1e3a5f" fill-opacity="0.85" rx="6"/>
+<text x="260" y="332" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="end" direction="ltr">⁨27.21 غم/كغم⁩</text>
+<line x1="740" y1="366" x2="270" y2="366" stroke="#cbd5d9" stroke-width="1"/>
+<text x="740" y="390" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">0</text>
+<text x="505" y="390" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">13.61</text>
+<text x="270" y="390" font-size="17" font-weight="400" fill="#5d7079" text-anchor="end">27.21</text>
+<text x="505" y="416" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">نسبة الرطوبة x (غم بخار ماء لكل كغم هواء جاف)</text>
+<text x="380" y="450" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">ضغوط الإشباع من جداول Engineering ToolBox للهواء الرطب؛ الحساب في ديوان المعرفة</text>
+</g></svg>

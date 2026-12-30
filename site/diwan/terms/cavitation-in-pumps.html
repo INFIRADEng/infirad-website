@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>التكهّف في المضخات: ضغط البخار وحدود NPSH في تشغيل المضخة — ديوان المعرفة</title>
+  <meta name="description" content="التكهّف يبدأ عندما يهبط الضغط المحلي إلى ضغط البخار؛ عند 20 °C يكون 2.3 kPa ويصبح NPSH المتاح 6.61 m، وعند 80 °C يرتفع الضغط إلى 47.5 kPa فيهبط الهامش إلى 1.99 m." />
+  <link rel="stylesheet" href="../assets/css/tokens.css" />
+  <link rel="stylesheet" href="../assets/css/site.css" />
+
+  <link rel="canonical" href="https://infiradev.com/diwan/terms/cavitation-in-pumps.html" />
+  <link rel="icon" href="https://infiradev.com/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" sizes="192x192" href="https://infiradev.com/assets/favicon-192.png" />
+  <link rel="apple-touch-icon" href="https://infiradev.com/assets/apple-touch-icon.png" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://infiradev.com/#organization","name":"INFIRAD","alternateName":["انفِراد","انفراد"],"url":"https://infiradev.com/","logo":{"@type":"ImageObject","url":"https://infiradev.com/assets/logo-bilingual.png","width":990,"height":320},"slogan":"من الفكرة إلى اليقين","foundingDate":"2025","email":"info@infiradeng.com","telephone":"+966557748982","address":{"@type":"PostalAddress","addressLocality":"Riyadh","addressCountry":"SA"},"sameAs":["https://www.linkedin.com/company/infirad/"],"knowsAbout":["Engineering services","Engineering Services Provider (ESP)","Process design","Process simulation","Computational fluid dynamics","Thermal analysis","Independent engineering review","Specialized AI agents","Workflow automation","Traffic simulation"]},{"@type":"WebPage","@id":"https://infiradev.com/diwan/terms/cavitation-in-pumps.html#webpage","url":"https://infiradev.com/diwan/terms/cavitation-in-pumps.html","name":"التكهّف في المضخات: ضغط البخار وحدود NPSH في تشغيل المضخة — ديوان المعرفة","description":"التكهّف يبدأ عندما يهبط الضغط المحلي إلى ضغط البخار؛ عند 20 °C يكون 2.3 kPa ويصبح NPSH المتاح 6.61 m، وعند 80 °C يرتفع الضغط إلى 47.5 kPa فيهبط الهامش إلى 1.99 m.","inLanguage":"ar","isPartOf":{"@id":"https://infiradev.com/#website"},"about":{"@id":"https://infiradev.com/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"انفراد","item":"https://infiradev.com/"},{"@type":"ListItem","position":2,"name":"ديوان المعرفة","item":"https://infiradev.com/diwan/"},{"@type":"ListItem","position":3,"name":"التكهّف في المضخات: ضغط البخار وحدود NPSH في تشغيل المضخة — ديوان المعرفة","item":"https://infiradev.com/diwan/terms/cavitation-in-pumps.html"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+<header class="site-head">
+  <div class="wrap head-in">
+    <div class="brand-lockup">
+      <a class="brand" href="https://infiradev.com/" aria-label="انفراد، الموقع الرئيسي">
+        <img src="https://infiradev.com/assets/logo-bilingual.png" alt="انفراد · INFIRAD" width="990" height="320" />
+      </a>
+      <a class="diwan-name" href="../">ديوان المعرفة</a>
+    </div>
+    <nav class="nav" aria-label="أقسام ديوان المعرفة"><a href="../terms/" aria-current="page">المصطلحات</a><a href="../articles/">مقالات</a><a href="../domains/">المجالات</a><a href="../lab/">المعمل</a><a href="../about.html">عن الديوان</a></nav>
+    <nav class="head-actions" aria-label="الرجوع والموقع الرئيسي">
+      <a href="../" data-back><span aria-hidden="true">→</span> رجوع</a>
+      <a href="https://infiradev.com/">موقع انفراد الرئيسي</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<article class="wrap article">
+  <a class="backlink" href="../terms/" data-back data-label="المصطلحات"><svg class="backlink-i" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>رجوع إلى المصطلحات</span></a>
+  <nav class="crumbs" aria-label="المسار">
+    <a href="../terms/">المصطلحات</a> · <a href="../domains/engineering.html">الهندسة</a>
+  </nav>
+  <h1 class="page-h">التكهّف في المضخات: ضغط البخار وحدود NPSH في تشغيل المضخة</h1>
+  <p class="term-en" dir="ltr">Cavitation in Pumps: Vapor Pressure and NPSH Limits in Pump Operation</p>
+  <p class="definition">التكهّف يبدأ عندما يهبط الضغط المحلي إلى ضغط البخار؛ عند 20 °C يكون 2.3 kPa ويصبح NPSH المتاح 6.61 m، وعند 80 °C يرتفع الضغط إلى 47.5 kPa فيهبط الهامش إلى 1.99 m.</p>
+  <div class="prose"><p>التكهّف في المضخات هو تكوّن جيوب بخار في الماء داخل عين الدفّاعة أو على طول ريشها عندما يهبط الضغط المحلي إلى ضغط بخار الماء عند حرارة السائل، ثم انهيار هذه الجيوب فجأة عند انتقالها إلى منطقة ضغط أعلى. الانهيار ينتج نبضات ضغط لحظية عالية وميكرو نفاثات تهاجم سطح المعدن، فتظهر تنقرات وتآكل تدريجي، ويضعف الأداء ويرتفع الاهتزاز والضجيج.</p><p>المعيار العملي هو الهامش المعروف بـ NPSH. الهامش المتاح NPSHa يساوي (p_atm − p_v)/γ − h_e − h_l، حيث γ الوزن النوعي للسائل و h_e ارتفاع المضخة فوق سطح الخزان و h_l فقد الاحتكاك في أنبوب السحب؛ ويجب أن يتجاوز NPSHa الهامش المطلوب NPSHr الذي يحدده المُنشئ. مثال: ضغط بخار الماء 2.3 kPa عند 20 °C و47.5 kPa عند 80 °C و101.33 kPa عند 100 °C. لخزان مفتوح عند سطح البحر بضغط 101.33 kPa ومضخة على ارتفاع 3 m وفقد 0.5 m، يكون NPSHa 6.61 m عند 20 °C و4.80 m عند 60 °C و1.99 m عند 80 °C، وعند 100 °C يصبح -3.5 m. لذلك تُخفَّض المضخة أو يُرفع ضغط الخزان أو تُبرَّد المياه.</p></div>
+  <div class="depth" aria-label="شرح معمّق"><section class="depth-sec">
+    <h2>كيف تعمل الظاهرة؟</h2>
+    <p>حسب معادلة برنولي، تسارع السائل داخل عين الدفّاعة يخفض الضغط الساكن؛ وعندما ينخفض إلى p_v يتكون بخار محلي. لا يحدث الضرر من التبخر نفسه، بل من انهيار الجيب البخاري فور دخوله منطقة ضغط أعلى: الانهيار يشعّ موجة ضغط ويسحب السائل نحو السطح بسرعة عالية، فتتكرر الصدمات على حافة الريشة وتقتلع حبيبات المعدن. يبدأ التكهّف عندما يكون NPSHa أقل من NPSHr، لأن أضعف نقطة في المضخة تكون عندها قد هبطت إلى ضغط الخانة البخارية. رفع حرارة السائل يرفع p_v، ويخفض الضغط الجوي أو رفع المضخة أو زيادة فقد الاحتكاك يخفض NPSHa، فيتقارب الهامش من الانعدام.</p>
+  </section><section class="depth-sec">
+    <h2>العلاقة بالأرقام</h2>
+    <p>باستخدام γ=9.8 kN/m³ و p_atm=101.33 kPa: عند 20 °C يكون (101.33−2.3)/9.8=10.11 m، وبطرح h_e=3 و h_l=0.5 يصبح NPSHa=6.61 m. عند 40 °C: (101.33−7.7)/9.8−3.5=6.05 m. عند 60 °C: 4.80 m. عند 80 °C: 1.99 m. عند 100 °C: -3.5 m لأن ضغط البخار يساوي الضغط الجوي. القيم العظمى للارتفاع النظري من جدول Engineering ToolBox هي 10.1 m عند 20 °C و9.5 عند 40 °C و8.3 عند 60 °C و5.5 عند 80 °C و0 عند 100 °C؛ ويجب أن يبقى NPSHa أعلى من NPSHr بهامش. العبرة أن 2.3 kPa عند 20 °C تبدو صغيرة، لكنها تصبح 47.5 kPa عند 80 °C، أي أكثر من عشرين ضعفًا، فتتقلص المسافة إلى الضغط الجوي.</p>
+  </section><section class="depth-sec">
+    <h2>مفاهيم متقاربة</h2>
+    <p>NPSH ليس ضغط المدخل ولا ارتفاع السحب؛ إنه مجموع الضغط الساكن ورأس السرعة ناقص ضغط البخار. NPSHa خاص بالنظام ويرتفع بخفض المضخة أو رفع الضغط أو تقليل الفقد، أما NPSHr فخاص بالمضخة ويحدده المُنشئ ويزيد مع مربع التصرف. والتكهّف ليس تنقرًا كيميائيًّا ولا تآكلًا بسبب الجزيئات الصلبة؛ إنه انهيار بخاري ميكانيكي. كما يختلف عن الوميض، حيث يبقى البخار ولا ينهار داخل الجهاز. ويُخطئ من يرى أن تكهّف المضخة يحدث فقط عند الغليان المرئي؛ يكفي أن يكون الضغط المحلي أقل من ضغط البخار.</p>
+  </section><section class="depth-sec">
+    <h2>حدود التطبيق</h2>
+    <p>المعادلة تفترض سائلًا متجانسًا بوزن نوعي ثابت، وقياسًا عند حافة السحب لا داخل عين الدفّاعة؛ لذلك قد يحدث تكهّف محلي قبل أن يظهر في NPSHa المحسوب من الفلنجة. NPSHr ليس رقمًا ثابتًا بل يتغير مع التدفق، ويقترب من الصفر عند انخفاض السعة، لذا لا تصح مقارنة من نقطة واحدة. الغازات الذائبة وضغط الفصل فيها قد ترفع الفقاعات قبل ضغط البخار، والهيدروكربونات تختلف عن الماء في منحنى ضغط البخار. كما أن الضغط الجوي يتغير بالارتفاع، وارتفاع الماء الساخن يجعل الهامش حساسًا لضغط السطح. القيم المعروضة هنا للماء النقي الخالي من الغازات الذائبة.</p>
+  </section></div>
+  <section class="figures" aria-label="الرسوم التوضيحية">
+  <figure class="fig" id="fig-1">
+    <img class="fig-img" src="../assets/fig/fig-spec-cavitation-in-pumps.svg" alt="منحنى هابط يبين NPSH المتاح عند حرارات 20 و40 و60 و80 و100 درجة مئوية، بقيم 6.61 و6.05 و4.80 و1.99 و-3.5 متر على التوالي." loading="lazy" />
+    <figcaption><b>الشكل 1.</b> يهبط NPSH المتاح من 6.61 m عند 20 °C إلى 1.99 m عند 80 °C ثم إلى -3.5 m عند 100 °C؛ أي إن الماء الساخن يقترب من ضغط البخار.
+      <span class="credit muted small">· من عمل انفراد — رسم مولَّد من جدول Engineering ToolBox</span>
+    </figcaption>
+  </figure>
+</section>
+  <table class="facts">
+  <caption>أرقام مسنَدة إلى مصادرها</caption>
+  <thead><tr><th scope="col">الكمية</th><th scope="col">القيمة</th><th scope="col">المصدر</th></tr></thead>
+  <tbody><tr>
+      <th scope="row">الضغط الجوي عند سطح البحر</th>
+      <td>101.33 <span class="unit">كيلوباسكال</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">الوزن النوعي للماء المستخدم في الحساب</th>
+      <td>9.8 <span class="unit">كيلونيوتن/متر مكعب</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">حرارة الماء في حالة 20 °C</th>
+      <td>20 <span class="unit">درجة مئوية</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">ضغط بخار الماء عند 20 °C</th>
+      <td>2.3 <span class="unit">كيلوباسكال</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">أقصى رأس سحب نظري للماء عند 20 °C</th>
+      <td>10.1 <span class="unit">متر</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">ارتفاع المضخة فوق سطح الخزان في المثال</th>
+      <td>3 <span class="unit">متر</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">فقد الاحتكاك في أنبوب السحب في المثال</th>
+      <td>0.5 <span class="unit">متر</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">مجموع ارتفاع المضخة وفقد الاحتكاك في المثال</th>
+      <td>3.5 <span class="unit">متر</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">الرأس الناتج من الضغط الجوي ناقص ضغط البخار عند 20 °C</th>
+      <td>10.11 <span class="unit">متر</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">NPSH المتاح عند 20 °C في المثال</th>
+      <td>6.61 <span class="unit">متر</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">حرارة الماء في حالة 40 °C</th>
+      <td>40 <span class="unit">درجة مئوية</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">ضغط بخار الماء عند 40 °C</th>
+      <td>7.7 <span class="unit">كيلوباسكال</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">أقصى رأس سحب نظري للماء عند 40 °C</th>
+      <td>9.5 <span class="unit">متر</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">NPSH المتاح عند 40 °C في المثال</th>
+      <td>6.05 <span class="unit">متر</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">حرارة الماء في حالة 60 °C</th>
+      <td>60 <span class="unit">درجة مئوية</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">ضغط بخار الماء عند 60 °C</th>
+      <td>20 <span class="unit">كيلوباسكال</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">أقصى رأس سحب نظري للماء عند 60 °C</th>
+      <td>8.3 <span class="unit">متر</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">NPSH المتاح عند 60 °C في المثال</th>
+      <td>4.80 <span class="unit">متر</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">حرارة الماء في حالة 80 °C</th>
+      <td>80 <span class="unit">درجة مئوية</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">ضغط بخار الماء عند 80 °C</th>
+      <td>47.5 <span class="unit">كيلوباسكال</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">أقصى رأس سحب نظري للماء عند 80 °C</th>
+      <td>5.5 <span class="unit">متر</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">NPSH المتاح عند 80 °C في المثال</th>
+      <td>1.99 <span class="unit">متر</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">حرارة الماء في حالة 100 °C</th>
+      <td>100 <span class="unit">درجة مئوية</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">ضغط بخار الماء عند 100 °C</th>
+      <td>101.33 <span class="unit">كيلوباسكال</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">أقصى رأس سحب نظري للماء عند 100 °C</th>
+      <td>0 <span class="unit">متر</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">NPSH المتاح عند 100 °C في المثال</th>
+      <td>-3.5 <span class="unit">متر</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr></tbody>
+</table>
+  <section class="sources" aria-labelledby="src-h">
+  <h2 id="src-h">المصادر</h2>
+  <ol class="src-list"><li id="src-1">
+      <span class="src-num">1</span>
+      <span>Pumps - NPSH (Net Positive Suction Head) — The Engineering ToolBox.
+      <a href="https://www.engineeringtoolbox.com/npsh-net-positive-suction-head-d_634.html" rel="noopener nofollow" target="_blank">www.engineeringtoolbox.com/npsh-net-positive-suction-head-d_634.html</a>
+      <span class="muted small">· اطُّلع عليه 2026-12-30</span></span>
+    </li><li id="src-2">
+      <span class="src-num">2</span>
+      <span>Cavitation — The Engineering ToolBox.
+      <a href="https://www.engineeringtoolbox.com/cavitation-d_407.html" rel="noopener nofollow" target="_blank">www.engineeringtoolbox.com/cavitation-d_407.html</a>
+      <span class="muted small">· اطُّلع عليه 2026-12-30</span></span>
+    </li><li id="src-3">
+      <span class="src-num">3</span>
+      <span>NIST Chemistry WebBook — Saturation properties of water — NIST Chemistry WebBook — Thermophysical Properties of Fluid Systems.
+      <a href="https://webbook.nist.gov/cgi/fluid.cgi?Action=Data&amp;Wide=on&amp;ID=C7732185&amp;Digits=6&amp;RefState=DEF&amp;TUnit=K&amp;PUnit=MPa&amp;DUnit=kg%2Fm3&amp;HUnit=kJ%2Fkg&amp;WUnit=m%2Fs&amp;VisUnit=uPa%2As&amp;STUnit=N%2Fm&amp;Type=SatP&amp;P=0.01" rel="noopener nofollow" target="_blank">webbook.nist.gov/cgi/fluid.cgi?Action=Data&amp;Wide=on&amp;ID=C7732185&amp;Digits=6&amp;RefState=DEF&amp;TUnit=K&amp;PUnit=MPa&amp;DUnit=kg%2Fm3&amp;HUnit=kJ%2Fkg&amp;WUnit=m%2Fs&amp;VisUnit=uPa%2As&amp;STUnit=N%2Fm&amp;Type=SatP&amp;P=0.01</a>
+      <span class="muted small">· اطُّلع عليه 2026-12-30</span></span>
+    </li></ol>
+</section>
+  <section class="cite-block" aria-labelledby="cite-h">
+  <h2 id="cite-h">استشهد بهذا المصطلح</h2>
+  <p class="muted small">الصيغتان مبنيتان من بيانات الصفحة نفسها: العنوان والتاريخ ورابط النسخة المنشورة.</p>
+  <div class="cite-row">
+    <span class="cite-label">APA</span>
+    <pre class="cite-text" id="cite-apa" dir="ltr">التكهّف في المضخات: ضغط البخار وحدود NPSH في تشغيل المضخة — Cavitation in Pumps: Vapor Pressure and NPSH Limits in Pump Operation. (2026). ديوان المعرفة — انفراد. https://infiradev.com/diwan/terms/cavitation-in-pumps.html</pre>
+    <button type="button" class="cite-copy" data-copy="cite-apa">نسخ</button>
+  </div>
+  <div class="cite-row">
+    <span class="cite-label">BibTeX</span>
+    <pre class="cite-text" id="cite-bib" dir="ltr">@misc{cavitation-in-pumps2026,
+  title        = {التكهّف في المضخات: ضغط البخار وحدود NPSH في تشغيل المضخة},
+  titleaddon   = {Cavitation in Pumps: Vapor Pressure and NPSH Limits in Pump Operation},
+  howpublished = {{ديوان المعرفة — انفراد} — مرجع علمي عربي},
+  year         = {2026},
+  url          = {https://infiradev.com/diwan/terms/cavitation-in-pumps.html},
+  urldate      = {2026-12-30},
+  note         = {مراجعة علمية: ديوان · بوابة العقد (فحص آلي) — تكليف المالك 26/12}
+}</pre>
+    <button type="button" class="cite-copy" data-copy="cite-bib">نسخ</button>
+  </div>
+</section>
+  <section class="related">
+    <h2 class="section-h">مصطلحات في المجال نفسه</h2>
+    <div class="grid"><article class="card">
+  <a class="card-link" href="../terms/air-standard-assumptions.html">
+    <h3>افتراضات الهواء القياسي: حدود دورة أوتو المثالية وأثر ثبات الحرارة النوعية</h3>
+    <p class="clamp">تبسيطات دورة الهواء القياسي: هواء مثالي بحرارة نوعية ثابتة؛ عند 300 K تكون k=1.4 وتعطي أوتو عند نسبة 8 كفاءة 56.47%، وعند 1900 K تهبط k إلى 1.3 فتصير 46.41%.</p>
+  </a>
+  <div class="card-meta">
+    <span class="chip">الهندسة</span>
+    <span class="src-count" title="عدد المصادر">المصادر: 3</span>
+  </div>
+</article>
+    <article class="card">
+  <a class="card-link" href="../terms/boiling-regimes.html">
+    <h3>أنماط الغليان: قمة 1.26 ميجاواط/م² ثم هبوط إلى 19.0 كيلوواط/م² قبل الفيلم البخاري</h3>
+    <p class="clamp">في غليان البركة المائية عند ضغط جوي تتوالى أربع مناطق مع ارتفاع فرق الحرارة: حمل حرّ بلا فقاعات، ثم غليان نووي يبلغ قمّته 1.26 ميجاواط/م²، ثم غليان انتقالي يهبط بالفيض إلى 19.0 كيلوواط/م²، ثم غليان فيلمي يصعد من جديد. بين القمة والقاع 66 مرة.</p>
+  </a>
+  <div class="card-meta">
+    <span class="chip">الهندسة</span>
+    <span class="src-count" title="عدد المصادر">المصادر: 1</span>
+  </div>
+</article>
+    <article class="card">
+  <a class="card-link" href="../terms/dropwise-condensation.html">
+    <h3>التكثيف القطري: معامل انتقال الحرارة من أربعة إلى ثمانية وعشرين ضعفًا مقابل نظرية الفيلم</h3>
+    <p class="clamp">في التكثيف القطري يجري المكثَّف قطراتٍ متفرقة لا فيلمًا متصلًا، فيبقى معظم سطح التكثيف عاريًا. تعطي المراجعة العلمية معامل انتقال حرارة قطريًّا يعادل 4 إلى 28 ضعف الغشائي، وسجّلت واجهة مكثّف في محطة داليان 6,000–8,000 واط/(م²·ك) مقابل 2,500–3,500 للمعتاد.</p>
+  </a>
+  <div class="card-meta">
+    <span class="chip">الهندسة</span>
+    <span class="src-count" title="عدد المصادر">المصادر: 1</span>
+  </div>
+</article></div>
+  </section>
+  
+  <p class="reviewline muted small">راجعه: ديوان · بوابة العقد (فحص آلي) — تكليف المالك 26/12 · 2026-12-30 · آخر تحديث 2026-12-30</p>
+</article>
+</main>
+<footer class="site-foot">
+  <div class="wrap foot-in">
+    <div>
+      <b>ديوان المعرفة</b> — من المفهوم إلى التجربة
+      <div class="muted small">قسم علمي داخل انفراد · <a href="https://infiradev.com">infiradev.com</a> · <a href="mailto:info@infiradev.com">info@infiradev.com</a></div>
+    </div>
+    <div class="muted small">
+      <a href="../about.html">سياسة التحرير والمصادر</a> ·
+      <a href="../terms/">المصطلحات</a> ·
+      <a href="../lab/">المعمل الافتراضي</a>
+    </div>
+  </div>
+</footer>
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>

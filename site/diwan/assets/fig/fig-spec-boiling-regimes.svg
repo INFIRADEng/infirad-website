@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="418" viewBox="0 0 760 418" role="img" aria-labelledby="t">
+<title id="t">حدود أنماط الغليان لبركة ماء عند ضغط جوي واحد</title>
+<rect width="760" height="418" fill="#ffffff"/>
+<g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
+<text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">حدود أنماط الغليان لبركة ماء عند ضغط جوي واحد</text>
+<text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الماء عند 100 °C على نحاس Csf = 0.013: قمة 1.26 ميجاواط/م² وأدنى فيض 19.0 كيلوواط/م²</text>
+<text x="380" y="84" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">بين القمة والقاع 66 مرة: الفيض ينهار في الغليان الانتقالي ثم يصعد في الغليان الفيلمي</text>
+<text x="740" y="138" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start">غليان نووي عند ΔT = 10 كلفن</text>
+<rect x="687.4" y="146" width="52.6" height="14" fill="#c2410c" fill-opacity="0.85" rx="6"/>
+<text x="677.4" y="158" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="end" direction="ltr">⁨141 كيلوواط/م²⁩</text>
+<text x="740" y="196" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start">قمة الغليان النووي qmax</text>
+<rect x="270" y="204" width="470" height="14" fill="#0e7490" fill-opacity="0.85" rx="6"/>
+<text x="260" y="216" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="end" direction="ltr">⁨1260 كيلوواط/م²⁩</text>
+<text x="740" y="254" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start">أدنى فيض بعد الانهيار qmin</text>
+<rect x="732.9" y="262" width="7.1" height="14" fill="#a16207" fill-opacity="0.85" rx="6"/>
+<text x="722.9" y="274" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="end" direction="ltr">⁨19 كيلوواط/م²⁩</text>
+<line x1="740" y1="308" x2="270" y2="308" stroke="#cbd5d9" stroke-width="1"/>
+<text x="740" y="332" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">0</text>
+<text x="505" y="332" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">630</text>
+<text x="270" y="332" font-size="17" font-weight="400" fill="#5d7079" text-anchor="end">1260</text>
+<text x="505" y="358" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الفيض الحراري q (كيلوواط/م²)</text>
+<text x="380" y="392" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">qmax من معادلة زوبر (9.11) و qmin من معادلته (9.34) في كتاب لينهارت؛ الحساب في ديوان المعرفة</text>
+</g></svg>

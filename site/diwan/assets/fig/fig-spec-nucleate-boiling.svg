@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="514" viewBox="0 0 760 514" role="img" aria-labelledby="t">
+<title id="t">منحنى الغليان النووي للماء عند 100 °C: أثر Csf بالسطح</title>
+<rect width="760" height="514" fill="#ffffff"/>
+<g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
+<text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">منحنى الغليان النووي للماء عند 100 °C: أثر Csf بالسطح</text>
+<text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">رابط روهسيناو: q = μ·h_fg·√(g·(ρf−ρg)/σ)·[cp·ΔT/(Csf·h_fg·Pr^s)]³</text>
+<text x="380" y="84" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">نحاس مصقول Csf = 0.013 · نيكل Csf = 0.006 · الماء مشبع عند ضغط جوي</text>
+<line x1="96" y1="130" x2="96" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="96" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">0</text>
+<line x1="147.1" y1="130" x2="147.1" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="147.1" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">2</text>
+<line x1="198.2" y1="130" x2="198.2" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="198.2" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">4</text>
+<line x1="249.3" y1="130" x2="249.3" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="249.3" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">6</text>
+<line x1="300.4" y1="130" x2="300.4" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="300.4" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">8</text>
+<line x1="351.5" y1="130" x2="351.5" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="351.5" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">10</text>
+<line x1="402.5" y1="130" x2="402.5" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="402.5" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">12</text>
+<line x1="453.6" y1="130" x2="453.6" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="453.6" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">14</text>
+<line x1="504.7" y1="130" x2="504.7" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="504.7" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">16</text>
+<line x1="555.8" y1="130" x2="555.8" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="555.8" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">18</text>
+<line x1="606.9" y1="130" x2="606.9" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="606.9" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">20</text>
+<line x1="658" y1="130" x2="658" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="658" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">22</text>
+<line x1="96" y1="400" x2="658" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="670" y="406" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">0</text>
+<line x1="96" y1="361.4" x2="658" y2="361.4" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="670" y="367.4" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">200</text>
+<line x1="96" y1="322.9" x2="658" y2="322.9" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="670" y="328.9" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">400</text>
+<line x1="96" y1="284.3" x2="658" y2="284.3" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="670" y="290.3" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">600</text>
+<line x1="96" y1="245.7" x2="658" y2="245.7" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="670" y="251.7" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">800</text>
+<line x1="96" y1="207.1" x2="658" y2="207.1" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="670" y="213.1" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">1000</text>
+<line x1="96" y1="168.6" x2="658" y2="168.6" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="670" y="174.6" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">1200</text>
+<line x1="96" y1="130" x2="658" y2="130" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="670" y="136" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">1400</text>
+<line x1="96" y1="130" x2="96" y2="400" stroke="#1b2a2f" stroke-width="1.5"/>
+<line x1="96" y1="400" x2="658" y2="400" stroke="#1b2a2f" stroke-width="1.5"/>
+<path d="M96,400 L147.1,399.8 L198.2,398.3 L249.3,394.2 L300.4,386.1 L351.5,372.8 L402.5,352.9 L453.6,325.4 L504.7,288.5 L555.8,241.3 L606.9,182.5" fill="none" stroke="#c2410c" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="106" y1="174" x2="142" y2="174" stroke="#c2410c" stroke-width="2.5"/>
+<text x="150" y="180" font-size="17" font-weight="600" fill="#c2410c" text-anchor="start" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">نحاس Csf = 0.013</text>
+<path d="M96,400 L147.1,397.9 L198.2,382.3 L249.3,340.2 L300.4,258.4 L338.7,162.8" fill="none" stroke="#0e7490" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="106" y1="198" x2="142" y2="198" stroke="#0e7490" stroke-width="2.5"/>
+<text x="150" y="204" font-size="17" font-weight="600" fill="#0e7490" text-anchor="start" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">نيكل Csf = 0.006</text>
+<circle cx="351.5" cy="372.8" r="5" fill="#1b2a2f"/>
+<text x="351.5" y="358.8" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">141</text>
+<circle cx="624.8" cy="157" r="5" fill="#1b2a2f"/>
+<text x="624.8" y="143" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">qmax</text>
+<text x="377" y="454" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">فرق حرارة السطح ΔT (كلفن)</text>
+<text x="96" y="108" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start" direction="ltr">الفيض الحراري q (كيلوواط/م²)</text>
+<text x="380" y="488" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الفيض يتناسب مع مكعب ΔT: من فرق 5 كلفن إلى 10 كلفن يتضاعف الفيض 8 مرات</text>
+</g></svg>
