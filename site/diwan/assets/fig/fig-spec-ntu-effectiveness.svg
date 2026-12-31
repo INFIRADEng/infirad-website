@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="514" viewBox="0 0 760 514" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="538" viewBox="0 0 760 538" role="img" aria-labelledby="t">
 <title id="t">الفعالية مع عدد وحدات النقل</title>
-<rect width="760" height="514" fill="#ffffff"/>
+<rect width="760" height="538" fill="#ffffff"/>
 <g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
 <text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">الفعالية مع عدد وحدات النقل</text>
 <text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">تدفق متعاكس · C_r = 0 (طور متغيّر) و C_r = 1 (تبعيّات متساوية)</text>
@@ -41,5 +41,6 @@
 <text x="433.2" y="183.5" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">NTU 3 · C_r 1 → 75%</text>
 <text x="377" y="454" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">NTU = U·A/C_min</text>
 <text x="96" y="108" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start" direction="ltr">الفعالية ε</text>
-<text x="380" y="488" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">مضاعفة المساحة من NTU 1 إلى 2 ترفع الفعالية من 50% إلى 67% فقط عند C_r = 1</text>
+<text x="380" y="488" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">مضاعفة المساحة من NTU 1 إلى 2 ترفع الفعالية من 50% إلى 67% فقط عند C_r =</text>
+<text x="380" y="512" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">1</text>
 </g></svg>

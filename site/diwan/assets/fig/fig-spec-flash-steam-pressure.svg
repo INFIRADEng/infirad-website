@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="514" viewBox="0 0 760 514" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="538" viewBox="0 0 760 538" role="img" aria-labelledby="t">
 <title id="t">نسبة الوميض ترتفع مع ضغط المكثّف</title>
-<rect width="760" height="514" fill="#ffffff"/>
+<rect width="760" height="538" fill="#ffffff"/>
 <g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
 <text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">نسبة الوميض ترتفع مع ضغط المكثّف</text>
 <text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">التصريف ثابت إلى 101.33 كيلوباسكال</text>
@@ -40,5 +40,6 @@
 <text x="499.9" y="164.2" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">16.4%</text>
 <text x="377" y="454" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">ضغط المكثّف قبل المصيدة (كيلوباسكال مطلق)</text>
 <text x="96" y="108" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start" direction="ltr">Flash steam, % of mass</text>
-<text x="380" y="488" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">كل نقطة محسوبة من جدول البخار المشبع عند الضغط المقابل؛ ليست قياسًا لشبكة بعينها.</text>
+<text x="380" y="488" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">كل نقطة محسوبة من جدول البخار المشبع عند الضغط المقابل؛ ليست قياسًا</text>
+<text x="380" y="512" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">لشبكة بعينها.</text>
 </g></svg>

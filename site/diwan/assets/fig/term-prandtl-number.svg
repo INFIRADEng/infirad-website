@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="394" viewBox="0 0 760 394" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="418" viewBox="0 0 760 418" role="img" aria-labelledby="t">
 <title id="t">عدد برانتل: الهواء قريب من 7‰ من الماء</title>
-<rect width="760" height="394" fill="#ffffff"/>
+<rect width="760" height="418" fill="#ffffff"/>
 <g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
 <text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">عدد برانتل: الهواء قريب من 7‰ من الماء</text>
 <text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">Pr = μ·c_p/k — يقيس نسبة انتشار الزخم إلى انتشار الحرارة</text>
@@ -18,5 +18,6 @@
 <text x="740" y="332" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">0</text>
 <text x="505" y="332" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">3.505</text>
 <text x="270" y="332" font-size="17" font-weight="400" fill="#5d7079" text-anchor="end">7.01</text>
-<text x="380" y="368" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">نسبة الماء إلى الهواء = 9.9 ضعفًا: طبقة الماء الحرارية أسمك بكثير من طبقة الزخم</text>
+<text x="380" y="368" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">نسبة الماء إلى الهواء = 9.9 ضعفًا: طبقة الماء الحرارية أسمك بكثير من طبقة</text>
+<text x="380" y="392" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الزخم</text>
 </g></svg>

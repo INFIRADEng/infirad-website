@@ -1,10 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="490" viewBox="0 0 760 490" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="514" viewBox="0 0 760 514" role="img" aria-labelledby="t">
 <title id="t">عمق الماء فوق الثقب مع الزمن</title>
-<rect width="760" height="490" fill="#ffffff"/>
+<rect width="760" height="514" fill="#ffffff"/>
 <g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
 <text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">عمق الماء فوق الثقب مع الزمن</text>
 <text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">h(t) = 2.5·(1 − t/44.22)² والحل التحليلي الصريح لقانون تورشيللي</text>
-<text x="380" y="84" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الخط المستقيم نقصٌ منتظم يصل إلى القاع في الزمن نفسه، والحقيقة أدنى منه</text>
+<text x="380" y="84" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الخط المستقيم نقصٌ منتظم يصل إلى القاع في الزمن نفسه، والحقيقة أدنى</text>
+<text x="380" y="108" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">منه</text>
+<g transform="translate(0 24)">
 <line x1="96" y1="130" x2="96" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
 <text x="96" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">0</text>
 <line x1="208.4" y1="130" x2="208.4" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
@@ -39,4 +41,5 @@
 <text x="150" y="204" font-size="17" font-weight="600" fill="#0e7490" text-anchor="start" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">نقص منتظم</text>
 <text x="377" y="454" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الزمن (دقيقة)</text>
 <text x="96" y="108" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start" direction="ltr">عمق الماء فوق الثقب (م)</text>
+</g>
 </g></svg>

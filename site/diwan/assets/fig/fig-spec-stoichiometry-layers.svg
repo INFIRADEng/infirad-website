@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="434" viewBox="0 0 760 434" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="458" viewBox="0 0 760 458" role="img" aria-labelledby="t">
 <title id="t">كتل الدخول والخروج في تكوين الماء</title>
-<rect width="760" height="434" fill="#ffffff"/>
+<rect width="760" height="458" fill="#ffffff"/>
 <g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
 <text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">كتل الدخول والخروج في تكوين الماء</text>
 <text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">من 5.00 غرام هيدروجين و32.0 غرام أكسجين، والأكسجين هو المحدّد</text>
@@ -17,5 +17,6 @@
 <rect x="80" y="308" width="600" height="50" fill="#a16207" fill-opacity="0.14" stroke="#a16207" stroke-opacity="0.45"/>
 <text x="664" y="337" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="start">الهيدروجين الفائض</text>
 <text x="96" y="337" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start" direction="ltr">⁨0.968 غرام⁩</text>
-<text x="380" y="408" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">كتلة الهيدروجين الداخلة أصغر ومع ذلك هو الفائض، لأن المقارنة بالمولات مقسومة على المعاملات.</text>
+<text x="380" y="408" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">كتلة الهيدروجين الداخلة أصغر ومع ذلك هو الفائض، لأن المقارنة بالمولات</text>
+<text x="380" y="432" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">مقسومة على المعاملات.</text>
 </g></svg>

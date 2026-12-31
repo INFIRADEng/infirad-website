@@ -1,10 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="500" viewBox="0 0 760 500" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="572" viewBox="0 0 760 572" role="img" aria-labelledby="t">
 <title id="t">زمن انتشار الحرارة سماكة 1 سم — t ≈ L²/α</title>
-<rect width="760" height="500" fill="#ffffff"/>
+<rect width="760" height="572" fill="#ffffff"/>
 <g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
 <text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">زمن انتشار الحرارة سماكة 1 سم — t ≈ L²/α</text>
 <text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">نفس السماكة: النحاس 0.86 ثانية والخشب 794 ثانية (13 دقيقة) — 923 ضعفًا</text>
-<text x="380" y="84" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الهواء أسرع من الخشب 174 مرة مع أنه أسوأ ناقل حرارة — الفارق من السعة الحرارية الحجمية</text>
+<text x="380" y="84" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الهواء أسرع من الخشب 174 مرة مع أنه أسوأ ناقل حرارة — الفارق من السعة الحرارية</text>
+<text x="380" y="108" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الحجمية</text>
+<g transform="translate(0 24)">
 <text x="740" y="138" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start">نحاس · α = 1.16×10⁻⁴</text>
 <rect x="738" y="146" width="2" height="14" fill="#c2410c" fill-opacity="0.85" rx="6"/>
 <text x="728" y="158" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="end" direction="ltr">⁨0.86 ث⁩</text>
@@ -21,7 +23,10 @@
 <text x="740" y="390" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">0</text>
 <text x="505" y="390" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">400</text>
 <text x="270" y="390" font-size="17" font-weight="400" fill="#5d7079" text-anchor="end">800</text>
-<text x="505" y="416" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الزمن بالثانية لقطع 10 مم (رتبة t ≈ L²/α) — α من أرقام الصفحة</text>
-<text x="380" y="450" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الانتشارية = التوصيل مقسومًا على السعة الحرارية الحجمية: المادة التي تخزّن كثيرًا تتأخر حرارتها</text>
-<text x="380" y="474" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">عمودا النحاس والهواء أقصر من 5 بكسل على مقياس 800 ث — الرقم مكتوب بجانب كل عمود</text>
+<text x="464" y="416" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الزمن بالثانية لقطع 10 مم (رتبة t ≈ L²/α) — α من أرقام الصفحة</text>
+</g>
+<text x="380" y="474" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الانتشارية = التوصيل مقسومًا على السعة الحرارية الحجمية: المادة التي تخزّن</text>
+<text x="380" y="498" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">كثيرًا تتأخر حرارتها</text>
+<text x="380" y="522" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">عمودا النحاس والهواء أقصر من 5 بكسل على مقياس 800 ث — الرقم مكتوب بجانب</text>
+<text x="380" y="546" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">كل عمود</text>
 </g></svg>

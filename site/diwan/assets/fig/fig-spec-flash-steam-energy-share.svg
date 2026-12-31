@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="384" viewBox="0 0 760 384" role="img" aria-labelledby="t">
 <title id="t">الوميض: كتلة صغيرة وطاقة كبيرة</title>
-<rect width="760" height="360" fill="#ffffff"/>
+<rect width="760" height="384" fill="#ffffff"/>
 <g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
 <text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">الوميض: كتلة صغيرة وطاقة كبيرة</text>
 <text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">مكثّف مشبع عند 1150 كيلوباسكال يُصرَّف إلى 101.33 كيلوباسكال</text>
@@ -16,5 +16,6 @@
 <text x="505" y="274" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">30</text>
 <text x="270" y="274" font-size="17" font-weight="400" fill="#5d7079" text-anchor="end">60</text>
 <text x="505" y="300" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">النسبة من المكثّف الداخل (%)</text>
-<text x="380" y="334" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الطاقة محسوبة بإنثالبي البخار عند 100 °مقابل الماء المتبقي عند 419.1 كيلوجول/كغ.</text>
+<text x="380" y="334" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الطاقة محسوبة بإنثالبي البخار عند 100 °مقابل الماء المتبقي عند 419.1</text>
+<text x="380" y="358" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">كيلوجول/كغ.</text>
 </g></svg>

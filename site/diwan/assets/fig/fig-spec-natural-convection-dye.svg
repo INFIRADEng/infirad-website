@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="514" viewBox="0 0 760 514" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="538" viewBox="0 0 760 538" role="img" aria-labelledby="t">
 <title id="t">معامل الحمل مقابل فرق الحرارة</title>
-<rect width="760" height="514" fill="#ffffff"/>
+<rect width="760" height="538" fill="#ffffff"/>
 <g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
 <text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">معامل الحمل مقابل فرق الحرارة</text>
 <line x1="96" y1="130" x2="96" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
@@ -32,5 +32,6 @@
 <text x="324.6" y="169" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">25.00 ← 642.9</text>
 <text x="377" y="454" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">فرق الحرارة (°م)</text>
 <text x="96" y="108" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start" direction="ltr">معامل الحمل (W/(m²·K))</text>
-<text x="380" y="488" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">المعامل يتبع الجذر الرابع لرقم رالي: مضاعفة فرق الحرارة لا تضاعف المعامل بل تضربه في 1.19.</text>
+<text x="380" y="488" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">المعامل يتبع الجذر الرابع لرقم رالي: مضاعفة فرق الحرارة لا تضاعف المعامل بل</text>
+<text x="380" y="512" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">تضربه في 1.19.</text>
 </g></svg>

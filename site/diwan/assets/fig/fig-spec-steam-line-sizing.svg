@@ -1,10 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="514" viewBox="0 0 760 514" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="562" viewBox="0 0 760 562" role="img" aria-labelledby="t">
 <title id="t">القطر الداخلي المطلوب مقابل التدفق الكتلي عند سرعة 30 م/ث</title>
-<rect width="760" height="514" fill="#ffffff"/>
+<rect width="760" height="562" fill="#ffffff"/>
 <g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
 <text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">القطر الداخلي المطلوب مقابل التدفق الكتلي عند سرعة 30 م/ث</text>
 <text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">عند الضغط الأعلى يقلّ الحجم النوعي فيصغر القطر اللازم للتدفق نفسه</text>
-<text x="380" y="84" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">المنحنى جذر تربيعي للتدفق؛ والخطوة التالية في المعمل هي التقريب إلى مقاس قياسي</text>
+<text x="380" y="84" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">المنحنى جذر تربيعي للتدفق؛ والخطوة التالية في المعمل هي التقريب إلى</text>
+<text x="380" y="108" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">مقاس قياسي</text>
+<g transform="translate(0 24)">
 <line x1="96" y1="130" x2="96" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
 <text x="96" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">500</text>
 <line x1="147.1" y1="130" x2="147.1" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
@@ -60,5 +62,7 @@
 <text x="150" y="228" font-size="17" font-weight="600" fill="#a16207" text-anchor="start" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">1500 kPa</text>
 <text x="377" y="454" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">التدفق الكتلي (كغ/ساعة)</text>
 <text x="96" y="108" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start" direction="ltr">القطر الداخلي (مم)</text>
-<text x="380" y="488" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الحجم النوعي من جدول البخار المشبع في Engineering ToolBox؛ الحساب: ديوان المعرفة</text>
+</g>
+<text x="380" y="512" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الحجم النوعي من جدول البخار المشبع في Engineering ToolBox؛ الحساب: ديوان</text>
+<text x="380" y="536" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">المعرفة</text>
 </g></svg>

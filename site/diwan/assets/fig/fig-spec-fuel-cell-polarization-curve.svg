@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="476" viewBox="0 0 760 476" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="500" viewBox="0 0 760 500" role="img" aria-labelledby="t">
 <title id="t">جهد الخلية الهيدروجينية من الحرارة المحرورة إلى نقطة العمل</title>
-<rect width="760" height="476" fill="#ffffff"/>
+<rect width="760" height="500" fill="#ffffff"/>
 <g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
 <text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">جهد الخلية الهيدروجينية من الحرارة المحرورة إلى نقطة العمل</text>
 <text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">1.4812 فولت = حرارة المحرور = 285.83 كيلوجول/مول ÷ (2 × 96485)</text>
@@ -22,5 +22,6 @@
 <text x="505" y="390" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">0.74</text>
 <text x="270" y="390" font-size="17" font-weight="400" fill="#5d7079" text-anchor="end">1.48</text>
 <text x="505" y="416" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">جهد الخلية (فولت)</text>
-<text x="380" y="450" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">عند 0.7 فولت الكفاءة الفولتية 47.3% مقابل التورّمي و57.0% مقابل 1.229، والفارق 0.781 فولت يخرج حرارة</text>
+<text x="380" y="450" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">عند 0.7 فولت الكفاءة الفولتية 47.3% مقابل التورّمي و57.0% مقابل 1.229،</text>
+<text x="380" y="474" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">والفارق 0.781 فولت يخرج حرارة</text>
 </g></svg>

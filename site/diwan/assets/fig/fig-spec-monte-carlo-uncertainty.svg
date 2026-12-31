@@ -1,10 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="384" viewBox="0 0 760 384" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="432" viewBox="0 0 760 432" role="img" aria-labelledby="t">
 <title id="t">عدد تحققات مونت كارلو في آلة NIST: الافتراضي مقابل الحد الأقصى</title>
-<rect width="760" height="384" fill="#ffffff"/>
+<rect width="760" height="432" fill="#ffffff"/>
 <g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
 <text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">عدد تحققات مونت كارلو في آلة NIST: الافتراضي مقابل الحد الأقصى</text>
 <text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">البرنامج يسمح بمليون تحققة افتراضيًّا ويقف عند خمسة ملايين</text>
-<text x="380" y="84" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الدقة تتحسن بمعدل 1/√N: عند مليون تحققة يكون الانحراف المعياري للمتوسط ألف مرة أصغر</text>
+<text x="380" y="84" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الدقة تتحسن بمعدل 1/√N: عند مليون تحققة يكون الانحراف المعياري للمتوسط</text>
+<text x="380" y="108" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">ألف مرة أصغر</text>
+<g transform="translate(0 24)">
 <text x="740" y="138" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start">الافتراضي</text>
 <rect x="646" y="146" width="94" height="14" fill="#c2410c" fill-opacity="0.85" rx="6"/>
 <text x="636" y="158" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="end" direction="ltr">⁨1000000 تحققة⁩</text>
@@ -16,6 +18,8 @@
 <text x="505" y="274" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">2500000</text>
 <text x="270" y="274" font-size="17" font-weight="400" fill="#5d7079" text-anchor="end">5000000</text>
 <text x="505" y="300" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">عدد التحققات</text>
-<text x="380" y="334" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">مجال y ± 2u(y) يعطي تغطية تقارب 95%؛ وفي مثال الدليل: العيّنة مليون تحققة والفاصل 95% من 18.2 إلى 67</text>
-<text x="380" y="358" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">المصدر: دليل آلة NIST لعدم اليقين — National Institute of Standards and Technology</text>
+</g>
+<text x="380" y="358" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">مجال y ± 2u(y) يعطي تغطية تقارب 95%؛ وفي مثال الدليل: العيّنة مليون تحققة</text>
+<text x="380" y="382" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">والفاصل 95% من 18.2 إلى 67</text>
+<text x="380" y="406" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">المصدر: دليل آلة NIST لعدم اليقين — National Institute of Standards and Technology</text>
 </g></svg>

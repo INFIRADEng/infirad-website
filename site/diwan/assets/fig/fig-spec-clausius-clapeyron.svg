@@ -1,10 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="514" viewBox="0 0 760 514" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="586" viewBox="0 0 760 586" role="img" aria-labelledby="t">
 <title id="t">ضغط البخار المشبع مقابل الحرارة: الجدول ومعادلة كلاوزيوس وكلابيرون</title>
-<rect width="760" height="514" fill="#ffffff"/>
+<rect width="760" height="586" fill="#ffffff"/>
 <g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
 <text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">ضغط البخار المشبع مقابل الحرارة: الجدول ومعادلة كلاوزيوس وكلابيرون</text>
-<text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">معادلة ك.ك. تمسّ جدول البخار عند مرساتيها (99.6 °م/100 كيلوباسكال و151.8 °م/500) ثم تنحرف خارجَهما</text>
-<text x="380" y="84" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الانحراف نحو 4 في المئة قرب 1000 كيلوباسكال ويتسع كلما ابتعد المدى لأن حرارة التبخير نفسها تتغير مع الحرارة</text>
+<text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">معادلة ك.ك. تمسّ جدول البخار عند مرساتيها (99.6 °م/100 كيلوباسكال و151.8</text>
+<text x="380" y="84" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">°م/500) ثم تنحرف خارجَهما</text>
+<text x="380" y="108" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الانحراف نحو 4 في المئة قرب 1000 كيلوباسكال ويتسع كلما ابتعد المدى لأن</text>
+<text x="380" y="132" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">حرارة التبخير نفسها تتغير مع الحرارة</text>
+<g transform="translate(0 48)">
 <line x1="96" y1="130" x2="96" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
 <text x="96" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">100</text>
 <line x1="208.4" y1="130" x2="208.4" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
@@ -37,5 +40,7 @@
 <text x="150" y="204" font-size="17" font-weight="600" fill="#0e7490" text-anchor="start" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">المعادلة</text>
 <text x="377" y="454" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">حرارة التشبع (°م)</text>
 <text x="96" y="108" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start" direction="ltr">الضغط المطلق (كيلوباسكال)</text>
-<text x="380" y="488" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">المصدر: جدول البخار المشبع من Engineering ToolBox؛ الميل بين 100 و500 يعطي حرارة تبخير 2,253.9 كيلوجول/كغ مقابل 2,258 في الجدول</text>
+</g>
+<text x="380" y="536" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">المصدر: جدول البخار المشبع من Engineering ToolBox؛ الميل بين 100 و500 يعطي</text>
+<text x="380" y="560" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">حرارة تبخير 2,253.9 كيلوجول/كغ مقابل 2,258 في الجدول</text>
 </g></svg>

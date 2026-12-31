@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="460" viewBox="0 0 760 460" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="484" viewBox="0 0 760 484" role="img" aria-labelledby="t">
 <title id="t">حالة الشحن: نسبة لا كمية</title>
-<rect width="760" height="460" fill="#ffffff"/>
+<rect width="760" height="484" fill="#ffffff"/>
 <g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
 <text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">حالة الشحن: نسبة لا كمية</text>
 <text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">SOC = 100·Q_المتبقية/Q_المقننة — عدّ كولوم: SOC(t) = SOC₀ − (1/Q)∫I·dt</text>
@@ -23,5 +23,6 @@
 <text x="235" y="376" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="middle" direction="ltr">⁨70 %⁩</text>
 <path d="M235,246 V281 H525 V302" fill="none" stroke="#5d7079" stroke-width="2"/>
 <path d="M525,316 l-7,-13 l14,0 z" fill="#5d7079"/>
-<text x="380" y="434" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">SOC بعّاد الكولوم وحدَه ينجرف: كفاءة الشحن والتفريغ ليست 100% — تُصحَّح بالجهد</text>
+<text x="380" y="434" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">SOC بعّاد الكولوم وحدَه ينجرف: كفاءة الشحن والتفريغ ليست 100% — تُصحَّح</text>
+<text x="380" y="458" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">بالجهد</text>
 </g></svg>

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="476" viewBox="0 0 760 476" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="500" viewBox="0 0 760 500" role="img" aria-labelledby="t">
 <title id="t">تمدد 10 أمتار عند ارتفاع 40 كلفن</title>
-<rect width="760" height="476" fill="#ffffff"/>
+<rect width="760" height="500" fill="#ffffff"/>
 <g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
 <text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">تمدد 10 أمتار عند ارتفاع 40 كلفن</text>
 <text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">ΔL = α·L₀·ΔT — الطول نفسه وفرق الحرارة نفسه</text>
@@ -22,5 +22,6 @@
 <text x="505" y="390" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">4.6</text>
 <text x="270" y="390" font-size="17" font-weight="400" fill="#5d7079" text-anchor="end">9.2</text>
 <text x="505" y="416" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الاستطالة في 10 أمتار (مم)</text>
-<text x="380" y="450" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">سكة فولاذ 10 م تتمدد 4.7 مم؛ ولو مُنع التمدد تولّد إجهاد 94 ميجاباسكال بنفس الفرق</text>
+<text x="380" y="450" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">سكة فولاذ 10 م تتمدد 4.7 مم؛ ولو مُنع التمدد تولّد إجهاد 94 ميجاباسكال بنفس</text>
+<text x="380" y="474" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الفرق</text>
 </g></svg>

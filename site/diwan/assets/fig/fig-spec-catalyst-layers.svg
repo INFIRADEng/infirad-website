@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="434" viewBox="0 0 760 434" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="458" viewBox="0 0 760 458" role="img" aria-labelledby="t">
 <title id="t">طاقة التنشيط على المسارين</title>
-<rect width="760" height="434" fill="#ffffff"/>
+<rect width="760" height="458" fill="#ffffff"/>
 <g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
 <text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">طاقة التنشيط على المسارين</text>
 <text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الفرق 40 كيلوجول/مول يدخل أُسّ أرهينيوس فيسّرع المعدل كثيرًا</text>
@@ -17,5 +17,6 @@
 <rect x="80" y="308" width="600" height="50" fill="#0a7a4a" fill-opacity="0.14" stroke="#0a7a4a" stroke-opacity="0.45"/>
 <text x="664" y="337" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="start">تسريع المعدل عند 500 كلفن</text>
 <text x="96" y="337" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start" direction="ltr">⁨15090 مرة⁩</text>
-<text x="380" y="408" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الفرق 40 كيلوجول/مول عند 500 كلفن يعطي تسريعًا 15,090 مرة، ويسقط الفرق حين ينسدّ سطح الحفاز.</text>
+<text x="380" y="408" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الفرق 40 كيلوجول/مول عند 500 كلفن يعطي تسريعًا 15,090 مرة، ويسقط الفرق</text>
+<text x="380" y="432" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">حين ينسدّ سطح الحفاز.</text>
 </g></svg>

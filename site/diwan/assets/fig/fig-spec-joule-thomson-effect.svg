@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="384" viewBox="0 0 760 384" role="img" aria-labelledby="t">
 <title id="t">تغيّر حرارة الغاز بعد خنق من 10 MPa و300 K إلى 0.1 MPa</title>
-<rect width="760" height="360" fill="#ffffff"/>
+<rect width="760" height="384" fill="#ffffff"/>
 <g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
 <text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">تغيّر حرارة الغاز بعد خنق من 10 MPa و300 K إلى 0.1 MPa</text>
 <text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">خنق ثابت الإنثالبي عند 0.1 MPa</text>
@@ -16,5 +16,6 @@
 <text x="505" y="274" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">10</text>
 <text x="270" y="274" font-size="17" font-weight="400" fill="#5d7079" text-anchor="end">20</text>
 <text x="505" y="300" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">مقدار تغيّر الحرارة (كلفن)</text>
-<text x="380" y="334" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">المصدر: NIST Chemistry WebBook — خواص متساوية الضغط للنيتروجين والهيدروجين؛ الحساب: ديوان المعرفة</text>
+<text x="380" y="334" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">المصدر: NIST Chemistry WebBook — خواص متساوية الضغط للنيتروجين</text>
+<text x="380" y="358" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">والهيدروجين؛ الحساب: ديوان المعرفة</text>
 </g></svg>

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="514" viewBox="0 0 760 514" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="538" viewBox="0 0 760 538" role="img" aria-labelledby="t">
 <title id="t">حرارة المحيط الحرجة مقابل طاقة التنشيط عند نزع 750 واط/م³·كلفن</title>
-<rect width="760" height="514" fill="#ffffff"/>
+<rect width="760" height="538" fill="#ffffff"/>
 <g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
 <text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">حرارة المحيط الحرجة مقابل طاقة التنشيط عند نزع 750 واط/م³·كلفن</text>
 <text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">المنحنيات عند حرارة تفاعل 100 و300 و800 ميجاجول/م³</text>
@@ -42,5 +42,6 @@
 <text x="150" y="228" font-size="17" font-weight="600" fill="#a16207" text-anchor="start" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Q = 800</text>
 <text x="377" y="454" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">طاقة التنشيط (كيلوجول/مول)</text>
 <text x="96" y="108" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start" direction="ltr">حرارة المحيط الحرجة (°C)</text>
-<text x="380" y="488" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">المنحنيات عند Q = 100 و300 و800 ميجاجول/م³ وh = 750 واط/م³·كلفن ونفس دالة المعمل؛ الحساب: ديوان المعرفة</text>
+<text x="380" y="488" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">المنحنيات عند Q = 100 و300 و800 ميجاجول/م³ وh = 750 واط/م³·كلفن ونفس دالة</text>
+<text x="380" y="512" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">المعمل؛ الحساب: ديوان المعرفة</text>
 </g></svg>

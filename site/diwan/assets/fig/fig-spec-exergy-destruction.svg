@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="534" viewBox="0 0 760 534" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="558" viewBox="0 0 760 558" role="img" aria-labelledby="t">
 <title id="t">تدمير الإكسيرجي بخنق بخار الماء من 3 MPa و573.15 K</title>
-<rect width="760" height="534" fill="#ffffff"/>
+<rect width="760" height="558" fill="#ffffff"/>
 <g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
 <text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">تدمير الإكسيرجي بخنق بخار الماء من 3 MPa و573.15 K</text>
 <text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الحرارة المرجعية T0 = 298.2 K</text>
@@ -25,5 +25,6 @@
 <text x="505" y="448" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">250</text>
 <text x="270" y="448" font-size="17" font-weight="400" fill="#5d7079" text-anchor="end">500</text>
 <text x="505" y="474" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">تدمير الإكسيرجي لكل كيلوجرام (kJ/kg)</text>
-<text x="380" y="508" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">المصدر: NIST Chemistry WebBook — خواص بخار الماء؛ والحرارة المرجعية من شرائح MIT؛ الحساب: ديوان المعرفة</text>
+<text x="380" y="508" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">المصدر: NIST Chemistry WebBook — خواص بخار الماء؛ والحرارة المرجعية من شرائح</text>
+<text x="380" y="532" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">MIT؛ الحساب: ديوان المعرفة</text>
 </g></svg>

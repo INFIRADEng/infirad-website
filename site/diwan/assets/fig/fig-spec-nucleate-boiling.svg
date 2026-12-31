@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="514" viewBox="0 0 760 514" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="538" viewBox="0 0 760 538" role="img" aria-labelledby="t">
 <title id="t">منحنى الغليان النووي للماء عند 100 °C: أثر Csf بالسطح</title>
-<rect width="760" height="514" fill="#ffffff"/>
+<rect width="760" height="538" fill="#ffffff"/>
 <g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
 <text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">منحنى الغليان النووي للماء عند 100 °C: أثر Csf بالسطح</text>
 <text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">رابط روهسيناو: q = μ·h_fg·√(g·(ρf−ρg)/σ)·[cp·ΔT/(Csf·h_fg·Pr^s)]³</text>
@@ -49,15 +49,16 @@
 <line x1="96" y1="400" x2="658" y2="400" stroke="#1b2a2f" stroke-width="1.5"/>
 <path d="M96,400 L147.1,399.8 L198.2,398.3 L249.3,394.2 L300.4,386.1 L351.5,372.8 L402.5,352.9 L453.6,325.4 L504.7,288.5 L555.8,241.3 L606.9,182.5" fill="none" stroke="#c2410c" stroke-width="2.5" stroke-linejoin="round"/>
 <line x1="106" y1="174" x2="142" y2="174" stroke="#c2410c" stroke-width="2.5"/>
-<text x="150" y="180" font-size="17" font-weight="600" fill="#c2410c" text-anchor="start" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">نحاس Csf = 0.013</text>
+<text x="158.4" y="180" font-size="17" font-weight="600" fill="#c2410c" text-anchor="start" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">نحاس Csf = 0.013</text>
 <path d="M96,400 L147.1,397.9 L198.2,382.3 L249.3,340.2 L300.4,258.4 L338.7,162.8" fill="none" stroke="#0e7490" stroke-width="2.5" stroke-linejoin="round"/>
 <line x1="106" y1="198" x2="142" y2="198" stroke="#0e7490" stroke-width="2.5"/>
-<text x="150" y="204" font-size="17" font-weight="600" fill="#0e7490" text-anchor="start" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">نيكل Csf = 0.006</text>
+<text x="162.6" y="204" font-size="17" font-weight="600" fill="#0e7490" text-anchor="start" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">نيكل Csf = 0.006</text>
 <circle cx="351.5" cy="372.8" r="5" fill="#1b2a2f"/>
 <text x="351.5" y="358.8" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">141</text>
 <circle cx="624.8" cy="157" r="5" fill="#1b2a2f"/>
 <text x="624.8" y="143" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">qmax</text>
 <text x="377" y="454" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">فرق حرارة السطح ΔT (كلفن)</text>
 <text x="96" y="108" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start" direction="ltr">الفيض الحراري q (كيلوواط/م²)</text>
-<text x="380" y="488" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الفيض يتناسب مع مكعب ΔT: من فرق 5 كلفن إلى 10 كلفن يتضاعف الفيض 8 مرات</text>
+<text x="380" y="488" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الفيض يتناسب مع مكعب ΔT: من فرق 5 كلفن إلى 10 كلفن يتضاعف الفيض</text>
+<text x="380" y="512" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">8 مرات</text>
 </g></svg>

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="534" viewBox="0 0 760 534" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="558" viewBox="0 0 760 558" role="img" aria-labelledby="t">
 <title id="t">نسبة التفريغ المستمر مقابل TDS ماء التغذية</title>
-<rect width="760" height="534" fill="#ffffff"/>
+<rect width="760" height="558" fill="#ffffff"/>
 <g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
 <text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">نسبة التفريغ المستمر مقابل TDS ماء التغذية</text>
 <text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">حدّ ماء الغلاية ثابت عند 3,500 ملغ/ل</text>
@@ -25,5 +25,6 @@
 <text x="505" y="448" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">14.81</text>
 <text x="270" y="448" font-size="17" font-weight="400" fill="#5d7079" text-anchor="end">29.63</text>
 <text x="505" y="474" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">نسبة التفريغ من البخار (٪)</text>
-<text x="380" y="508" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">القيم من ميزان الأملاح لا من قياس ميداني؛ النسبة تتضاعف أسرع من تلوّث العلف</text>
+<text x="380" y="508" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">القيم من ميزان الأملاح لا من قياس ميداني؛ النسبة تتضاعف أسرع من تلوّث</text>
+<text x="380" y="532" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">العلف</text>
 </g></svg>

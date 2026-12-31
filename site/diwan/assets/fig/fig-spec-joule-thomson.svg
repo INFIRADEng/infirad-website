@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="538" viewBox="0 0 760 538" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="586" viewBox="0 0 760 586" role="img" aria-labelledby="t">
 <title id="t">معامل جول–طومسون للنيتروجين عند 0.1 MPa</title>
-<rect width="760" height="538" fill="#ffffff"/>
+<rect width="760" height="586" fill="#ffffff"/>
 <g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
 <text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">معامل جول–طومسون للنيتروجين عند 0.1 MPa</text>
 <text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">قيم NIST من 100 إلى 800 K: موجب يبرّد حتى 607.3 K ثم ينقلب سالبًا</text>
@@ -54,6 +54,8 @@
 <text x="256.6" y="310.9" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">300 K: 2.1197</text>
 <text x="377" y="454" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">درجة الحرارة (K)</text>
 <text x="96" y="108" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start" direction="ltr">المعامل (K/MPa)</text>
-<text x="380" y="488" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">المصدر: NIST Chemistry WebBook — جدول نيتروجين إيزوبار عند 0.1 MPa (اطُّلع عليه 2026-12-19)</text>
-<text x="380" y="512" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">معامل الماء السائل من -0.24140 إلى -0.17820 K/MPa في المدى السائل، خارج مدى اللوحة</text>
+<text x="380" y="488" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">المصدر: NIST Chemistry WebBook — جدول نيتروجين إيزوبار عند 0.1 MPa (اطُّلع عليه</text>
+<text x="380" y="512" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">2026-12-19)</text>
+<text x="380" y="536" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">معامل الماء السائل من -0.24140 إلى -0.17820 K/MPa في المدى السائل، خارج مدى</text>
+<text x="380" y="560" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">اللوحة</text>
 </g></svg>

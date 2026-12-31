@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="422" viewBox="0 0 760 422" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="446" viewBox="0 0 760 446" role="img" aria-labelledby="t">
 <title id="t">السعة الحرارية</title>
-<rect width="760" height="422" fill="#ffffff"/>
+<rect width="760" height="446" fill="#ffffff"/>
 <g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
 <text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">السعة الحرارية</text>
 <line x1="120" y1="330" x2="700" y2="330" stroke="#1b2a2f" stroke-width="2"/>
@@ -14,7 +14,8 @@
 <text x="555" y="360" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">0.38</text>
 <line x1="700" y1="330" x2="700" y2="338" stroke="#1b2a2f" stroke-width="1.5"/>
 <text x="700" y="360" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">0.5</text>
-<text x="410" y="386" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">العلاقة بين السعتين الحراريتين للغاز المثالي c_p − c_v = R (kJ/(kg·K)) — من الصفر إلى 0.5</text>
+<text x="380" y="386" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">العلاقة بين السعتين الحراريتين للغاز المثالي c_p − c_v = R (kJ/(kg·K)) — من 0</text>
+<text x="380" y="410" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">إلى 0.5</text>
 <line x1="452.9" y1="210" x2="452.9" y2="330" stroke="#1b2a2f" stroke-width="2" stroke-dasharray="4 3"/>
 <text x="452.9" y="202" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="middle">0.287 kJ/(kg·K)</text>
 </g></svg>

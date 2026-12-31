@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="336" viewBox="0 0 760 336" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" role="img" aria-labelledby="t">
 <title id="t">اللزوجة الحركية: الماء أرقى من الهواء 15 ضعفًا</title>
-<rect width="760" height="336" fill="#ffffff"/>
+<rect width="760" height="360" fill="#ffffff"/>
 <g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
 <text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">اللزوجة الحركية: الماء أرقى من الهواء 15 ضعفًا</text>
 <text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">ν = μ/ρ بوحدة مم²/ث (1 مم²/ث = 1 cSt = 10⁻⁶ م²/ث)</text>
@@ -15,5 +15,6 @@
 <text x="740" y="274" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">0</text>
 <text x="505" y="274" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">7.5</text>
 <text x="270" y="274" font-size="17" font-weight="400" fill="#5d7079" text-anchor="end">15</text>
-<text x="380" y="310" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">ν لا تعني أن الماء «ألزج» أكثر: الكثافة وحدها تفصل الفارق — μ للماء 55 ضعف الهواء</text>
+<text x="380" y="310" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">ν لا تعني أن الماء «ألزج» أكثر: الكثافة وحدها تفصل الفارق — μ للماء 55 ضعف</text>
+<text x="380" y="334" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الهواء</text>
 </g></svg>

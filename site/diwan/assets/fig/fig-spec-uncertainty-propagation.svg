@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="500" viewBox="0 0 760 500" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="524" viewBox="0 0 760 524" role="img" aria-labelledby="t">
 <title id="t">عدم يقين الحمل يتحدد بفرق الحرارة لا بدقة العدّاد</title>
-<rect width="760" height="500" fill="#ffffff"/>
+<rect width="760" height="524" fill="#ffffff"/>
 <g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
 <text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">عدم يقين الحمل يتحدد بفرق الحرارة لا بدقة العدّاد</text>
 <text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">حمل 100.3 كيلوواط · تدفق بعدم يقين 2.0٪ · مجسّان بدقة 0.5 كلفن</text>
@@ -21,6 +21,7 @@
 <text x="505" y="390" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">7.14</text>
 <text x="270" y="390" font-size="17" font-weight="400" fill="#5d7079" text-anchor="end">14.28</text>
 <text x="505" y="416" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">عدم اليقين النسبي في الحمل</text>
-<text x="380" y="450" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الأجهزة نفسها في الحالات الأربع؛ المتغير هو فرق الحرارة وتفسير ورقة البيانات.</text>
-<text x="380" y="474" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">المصدر: قانون انتشار عدم اليقين — NIST PML / ISO GUM.</text>
+<text x="380" y="450" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الأجهزة نفسها في الحالات الأربع؛ المتغير هو فرق الحرارة وتفسير ورقة</text>
+<text x="380" y="474" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">البيانات.</text>
+<text x="380" y="498" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">المصدر: قانون انتشار عدم اليقين — NIST PML / ISO GUM.</text>
 </g></svg>

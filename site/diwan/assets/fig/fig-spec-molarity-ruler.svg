@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="446" viewBox="0 0 760 446" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="470" viewBox="0 0 760 470" role="img" aria-labelledby="t">
 <title id="t">سلّم التركيز المولاري</title>
-<rect width="760" height="446" fill="#ffffff"/>
+<rect width="760" height="470" fill="#ffffff"/>
 <g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
 <text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">سلّم التركيز المولاري</text>
 <text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">من محلول ملحي فسيولوجي 0.154 مول/لتر إلى حمض كبريتيك مركّز 18.4</text>
@@ -42,5 +42,6 @@
 <text x="124.5" y="202" font-size="17" font-weight="700" fill="#0a7a4a" text-anchor="middle">ملحي فسيولوجي</text>
 <line x1="653.6" y1="210" x2="653.6" y2="330" stroke="#9a3412" stroke-width="2" stroke-dasharray="4 3"/>
 <text x="653.6" y="202" font-size="17" font-weight="700" fill="#9a3412" text-anchor="middle">حمض مركّز</text>
-<text x="380" y="420" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الحجم يتمدد بالحرارة فينخفض التركيز من 55.35 إلى 53.20 مول/لتر بين 25 و100 °م.</text>
+<text x="380" y="420" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الحجم يتمدد بالحرارة فينخفض التركيز من 55.35 إلى 53.20 مول/لتر بين 25 و100</text>
+<text x="380" y="444" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">°م.</text>
 </g></svg>

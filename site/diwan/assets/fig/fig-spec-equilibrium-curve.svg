@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="514" viewBox="0 0 760 514" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="538" viewBox="0 0 760 538" role="img" aria-labelledby="t">
 <title id="t">ثابت التوازن ينخفض مع الحرارة في تفاعل ناشر</title>
-<rect width="760" height="514" fill="#ffffff"/>
+<rect width="760" height="538" fill="#ffffff"/>
 <g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
 <text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">ثابت التوازن ينخفض مع الحرارة في تفاعل ناشر</text>
 <text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">تفاعل ناشر للحرارة حرارته 50 كيلوجول لكل مول، وإنتروبياه سالبة</text>
@@ -48,5 +48,6 @@
 <text x="517.5" y="324.7" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">عند 600 كلفن: 3.9</text>
 <text x="377" y="454" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">درجة الحرارة (كلفن)</text>
 <text x="96" y="108" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start" direction="ltr">لوغاريتم ثابت التوازن</text>
-<text x="380" y="488" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">من معادلة فانت هوف: ln(K₂/K₁) = −(ΔH/R)·(1/T₂ − 1/T₁)، فينخفض الثابت كلما ارتفعت الحرارة.</text>
+<text x="380" y="488" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">من معادلة فانت هوف: ln(K₂/K₁) = −(ΔH/R)·(1/T₂ − 1/T₁)، فينخفض الثابت كلما</text>
+<text x="380" y="512" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">ارتفعت الحرارة.</text>
 </g></svg>

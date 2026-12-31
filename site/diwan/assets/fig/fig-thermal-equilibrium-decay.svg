@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="418" viewBox="0 0 760 418" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="442" viewBox="0 0 760 442" role="img" aria-labelledby="t">
 <title id="t">اقتراب جسمين من التوازن الحراري</title>
-<rect width="760" height="418" fill="#ffffff"/>
+<rect width="760" height="442" fill="#ffffff"/>
 <g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
 <text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">اقتراب جسمين من التوازن الحراري</text>
 <text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">كوب ماء 0.25 كغ (سطح 0.02 م²) في هواء ساكن UA = 0.2 واط/كلفن</text>
@@ -19,5 +19,6 @@
 <text x="505" y="332" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">40</text>
 <text x="270" y="332" font-size="17" font-weight="400" fill="#5d7079" text-anchor="end">80</text>
 <text x="505" y="358" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">فرق الحرارة عن المحيط (كلفن)</text>
-<text x="380" y="392" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الاقتراب أُسّي: كل τ يخفض الفرق إلى 37% من قيمته، ولا يبلغ الصفر في زمن منتهٍ</text>
+<text x="380" y="392" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الاقتراب أُسّي: كل τ يخفض الفرق إلى 37% من قيمته، ولا يبلغ الصفر في زمن</text>
+<text x="380" y="416" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">منتهٍ</text>
 </g></svg>

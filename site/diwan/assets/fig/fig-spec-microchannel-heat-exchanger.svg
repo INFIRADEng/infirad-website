@@ -1,10 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="514" viewBox="0 0 760 514" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="562" viewBox="0 0 760 562" role="img" aria-labelledby="t">
 <title id="t">معامل انتقال الحرارة مقابل القطر الهيدروليكي عند نسلت 3.66</title>
-<rect width="760" height="514" fill="#ffffff"/>
+<rect width="760" height="562" fill="#ffffff"/>
 <g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
 <text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">معامل انتقال الحرارة مقابل القطر الهيدروليكي عند نسلت 3.66</text>
 <text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الماء عند 27 درجة مئوية: k = 0.6096 واط/م·كلفن، والجريان صفائحي متطور</text>
-<text x="380" y="84" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">في الجريان الصفائحي المتطور لا يتغير نسلت مع السرعة، فالقطر وحده يحرّك المعامل</text>
+<text x="380" y="84" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">في الجريان الصفائحي المتطور لا يتغير نسلت مع السرعة، فالقطر وحده يحرّك</text>
+<text x="380" y="108" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">المعامل</text>
+<g transform="translate(0 24)">
 <line x1="96" y1="130" x2="96" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
 <text x="96" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">0</text>
 <line x1="208.4" y1="130" x2="208.4" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
@@ -34,5 +36,7 @@
 <path d="M124.1,159.1 L138.2,239.4 L152.2,279.5 L208.4,339.7 L264.6,359.8 L377,375.9 L517.5,384 L658,388" fill="none" stroke="#c2410c" stroke-width="2.5" stroke-linejoin="round"/>
 <text x="377" y="454" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">القطر الهيدروليكي (مم)</text>
 <text x="96" y="108" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start" direction="ltr">معامل انتقال الحرارة (واط/م²·كلفن)</text>
-<text x="380" y="488" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">k من جدول التوصيلية الحرارية للماء في Engineering ToolBox (20 °م: 0.59803 · 30 °م: 0.61450) واستقراء خطي إلى 27 °م؛ الحساب: ديوان المعرفة</text>
+</g>
+<text x="380" y="512" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">k من جدول التوصيلية الحرارية للماء في Engineering ToolBox (20 °م: 0.59803 · 30 °م:</text>
+<text x="380" y="536" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">0.61450) واستقراء خطي إلى 27 °م؛ الحساب: ديوان المعرفة</text>
 </g></svg>

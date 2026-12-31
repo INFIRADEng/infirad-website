@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="558" viewBox="0 0 760 558" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="582" viewBox="0 0 760 582" role="img" aria-labelledby="t">
 <title id="t">COP المنظومة المتعاقبة مقابل COP كل دورة منفردة</title>
-<rect width="760" height="558" fill="#ffffff"/>
+<rect width="760" height="582" fill="#ffffff"/>
 <g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
 <text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">COP المنظومة المتعاقبة مقابل COP كل دورة منفردة</text>
 <text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">منضدة R134a/CO₂ عند مبخّر −29.98 °م ومكثّف 40.08 °م</text>
@@ -25,6 +25,7 @@
 <text x="505" y="448" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">1.55</text>
 <text x="270" y="448" font-size="17" font-weight="400" fill="#5d7079" text-anchor="end">3.1</text>
 <text x="505" y="474" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">معامل الأداء (بلا وحدة)</text>
-<text x="380" y="508" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">COP المنظومة = الحمولة الباردة ÷ (شغل الضاغطين معًا)، فلا يساوي حاصل ضرب الدائرتين ولا مجموعهما</text>
-<text x="380" y="532" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">المصدر: Sanz-Kock ورفاقه — منضدة تجربة R134a/CO₂، جامعة بلنسية</text>
+<text x="380" y="508" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">COP المنظومة = الحمولة الباردة ÷ (شغل الضاغطين معًا)، فلا يساوي حاصل ضرب</text>
+<text x="380" y="532" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الدائرتين ولا مجموعهما</text>
+<text x="380" y="556" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">المصدر: Sanz-Kock ورفاقه — منضدة تجربة R134a/CO₂، جامعة بلنسية</text>
 </g></svg>

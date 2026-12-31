@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="544" viewBox="0 0 760 544" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="568" viewBox="0 0 760 568" role="img" aria-labelledby="t">
 <title id="t">الطاقة اللازمة لرفع كيلوغرام واحد عشر درجات</title>
-<rect width="760" height="544" fill="#ffffff"/>
+<rect width="760" height="568" fill="#ffffff"/>
 <g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
 <text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">الطاقة اللازمة لرفع كيلوغرام واحد عشر درجات</text>
 <text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">Q = m c ΔT عند m = 1 kg و ΔT = 10 K</text>
@@ -28,5 +28,6 @@
 <text x="505" y="458" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">20.93</text>
 <text x="270" y="458" font-size="17" font-weight="400" fill="#5d7079" text-anchor="end">41.86</text>
 <text x="505" y="484" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الطاقة المضافة (كيلوجول)</text>
-<text x="380" y="518" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">السعة النوعية: ماء 4.186 · إيثانول 2.44 · جليد 2.09 · ألمنيوم 0.897 · حديد 0.449 · نحاس 0.385 kJ/(kg·K)</text>
+<text x="380" y="518" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">السعة النوعية: ماء 4.186 · إيثانول 2.44 · جليد 2.09 · ألمنيوم 0.897 · حديد 0.449 ·</text>
+<text x="380" y="542" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">نحاس 0.385 kJ/(kg·K)</text>
 </g></svg>

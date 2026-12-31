@@ -14,7 +14,7 @@
 <text x="555" y="360" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">1.5</text>
 <line x1="700" y1="330" x2="700" y2="338" stroke="#1b2a2f" stroke-width="1.5"/>
 <text x="700" y="360" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">2</text>
-<text x="410" y="386" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">ثابت بولتزمان k_B (J·K⁻¹) — من الصفر إلى 2</text>
+<text x="410" y="386" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">ثابت بولتزمان k_B (J·K⁻¹) — من 0 إلى 2</text>
 <line x1="520.4" y1="210" x2="520.4" y2="330" stroke="#1b2a2f" stroke-width="2" stroke-dasharray="4 3"/>
 <text x="520.4" y="202" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="middle">1.381 J·K⁻¹</text>
 </g></svg>

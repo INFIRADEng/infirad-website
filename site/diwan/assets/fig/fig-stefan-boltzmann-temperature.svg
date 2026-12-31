@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="476" viewBox="0 0 760 476" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="500" viewBox="0 0 760 500" role="img" aria-labelledby="t">
 <title id="t">الإشعاع يتضاعف مع الأس الرابع</title>
-<rect width="760" height="476" fill="#ffffff"/>
+<rect width="760" height="500" fill="#ffffff"/>
 <g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
 <text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">الإشعاع يتضاعف مع الأس الرابع</text>
 <text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">سطح بانبعاثية 0.9 إلى محيط 20 °م</text>
@@ -22,5 +22,6 @@
 <text x="505" y="390" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">8929</text>
 <text x="270" y="390" font-size="17" font-weight="400" fill="#5d7079" text-anchor="end">17858</text>
 <text x="505" y="416" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">التدفق الإشعاعي الصافي (واط/م²)</text>
-<text x="380" y="450" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">من 100 إلى 300 °م يرتفع التدفق 11 ضعفًا والمصدر لم يزد إلا 2.3 ضعفًا في الحرارة المطلقة</text>
+<text x="380" y="450" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">من 100 إلى 300 °م يرتفع التدفق 11 ضعفًا والمصدر لم يزد إلا 2.3 ضعفًا في</text>
+<text x="380" y="474" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الحرارة المطلقة</text>
 </g></svg>

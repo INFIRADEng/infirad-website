@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="446" viewBox="0 0 760 446" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="470" viewBox="0 0 760 470" role="img" aria-labelledby="t">
 <title id="t">معدلات الشحن والتفريغ بمضاعف C</title>
-<rect width="760" height="446" fill="#ffffff"/>
+<rect width="760" height="470" fill="#ffffff"/>
 <g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
 <text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">معدلات الشحن والتفريغ بمضاعف C</text>
 <text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">أزرق حتى 1C، وأصفر من 1 إلى 2C، وأحمر فوق 2C</text>
@@ -43,5 +43,6 @@
 <text x="352" y="202" font-size="17" font-weight="700" fill="#c2410c" text-anchor="middle">150 kW</text>
 <line x1="700" y1="210" x2="700" y2="330" stroke="#c2410c" stroke-width="2" stroke-dasharray="4 3"/>
 <text x="700" y="202" font-size="17" font-weight="700" fill="#c2410c" text-anchor="middle">حدّ حراري</text>
-<text x="380" y="420" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">السعة المتاحة تنقص عند المعدلات العالية لأن الاستقطاب يبلغ جهد القطع قبل استنفاد الشحنة</text>
+<text x="380" y="420" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">السعة المتاحة تنقص عند المعدلات العالية لأن الاستقطاب يبلغ جهد القطع قبل</text>
+<text x="380" y="444" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">استنفاد الشحنة</text>
 </g></svg>

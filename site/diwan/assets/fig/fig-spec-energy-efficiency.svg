@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="544" viewBox="0 0 760 544" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="568" viewBox="0 0 760 568" role="img" aria-labelledby="t">
 <title id="t">كفاءات تحويل شائعة من الطاقة الداخلة</title>
-<rect width="760" height="544" fill="#ffffff"/>
+<rect width="760" height="568" fill="#ffffff"/>
 <g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
 <text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">كفاءات تحويل شائعة من الطاقة الداخلة</text>
 <text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الحدّ النظري للقانون الأول 100%</text>
@@ -28,5 +28,6 @@
 <text x="505" y="458" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">50</text>
 <text x="270" y="458" font-size="17" font-weight="400" fill="#5d7079" text-anchor="end">100</text>
 <text x="505" y="484" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الكفاءة (%)</text>
-<text x="380" y="518" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">دورة مركبة بكفاءة 60% تحقّق 71% من سقف كارنو البالغ 84% بين 1,773 K و288 K</text>
+<text x="380" y="518" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">دورة مركبة بكفاءة 60% تحقّق 71% من سقف كارنو البالغ 84% بين 1,773 K و288</text>
+<text x="380" y="542" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">K</text>
 </g></svg>

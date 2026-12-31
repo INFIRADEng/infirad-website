@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="514" viewBox="0 0 760 514" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="538" viewBox="0 0 760 538" role="img" aria-labelledby="t">
 <title id="t">قفزة الحرارة الحرجة ΔT = R·T²/E مقابل حرارة الاشتعال لثلاث طاقات تنشيط</title>
-<rect width="760" height="514" fill="#ffffff"/>
+<rect width="760" height="538" fill="#ffffff"/>
 <g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
 <text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">قفزة الحرارة الحرجة ΔT = R·T²/E مقابل حرارة الاشتعال لثلاث طاقات تنشيط</text>
 <text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">المنحنيات عند طاقة تنشيط 60 و90 و160 كيلوجول/مول</text>
@@ -44,5 +44,6 @@
 <text x="150" y="228" font-size="17" font-weight="600" fill="#a16207" text-anchor="start" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">E = 160</text>
 <text x="377" y="454" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">حرارة الاشتعال (°C)</text>
 <text x="96" y="108" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start" direction="ltr">قفزة الحرارة الحرجة (كلفن)</text>
-<text x="380" y="488" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">المنحنيات عند E = 60 و90 و160 كيلوجول/مول · ΔT = R·T²/E بالكلفن مع R = 8.314 جول/مول·كلفن؛ الحساب: ديوان المعرفة</text>
+<text x="380" y="488" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">المنحنيات عند E = 60 و90 و160 كيلوجول/مول · ΔT = R·T²/E بالكلفن مع R = 8.314</text>
+<text x="380" y="512" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">جول/مول·كلفن؛ الحساب: ديوان المعرفة</text>
 </g></svg>
