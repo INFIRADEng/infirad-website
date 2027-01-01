@@ -106,7 +106,36 @@ function runaway(v,o,t){const tac=finite(o.tac)||153.3,dT=finite(o.dT)||18.3,qg=
 
 function caes(v,o,t){const p=clamp(v.p===undefined?70:v.p,40,110),pmin=clamp(v.pmin===undefined?40:v.pmin,5,60),E=finite(o.energy_mwh)||151.7;const ops=frame([['الطاقة المثالية للشحن',f(E,1)+' MWh'],['كتلة الهواء المحتجزة',f(o.mass_t,0)+' t'],['تغطية حمل 100 MW',f(o.hours_100,1)+' h']],'الطاقة تزيد بالحجم وبفرق الضغط؛ ورفع الضغط يزيد الكتلة والشغل لكل كيلوغرام معًا');ops.push(l(30,192,700,192,C.ink,3));ops.push(r(50,120,108,72,'#e0f0f4',C.ink));ops.push(text(104,150,'ضاغط'),text(104,176,f(p,0)+' bar'));ops.push(r(520,120,110,72,'#fde8d8',C.hot));ops.push(text(575,150,'توربين'),text(575,176,f(pmin,0)+' bar'));ops.push(r(250,200,250,108,'#e8eef4',C.ink));ops.push(circ(300,254,44,'#dfe8ef'));const ang=-1+((p-40)/70)*2;ops.push(l(300,254,300+Math.sin(ang)*33,254-Math.cos(ang)*33,C.hot,3));ops.push(text(300,246,f(p,0)+' bar'));ops.push(text(420,238,'كهف الهواء'),text(420,266,'ضغط أدنى '+f(pmin,0)));ops.push(r(262,294,clamp(E/600,0,1)*226,7,C.gold,C.gold));for(let i=0;i<10;i++){const ph=(t*.02+i*.13)%1;ops.push(circ(348+((i*53)%140),300-ph*70,2.4,C.cold));}ops.push(...arrow(24,156,48,156,C.cold));ops.push(...arrow(160,172,248,224,C.hot));ops.push(...arrow(502,224,516,172,C.hot));ops.push(...arrow(632,156,668,156,C.line));return ops;}
 function teg(v,o,t){const ops=frame([['الكفاءة',f(o.eta_pct,2)+' %'],['القدرة الكهربائية',f(o.power_w,2)+' W'],['من كفاءة كارنو',f(o.ratio_pct,1)+' %']],'الحرارة من المصدر إلى المصرف؛ جزء منها يصير كهرباء');ops.push(r(215,116,250,16,C.hot,C.hot),text(340,108,'ساخن',17),r(215,226,250,16,C.cold,C.cold),text(340,262,'بارد',17),r(555,152,90,58,'#f4f8fb'),text(600,187,'حمل',17),l(465,124,600,124,C.ink,3),l(600,124,600,152,C.ink,3),l(465,234,600,234,C.ink,3),l(600,234,600,210,C.ink,3));for(let i=0;i<6;i++){const x=228+i*40,fill=i%2?'#f4cebc':'#c9e4e2';ops.push(r(x,132,22,94,fill,C.ink));for(let k=0;k<3;k++)ops.push(circ(x+11,136+((t*.04+k*30+i*13)%86),4,C.gold));}return ops;}
+function penetration(v,o,t){
+ const ts=finite(v.ts),ti=finite(v.ti),alpha=clamp(v.alpha,0.1,100),k=finite(v.k),tt=clamp(v.t,0.1,600),xx=clamp(v.x,0.5,100);
+ const A=alpha*1e-6;
+ const erfcS=x=>{const z=Math.abs(x),p=1/(1+0.3275911*z);const r=p*(0.254829592+p*(-0.284496736+p*(1.421413741+p*(-1.453152027+p*1.061405429))))*Math.exp(-z*z);return x>=0?r:2-r;};
+ const F=erfcS((xx/1000)/(2*Math.sqrt(A*tt)));
+ const tx=Number.isFinite(o.tx)?o.tx:ti+(ts-ti)*F;
+ const reach=Number.isFinite(o.reach_pct)?o.reach_pct:F*100;
+ const front=Number.isFinite(o.front_mm)?o.front_mm:3.64*Math.sqrt(alpha*tt);
+ const q=Number.isFinite(o.q_kw)?o.q_kw:k*(ts-ti)/Math.sqrt(Math.PI*A*tt)/1000;
+ const x0=140,w=540,y0=130,h=120;
+ const maxDepth=Math.max(front*2,xx*1.2,1);
+ const yOf=d=>y0+clamp(d/maxDepth,0,1)*h;
+ const ops=frame([['حرارة العمق',f(tx,1)+' °م'],['نسبة البلوغ',f(reach,1)+' %'],['فيض السطح',f(q,1)+' kW/m²']],'فرق الحرارة ينتشر إلى الداخل؛ اللون نسبته، والخط عمق النفاذ 99%');
+ for(let i=0;i<14;i++){
+  const dm=(i+0.5)/14*maxDepth;
+  const Fi=erfcS((dm/1000)/(2*Math.sqrt(A*tt)));
+  ops.push(r(x0+i*w/14,y0,w/14+1,h,'hsl('+Math.round(15+165*(1-Fi))+' 58% 64%)','none'));
+ }
+ ops.push(r(x0,y0,w,h,'none',C.ink));
+ ops.push(l(x0-20,y0,x0+w+20,y0,C.hot,5),text(x0+55,118,'السطح'));
+ for(const ax of [330,410,490])ops.push(...arrow(ax,96,ax,122,C.hot));
+ ops.push(text(100,y0+8,'0'),text(100,y0+h,f(maxDepth,0)+' مم'));
+ const yx=yOf(xx);ops.push(l(x0,yx,x0+w,yx,C.ink,1),circ(x0+7,yx,4,C.ink),text(300,Math.max(yx-12,y0+18),'عند '+f(xx,1)+' مم: '+f(tx,1)+' °م'));
+ const yf=yOf(front);for(let xq=x0;xq<x0+w;xq+=26)ops.push(l(xq,yf,Math.min(xq+13,x0+w),yf,C.cold,2));
+ ops.push(text(520,Math.min(yf+22,y0+h-4),'جبهة 99%: '+f(front,1)+' مم'));
+ return ops;
+}
+
 export const SCIENCE_SCENES={
+ 'thermal-penetration':penetration,
  'thermoelectric-generator':teg,
  'water-heat-capacity':water,'fin-efficiency':fin,'thermal-expansion':bridge,'pendulum-period':pendulum,'ideal-gas-pressure':gas,'boiling-point-pressure':boil,'pump-power':pump,'pipe-pressure-drop':pipe,'wall-heat-loss':wall,'radiation-equilibrium':planet,'adsorption-chiller-cop':chiller,'balloon-thermal-expansion':balloon,'critical-insulation-radius':insulation,'evaporative-cooling-alcohol':evap,'foil-radiation-shield':radiation,'forced-convection-coefficient':forced,'latent-heat-fusion':fusion,'lmtd-exchanger-duty':exchanger,'natural-convection-dye':natural,'newton-cooling-law':cooling,'orifice-flow':orifice,'psychrometric-humidity':humidity,'rod-heat-conduction':rod,'thermal-equilibrium-mixing':mixing,
  // النماذج الستة (sim-*): كل مشهد يقرأ مفاتيح مخرجاته الفعلية من دالة الحساب نفسها

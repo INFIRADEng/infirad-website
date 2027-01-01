@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="490" viewBox="0 0 760 490" role="img" aria-labelledby="t">
+<title id="t">التقطير يأخذ 40% إلى 50% من طاقة القطاع والدمج الحراري يوفّر 30% على الأقل</title>
+<rect width="760" height="490" fill="#ffffff"/>
+<g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
+<text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">التقطير يأخذ 40% إلى 50% من طاقة القطاع والدمج الحراري يوفّر 30% على</text>
+<text x="380" y="58" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">الأقل</text>
+<text x="380" y="84" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الصناعات البترولية والكيميائية · أرقام من مراجعة التقطير المدمج حراريًّا</text>
+<text x="380" y="108" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">(Processes 2024)</text>
+<text x="380" y="132" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">الحالة المدروسة: 40 مرحلة · ضغط التقطيري 0.3387 MPa والتجريدي 0.1013 MPa</text>
+<g transform="translate(0 48)">
+<text x="740" y="138" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start">الحصة الدنيا للتقطير</text>
+<rect x="364" y="146" width="376" height="14" fill="#c2410c" fill-opacity="0.85" rx="6"/>
+<text x="354" y="158" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="end" direction="ltr">⁨40 %⁩</text>
+<text x="740" y="196" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start">الحصة العليا للتقطير</text>
+<rect x="270" y="204" width="470" height="14" fill="#0e7490" fill-opacity="0.85" rx="6"/>
+<text x="260" y="216" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="end" direction="ltr">⁨50 %⁩</text>
+<text x="740" y="254" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start">أدنى توفير بالدمج الحراري</text>
+<rect x="458" y="262" width="282" height="14" fill="#a16207" fill-opacity="0.85" rx="6"/>
+<text x="448" y="274" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="end" direction="ltr">⁨30 %⁩</text>
+<line x1="740" y1="308" x2="270" y2="308" stroke="#cbd5d9" stroke-width="1"/>
+<text x="740" y="332" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">0</text>
+<text x="505" y="332" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">25</text>
+<text x="270" y="332" font-size="17" font-weight="400" fill="#5d7079" text-anchor="end">50</text>
+<text x="505" y="358" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">النسبة من طاقة القطاع (%)</text>
+</g>
+<text x="380" y="440" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">المصدر: Global Modeling of Heat-Integrated Distillation Column Based on Limited Local</text>
+<text x="380" y="464" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">Measurements — Processes 2024, 12(3), 484 (جدول 1 ومقدمة المقال).</text>
+</g></svg>

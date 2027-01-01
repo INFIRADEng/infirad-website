@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="466" viewBox="0 0 760 466" role="img" aria-labelledby="t">
+<title id="t">كفاءة استرداد حرارة العادم: كالينا والأورغانيك متقاربتان</title>
+<rect width="760" height="466" fill="#ffffff"/>
+<g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
+<text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">كفاءة استرداد حرارة العادم: كالينا والأورغانيك متقاربتان</text>
+<text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">محركان ديزل 8900 كيلوواط لكل منهما · عادم 17.5 kg/s عند 346 °م · تبريد إلى 25 °م</text>
+<text x="380" y="84" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">كالينا 100 بار: 1615 كيلوواط وعادم 127.7 °م · الأورغانيك: 1603 كيلوواط وعادم 148.4</text>
+<text x="380" y="108" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">°م</text>
+<g transform="translate(0 24)">
+<text x="740" y="138" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start">كالينا عند 100 بار</text>
+<rect x="270" y="146" width="470" height="14" fill="#c2410c" fill-opacity="0.85" rx="6"/>
+<text x="260" y="158" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="end" direction="ltr">⁨17.44 %⁩</text>
+<text x="740" y="196" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start">كالينا عند 50 بار</text>
+<rect x="287.2" y="204" width="452.8" height="14" fill="#0e7490" fill-opacity="0.85" rx="6"/>
+<text x="277.2" y="216" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="end" direction="ltr">⁨16.8 %⁩</text>
+<text x="740" y="254" font-size="17" font-weight="600" fill="#1b2a2f" text-anchor="start">أورغانيك رانكين</text>
+<rect x="273.5" y="262" width="466.5" height="14" fill="#a16207" fill-opacity="0.85" rx="6"/>
+<text x="263.5" y="274" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="end" direction="ltr">⁨17.31 %⁩</text>
+<line x1="740" y1="308" x2="270" y2="308" stroke="#cbd5d9" stroke-width="1"/>
+<text x="740" y="332" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">0</text>
+<text x="505" y="332" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">8.72</text>
+<text x="270" y="332" font-size="17" font-weight="400" fill="#5d7079" text-anchor="end">17.44</text>
+<text x="505" y="358" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">كفاءة الاسترداد (%)</text>
+</g>
+<text x="380" y="416" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">المصدر: Heat recovery from Diesel engines: a thermodynamic comparison between Kalina</text>
+<text x="380" y="440" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">and ORC cycles — Applied Thermal Engineering 30 (2010) 212–217 (HAL hal-00521157v1).</text>
+</g></svg>
