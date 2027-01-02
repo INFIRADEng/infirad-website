@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="586" viewBox="0 0 760 586" role="img" aria-labelledby="t">
+<title id="t">عدد ستانتون ينخفض ببطء مع السرعة بينما يرتفع معامل انتقال الحرارة</title>
+<rect width="760" height="586" fill="#ffffff"/>
+<g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
+<text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">عدد ستانتون ينخفض ببطء مع السرعة بينما يرتفع معامل انتقال الحرارة</text>
+<text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">هواء جاف عند 300 K في أنبوب قطره 50 مم · Pr = 0.707 · St = 0.023·Re^−1/5·Pr^−2/3</text>
+<text x="380" y="84" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">عند 10 م/ث: Re = 31880 وSt = 0.00364 · عند 20 م/ث: St = 0.00317 أي 87.1% من قيمته</text>
+<line x1="96" y1="130" x2="96" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="96" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">0</text>
+<line x1="236.5" y1="130" x2="236.5" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="236.5" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">10</text>
+<line x1="377" y1="130" x2="377" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="377" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">20</text>
+<line x1="517.5" y1="130" x2="517.5" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="517.5" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">30</text>
+<line x1="658" y1="130" x2="658" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="658" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">40</text>
+<line x1="96" y1="400" x2="658" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="670" y="406" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">2.5</text>
+<line x1="96" y1="310" x2="658" y2="310" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="670" y="316" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">3.5</text>
+<line x1="96" y1="220" x2="658" y2="220" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="670" y="226" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">4.5</text>
+<line x1="96" y1="130" x2="658" y2="130" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="670" y="136" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">5.5</text>
+<line x1="96" y1="130" x2="96" y2="400" stroke="#1b2a2f" stroke-width="1.5"/>
+<line x1="96" y1="400" x2="658" y2="400" stroke="#1b2a2f" stroke-width="1.5"/>
+<path d="M124.1,172.3 L152.2,230.8 L180.3,262.3 L208.4,282.1 L236.5,297.4 L264.6,309.1 L292.7,318.1 L320.8,326.2 L348.9,333.4 L377,339.7 L405.1,345.1 L433.2,349.6 L461.3,354.1 L489.4,358.6 L517.5,362.2 L545.6,364.9 L573.7,368.5 L601.8,371.2 L629.9,373.9 L658,376.6" fill="none" stroke="#c2410c" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="236.5" cy="297.4" r="5" fill="#1b2a2f"/>
+<text x="236.5" y="283.4" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">10 م/ث ← 3.64</text>
+<circle cx="377" cy="339.7" r="5" fill="#1b2a2f"/>
+<text x="377" y="325.7" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">20 م/ث ← 3.17</text>
+<text x="377" y="454" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">سرعة الهواء (م/ث)</text>
+<text x="96" y="108" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start" direction="ltr">St × 10³</text>
+<text x="380" y="488" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">النقاط محسوبة من St = 0.023·Re^(−1/5)·Pr^(−2/3) المذكورة لمحاضرة MIT 16.50</text>
+<text x="380" y="512" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">(تشبيه Colburn في أنبوب أملس مضطرب) بخواص الهواء عند 300 K من جدول</text>
+<text x="380" y="536" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">Engineering ToolBox للهواء الجاف: ρ = 1.177 كجم/م³، cₚ = 1004.9 جول/(كجم·K)، μ =</text>
+<text x="380" y="560" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">1.846×10⁻⁵ باسكال·ث، k = 0.02624 واط/(م·K).</text>
+</g></svg>

@@ -134,7 +134,35 @@ function penetration(v,o,t){
  return ops;
 }
 
+function cstrpfr(v,o,t){
+ const k=clamp(v.k,0.05,2),tau=clamp(v.tau,0.5,30);
+ const da=Number.isFinite(o.da)?o.da:k*tau;
+ const xc=Number.isFinite(o.x_cstr)?o.x_cstr:100*da/(1+da);
+ const xp=Number.isFinite(o.x_pfr)?o.x_pfr:100*(1-Math.exp(-da));
+ const ops=frame([['عدد دامكولر',f(da,2)],['تحويل الخزان',f(xc,1)+' %'],['تحويل السدّي',f(xp,1)+' %']],'الخزان يخلط فيوحّد التركيز؛ السدّي يتراكم فيه التحويل على الطول');
+ // خزان مخلوط: وعاء رأسي يغذّيه سهم من اليسار ويخرج من أسفله، وداخله خضّاض
+ const tx=120,tw=160,ty=118,tb=238;
+ ops.push(r(tx,ty,tw,tb-ty,'#eaf4f5',C.ink));
+ ops.push(r(tx+3,ty+3,tw-6,tb-ty-6,`hsl(${15+(1-xc/100)*160} 55% 62%)`,'none'));
+ ops.push(r(tx+tw/2-20,ty-26,40,22,'#8ba4bc'),l(tx+tw/2,ty-4,tx+tw/2,ty+88,C.ink,3));
+ ops.push(l(tx+tw/2-34,ty+90,tx+tw/2+34,ty+90,C.ink,4),circ(tx+tw/2,ty+74,6,C.ink));
+ ops.push(...arrow(tx-38,ty+34,tx-6,ty+34,C.cold),...arrow(tx+tw/2,tb+4,tx+tw/2,tb+26,C.hot));
+ ops.push(text(tx+tw/2,280,'مخلوط: '+f(xc,1)+' %'));
+ // مفاعل جريان سُدّي: أنبوب أفقي يدخله السهم من اليمين وتخرج المنتجات يسارًا
+ const px=432,pw=252,py=160,ph=48;
+ for(let i=0;i<16;i++){
+  const s=(16-i-0.5)/16,X=1-Math.exp(-da*s);
+  ops.push(r(px+i*pw/16,py,pw/16+1,ph,`hsl(${15+(1-X)*160} 55% 62%)`,'none'));
+ }
+ ops.push(r(px,py,pw,ph,'none',C.ink));
+ ops.push(...arrow(740,py+ph/2,px+pw+8,py+ph/2,C.cold),...arrow(px-8,py+ph/2,px-46,py+ph/2,C.hot));
+ ops.push(circ(px+pw-14-((t/12)%1)*(pw-28),py+ph/2,5,'white'));
+ ops.push(text(px+pw/2,280,'سدّي: '+f(xp,1)+' %'));
+ return ops;
+}
+
 export const SCIENCE_SCENES={
+ 'cstr-pfr-conversion':cstrpfr,
  'thermal-penetration':penetration,
  'thermoelectric-generator':teg,
  'water-heat-capacity':water,'fin-efficiency':fin,'thermal-expansion':bridge,'pendulum-period':pendulum,'ideal-gas-pressure':gas,'boiling-point-pressure':boil,'pump-power':pump,'pipe-pressure-drop':pipe,'wall-heat-loss':wall,'radiation-equilibrium':planet,'adsorption-chiller-cop':chiller,'balloon-thermal-expansion':balloon,'critical-insulation-radius':insulation,'evaporative-cooling-alcohol':evap,'foil-radiation-shield':radiation,'forced-convection-coefficient':forced,'latent-heat-fusion':fusion,'lmtd-exchanger-duty':exchanger,'natural-convection-dye':natural,'newton-cooling-law':cooling,'orifice-flow':orifice,'psychrometric-humidity':humidity,'rod-heat-conduction':rod,'thermal-equilibrium-mixing':mixing,

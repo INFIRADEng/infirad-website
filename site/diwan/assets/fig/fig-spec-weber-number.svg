@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="586" viewBox="0 0 760 586" role="img" aria-labelledby="t">
+<title id="t">عدد فيبر ينمو مع مربع السرعة ومع قطر القطرة في الهواء</title>
+<rect width="760" height="586" fill="#ffffff"/>
+<g font-family="'Segoe UI', 'Noto Naskh Arabic', system-ui, sans-serif" direction="rtl">
+<text x="380" y="34" font-size="18" font-weight="700" fill="#1b2a2f" text-anchor="middle">عدد فيبر ينمو مع مربع السرعة ومع قطر القطرة في الهواء</text>
+<text x="380" y="60" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">قطرات ماء في الهواء · ρ = 1.204 كجم/م³ · σ = 0.0728 نيوتن/م · We = ρ v² d / σ</text>
+<text x="380" y="84" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">قطرة 2 مم تهوي عند 5 م/ث: We = 0.827 · نفّاث ماء 0.5 مم عند 10 م/ث تُحسب</text>
+<text x="380" y="108" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">بكثافة الماء: We = 685.6</text>
+<g transform="translate(0 24)">
+<line x1="96" y1="130" x2="96" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="96" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">0</text>
+<line x1="236.5" y1="130" x2="236.5" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="236.5" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">10</text>
+<line x1="377" y1="130" x2="377" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="377" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">20</text>
+<line x1="517.5" y1="130" x2="517.5" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="517.5" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">30</text>
+<line x1="658" y1="130" x2="658" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="658" y="426" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">40</text>
+<line x1="96" y1="400" x2="658" y2="400" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="670" y="406" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">0</text>
+<line x1="96" y1="332.5" x2="658" y2="332.5" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="670" y="338.5" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">15</text>
+<line x1="96" y1="265" x2="658" y2="265" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="670" y="271" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">30</text>
+<line x1="96" y1="197.5" x2="658" y2="197.5" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="670" y="203.5" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">45</text>
+<line x1="96" y1="130" x2="658" y2="130" stroke="#cbd5d9" stroke-width="1" stroke-opacity="0.6"/>
+<text x="670" y="136" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start">60</text>
+<line x1="96" y1="130" x2="96" y2="400" stroke="#1b2a2f" stroke-width="1.5"/>
+<line x1="96" y1="400" x2="658" y2="400" stroke="#1b2a2f" stroke-width="1.5"/>
+<path d="M124.1,399.9 L152.2,399.4 L180.3,398.7 L208.4,397.6 L236.5,396.3 L264.6,394.6 L292.7,392.7 L320.8,390.5 L348.9,387.9 L377,385.1 L405.1,382 L433.2,378.6 L461.3,374.8 L489.4,370.8 L517.5,366.5 L545.6,361.9 L573.7,357 L601.8,351.8 L629.9,346.3 L658,340.5" fill="none" stroke="#c2410c" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="106" y1="174" x2="142" y2="174" stroke="#c2410c" stroke-width="2.5"/>
+<text x="150" y="180" font-size="17" font-weight="600" fill="#c2410c" text-anchor="start" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">قطرة 0.5 مم</text>
+<path d="M124.1,399.7 L152.2,398.8 L180.3,397.3 L208.4,395.2 L236.5,392.6 L264.6,389.3 L292.7,385.4 L320.8,380.9 L348.9,375.9 L377,370.2 L405.1,364 L433.2,357.1 L461.3,349.7 L489.4,341.7 L517.5,333 L545.6,323.8 L573.7,314 L601.8,303.5 L629.9,292.5 L658,280.9" fill="none" stroke="#0e7490" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="106" y1="198" x2="142" y2="198" stroke="#0e7490" stroke-width="2.5"/>
+<text x="150" y="204" font-size="17" font-weight="600" fill="#0e7490" text-anchor="start" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">قطرة 1 مم</text>
+<path d="M124.1,399.4 L152.2,397.6 L180.3,394.6 L208.4,390.5 L236.5,385.1 L264.6,378.6 L292.7,370.8 L320.8,361.9 L348.9,351.8 L377,340.5 L405.1,328 L433.2,314.3 L461.3,299.4 L489.4,283.3 L517.5,266 L545.6,247.6 L573.7,227.9 L601.8,207.1 L629.9,185.1 L658,161.8" fill="none" stroke="#a16207" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="106" y1="222" x2="142" y2="222" stroke="#a16207" stroke-width="2.5"/>
+<text x="150" y="228" font-size="17" font-weight="600" fill="#a16207" text-anchor="start" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">قطرة 2 مم</text>
+<circle cx="166.3" cy="396.3" r="5" fill="#1b2a2f"/>
+<text x="166.3" y="382.3" font-size="17" font-weight="700" fill="#1b2a2f" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">مطر 2 مم عند 5 م/ث: 0.827</text>
+<text x="377" y="454" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">السرعة النسبية (م/ث)</text>
+<text x="96" y="108" font-size="17" font-weight="400" fill="#5d7079" text-anchor="start" direction="ltr">عدد فيبر (بلا وحدة)</text>
+</g>
+<text x="380" y="512" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">النقاط محسوبة من We = ρ v² d/σ بكثافة هواء 1.204 كجم/م³ (Engineering ToolBox</text>
+<text x="380" y="536" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">عند 20 °م) وتوتر سطحي للماء 0.0728 نيوتن/م (Engineering ToolBox عند 20 °م)؛ عدد</text>
+<text x="380" y="560" font-size="17" font-weight="400" fill="#5d7079" text-anchor="middle">فيبر يتضاعف بتضاعف القطر ويتضاعف أربعًا بتضاعف السرعة.</text>
+</g></svg>
