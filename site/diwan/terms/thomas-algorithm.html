@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>خوارزمية توماس: حلّ النظام ثلاثي القطر في مسحين وبعمليات تتناسب مع عدد المجاهيل — ديوان المعرفة</title>
+  <meta name="description" content="خوارزمية توماس تحلّ نظامًا ثلاثي القطر بمسح أمامي يحذف الحدّ السفلي ثم مسح خلفي للتعويض، بثماني عمليات لكل مجهول تقريبًا بدل الانهيار إلى O(n³). على قضيب بخمس عُقد داخلية تعطي 90.63 و81.00 و71.13 و61.00 و50.63 °م." />
+  <link rel="stylesheet" href="../assets/css/tokens.css" />
+  <link rel="stylesheet" href="../assets/css/site.css" />
+
+  <link rel="canonical" href="https://infiradev.com/diwan/terms/thomas-algorithm.html" />
+  <link rel="icon" href="https://infiradev.com/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" sizes="192x192" href="https://infiradev.com/assets/favicon-192.png" />
+  <link rel="apple-touch-icon" href="https://infiradev.com/assets/apple-touch-icon.png" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://infiradev.com/#organization","name":"INFIRAD","alternateName":["انفِراد","انفراد"],"url":"https://infiradev.com/","logo":{"@type":"ImageObject","url":"https://infiradev.com/assets/logo-bilingual.png","width":990,"height":320},"slogan":"من الفكرة إلى اليقين","foundingDate":"2025","email":"info@infiradeng.com","telephone":"+966557748982","address":{"@type":"PostalAddress","addressLocality":"Riyadh","addressCountry":"SA"},"sameAs":["https://www.linkedin.com/company/infirad/"],"knowsAbout":["Engineering services","Engineering Services Provider (ESP)","Process design","Process simulation","Computational fluid dynamics","Thermal analysis","Independent engineering review","Specialized AI agents","Workflow automation","Traffic simulation"]},{"@type":"WebPage","@id":"https://infiradev.com/diwan/terms/thomas-algorithm.html#webpage","url":"https://infiradev.com/diwan/terms/thomas-algorithm.html","name":"خوارزمية توماس: حلّ النظام ثلاثي القطر في مسحين وبعمليات تتناسب مع عدد المجاهيل — ديوان المعرفة","description":"خوارزمية توماس تحلّ نظامًا ثلاثي القطر بمسح أمامي يحذف الحدّ السفلي ثم مسح خلفي للتعويض، بثماني عمليات لكل مجهول تقريبًا بدل الانهيار إلى O(n³). على قضيب بخمس عُقد داخلية تعطي 90.63 و81.00 و71.13 و61.00 و50.63 °م.","inLanguage":"ar","isPartOf":{"@id":"https://infiradev.com/#website"},"about":{"@id":"https://infiradev.com/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"انفراد","item":"https://infiradev.com/"},{"@type":"ListItem","position":2,"name":"ديوان المعرفة","item":"https://infiradev.com/diwan/"},{"@type":"ListItem","position":3,"name":"خوارزمية توماس: حلّ النظام ثلاثي القطر في مسحين وبعمليات تتناسب مع عدد المجاهيل — ديوان المعرفة","item":"https://infiradev.com/diwan/terms/thomas-algorithm.html"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+<header class="site-head">
+  <div class="wrap head-in">
+    <div class="brand-lockup">
+      <a class="brand" href="https://infiradev.com/" aria-label="انفراد، الموقع الرئيسي">
+        <img src="https://infiradev.com/assets/logo-bilingual.png" alt="انفراد · INFIRAD" width="990" height="320" />
+      </a>
+      <a class="diwan-name" href="../">ديوان المعرفة</a>
+    </div>
+    <nav class="nav" aria-label="أقسام ديوان المعرفة"><a href="../terms/" aria-current="page">المصطلحات</a><a href="../articles/">مقالات</a><a href="../domains/">المجالات</a><a href="../lab/">المعمل</a><a href="../about.html">عن الديوان</a></nav>
+    <nav class="head-actions" aria-label="الرجوع والموقع الرئيسي">
+      <a href="../" data-back><span aria-hidden="true">→</span> رجوع</a>
+      <a href="https://infiradev.com/">موقع انفراد الرئيسي</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<article class="wrap article">
+  <a class="backlink" href="../terms/" data-back data-label="المصطلحات"><svg class="backlink-i" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>رجوع إلى المصطلحات</span></a>
+  <nav class="crumbs" aria-label="المسار">
+    <a href="../terms/">المصطلحات</a> · <a href="../domains/math.html">الرياضيات</a>
+  </nav>
+  <h1 class="page-h">خوارزمية توماس: حلّ النظام ثلاثي القطر في مسحين وبعمليات تتناسب مع عدد المجاهيل</h1>
+  <p class="term-en" dir="ltr">Thomas algorithm: tridiagonal solve in two sweeps with O(n) operations</p>
+  <p class="definition">خوارزمية توماس تحلّ نظامًا ثلاثي القطر بمسح أمامي يحذف الحدّ السفلي ثم مسح خلفي للتعويض، بثماني عمليات لكل مجهول تقريبًا بدل الانهيار إلى O(n³). على قضيب بخمس عُقد داخلية تعطي 90.63 و81.00 و71.13 و61.00 و50.63 °م.</p>
+  <div class="prose"><p>النظام ثلاثي القطر يظهر حيث لا تتصل كل معادلة إلا بجوارها: طوربينية النوى في التوصيل أحادي البعد، وفيض الفاصلة في الحسابات العددية، وخطوط المسح في توزيع الشوارد. الصفّ i فيه a_i·T_{i−1} + b_i·T_i + c_i·T_{i+1} = d_i. حلّه بالقضاء الغاوسي الكامل يهدم الأصفار ويقود إلى O(n³) عملية، بينما خوارزمية توماس تستغلّ الأصفار: مسح أمامي يحوّل الصفوف إلى مثلّث أعلى بتعديل b_i وd_i فقط، ثم مسح خلفي من المجهول الأخير إلى الأول.</p><p>مثال محسوب بقضيب طوله 6 سم على شبكة خطوتها 0.01 م بخمس عُقد داخلية، وموصلية 20 واط/(م·K)، وتوليد حراري 50000 واط/م³، وحدّان 100 و40 °م. صيغة الشبكة −T_{i−1} + 2T_i − T_{i+1} = q'''·h²/k = 0.25، ويُضاف حدّ 100 إلى المعادلة الأولى و40 إلى الأخيرة. يعطي المسحان 90.63 ثم 81.00 ثم 71.13 ثم 61.00 ثم 50.63 °م، وأكبر باقٍ 1.4×10⁻¹⁴ °م أي حدّ تقريب الآلة، ويطابق الحلّ المضبوط T = T0 + (T6−T0)x/L + q'''x(L−x)/(2k) عند العُقد الخمس.</p><p>عدد العمليات في الخوارزمية من محاضرات MIT: 3(n−1) لبناء المثلّث، و2(n−1) للبدائل الأمامية، و3(n−1)+1 للتعويض الخلفي، أي 8(n−1) عملية، فتكون 32 عملية لخمسة مجاهيل. الحساب أجراه ديوان المعرفة بتشغيل الخوارزمية نفسها في node ثم مقارنتها بالحلّ التحليلي لا بالنقل عن جدول.</p></div>
+  <div class="depth" aria-label="شرح معمّق"><section class="depth-sec">
+    <h2>كيف تعمل الظاهرة؟</h2>
+    <p>في المسح الأمامي يُحذف الحدّ السفلي صفًّا صفًّا بضرب الصفّ السابق في المضاعف m_i = a_i/b_{i−1} وطرحه، فيتغيّر القطر b_i والطرف d_i ويبقى الحدّ العلوي c_i. بعد المسح يصير كل صفٍّ معادلة بمجهولين فقط في سلسلة، فيعود التعويض الخلفي من T_n = d_n/b_n إلى T_i = (d_i − c_i·T_{i+1})/b_i. وتسمى المرحلة الأولى تحليل LU مضمّنًا في مسح واحد: المصفوفة L بمقاديرها تحت القطر والمصفوفة U بقطرها وحدّها العلوي، وهو ما يجعل العمليات خطية في n.</p>
+  </section><section class="depth-sec">
+    <h2>العلاقة بالأرقام</h2>
+    <p>لخمسة مجاهيل: 8(5−1) = 32 عملية. الطرف q'''·h²/k = 50000 × (0.01)² / 20 = 0.25، وهو 100.25 في المعادلة الأولى و40.25 في الأخيرة. مضاعفات الحذف: −0.5 ثم −0.6667 ثم −0.75 ثم −0.8. القطر بعد المسح: 2 ثم 1.5 ثم 1.3333 ثم 1.25 ثم 1.2. الطرف بعد المسح: 100.25 ثم 50.375 ثم 33.8333 ثم 25.625 ثم 60.75. التعويض الخلفي: T5 = 50.625 ثم T4 = 61.00 ثم T3 = 71.125 ثم T2 = 81.00 ثم T1 = 90.625، وبترتيب العُقد من اليسار: 90.63 و81.00 و71.13 و61.00 و50.63 °م.</p>
+  </section><section class="depth-sec">
+    <h2>مفاهيم متقاربة</h2>
+    <p>خوارزمية توماس ليست القضاء الغاوسي الكامل: ذاك يعمل على مصفوفة كثيفة بتكلفة O(n³) ويحتاج محورية لضمان الاستقرار، أما توماس فيفترض البنية الثلاثية ولا يمسّ الأصفار خارجها، وتكلفته O(n) ومساحة تخزينه O(n). وليست هي التحليل LU العام الذي يُكتب فيه L وU صريحين للتكرار عليهما: توماس يدمج التحليل بالحلّ في مسحين فلا تُحفظ العوامل إلا بحدّين متجهين. وليست تكرارًا (مثل غاوس–سايدل) يقرّب الحلّ على مراحل: هي حلّ مباشر ينتهي في مسح واحد أمامي وواحد خلفي، ويُعمّم على الأنظمة الدورية بصيغة شيرمان–موريسون وبالمصفوفات الخُماسية القطر مثلّثيًا.</p>
+  </section><section class="depth-sec">
+    <h2>حدود التطبيق</h2>
+    <p>تعمل الخوارزمية بلا محورية ما دامت المصفوفة مشدّدة القطرية أو موجبة محدّدة كما هي مصفوفات التوصيل الحراري المتماثلة؛ فإن ضعف القطر أو قارب المضاعف الصفر فقد تفشل قسمة b_{i−1} وتحتاج محورية تكسر بنية الثلاثية. وهي للسلسلة الخطية وحدها: الشرط الحدّي الدوري يحتاج تصحيحًا من رتبة أولى، والشبكات ثنائية أو ثلاثية الأبعاد تخرج من نطاقها إلى حلول متفرّقة أو تكرارية (LU متفرّق أو خوارزميات كريلوف). ولا تعطي تقدير خطأ ولا ضمان دقّة إلا بما تحمله المصفوفة من شرط عددي، فعلى مستخدمها أن يتحقّق بالبواقي بعد الحلّ كما في المثال.</p>
+  </section></div>
+  <section class="figures" aria-label="الرسوم التوضيحية">
+  <figure class="fig" id="fig-1">
+    <img class="fig-img" src="../assets/fig/fig-spec-thomas-algorithm.svg" alt="منحنيان بيانيان: أحدهما محدّب لأعلى يمرّ بالعُقد 90.63 و81.00 و71.13 و61.00 و50.63 °م مع توليد، والآخر خطّ مستقيم من 100 إلى 40 °م بلا توليد." loading="lazy" />
+    <figcaption><b>الشكل 1.</b> حلّ التوصيل أحادي البعد عند العُقد السبع لقضيب 6 سم: مع توليد 50000 واط/م³ مقابل بلا توليد، من الحدّ 100 °م إلى الحدّ 40 °م.
+      <span class="credit muted small">· ديوان المعرفة — تشغيل خوارزمية توماس والمقارنة بالحلّ المضبوط</span>
+    </figcaption>
+  </figure>
+</section>
+  <table class="facts">
+  <caption>أرقام مسنَدة إلى مصادرها</caption>
+  <thead><tr><th scope="col">الكمية</th><th scope="col">القيمة</th><th scope="col">المصدر</th></tr></thead>
+  <tbody><tr>
+      <th scope="row">خطوة الشبكة في المثال</th>
+      <td>0.01 <span class="unit">م</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">عدد العُقد الداخلية</th>
+      <td>5 <span class="unit">عقدة</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">الموصلية الحرارية للمادة</th>
+      <td>20 <span class="unit">واط/(م·K)</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">التوليد الحراري الحجمي</th>
+      <td>50000 <span class="unit">واط/م³</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">درجة الحدّ الساخن</th>
+      <td>100 <span class="unit">°م</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">درجة الحدّ البارد</th>
+      <td>40 <span class="unit">°م</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">حدّ المصدر في معادلة الشبكة q'''·h²/k</th>
+      <td>0.25 <span class="unit">°م</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">درجة العقدة 1</th>
+      <td>90.63 <span class="unit">°م</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">درجة العقدة 2</th>
+      <td>81.00 <span class="unit">°م</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">درجة العقدة 3</th>
+      <td>71.13 <span class="unit">°م</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">درجة العقدة 4</th>
+      <td>61.00 <span class="unit">°م</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">درجة العقدة 5</th>
+      <td>50.63 <span class="unit">°م</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">أكبر باقٍ عند العُقد</th>
+      <td>1.4×10⁻¹⁴ <span class="unit">°م</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">عدد العمليات في مسحَي توماس لخمسة مجاهيل</th>
+      <td>32 <span class="unit">عملية</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr></tbody>
+</table>
+  <section class="sources" aria-labelledby="src-h">
+  <h2 id="src-h">المصادر</h2>
+  <ol class="src-list"><li id="src-1">
+      <span class="src-num">1</span>
+      <span>2.29 Numerical Fluid Mechanics, Spring 2015, Lecture 8: Tridiagonal Matrix and Thomas Algorithm — MIT OpenCourseWare.
+      <a href="https://ocw.mit.edu/courses/2-29-numerical-fluid-mechanics-spring-2015/c6c41d22b990dda0228a1152cb54ee3a_MIT2_29S15_Lecture8.pdf" rel="noopener nofollow" target="_blank">ocw.mit.edu/courses/2-29-numerical-fluid-mechanics-spring-2015/c6c41d22b990dda0228a1152cb54ee3a_MIT2_29S15_Lecture8.pdf</a>
+      <span class="muted small">· اطُّلع عليه 2027-01-02</span></span>
+    </li><li id="src-2">
+      <span class="src-num">2</span>
+      <span>Tridiagonal Matrices: Thomas Algorithm — W. T. Lee, MS6021 Scientific Computation — University of Limerick (نسخة موقع جامعة ميشيغان).
+      <a href="https://sites.lsa.umich.edu/shixumeng/wp-content/uploads/sites/629/2020/02/Thomas.pdf" rel="noopener nofollow" target="_blank">sites.lsa.umich.edu/shixumeng/wp-content/uploads/sites/629/2020/02/Thomas.pdf</a>
+      <span class="muted small">· اطُّلع عليه 2027-01-02</span></span>
+    </li></ol>
+</section>
+  <section class="cite-block" aria-labelledby="cite-h">
+  <h2 id="cite-h">استشهد بهذا المصطلح</h2>
+  <p class="muted small">الصيغتان مبنيتان من بيانات الصفحة نفسها: العنوان والتاريخ ورابط النسخة المنشورة.</p>
+  <div class="cite-row">
+    <span class="cite-label">APA</span>
+    <pre class="cite-text" id="cite-apa" dir="ltr">خوارزمية توماس: حلّ النظام ثلاثي القطر في مسحين وبعمليات تتناسب مع عدد المجاهيل — Thomas algorithm: tridiagonal solve in two sweeps with O(n) operations. (2027). ديوان المعرفة — انفراد. https://infiradev.com/diwan/terms/thomas-algorithm.html</pre>
+    <button type="button" class="cite-copy" data-copy="cite-apa">نسخ</button>
+  </div>
+  <div class="cite-row">
+    <span class="cite-label">BibTeX</span>
+    <pre class="cite-text" id="cite-bib" dir="ltr">@misc{thomas-algorithm2027,
+  title        = {خوارزمية توماس: حلّ النظام ثلاثي القطر في مسحين وبعمليات تتناسب مع عدد المجاهيل},
+  titleaddon   = {Thomas algorithm: tridiagonal solve in two sweeps with O(n) operations},
+  howpublished = {{ديوان المعرفة — انفراد} — مرجع علمي عربي},
+  year         = {2027},
+  url          = {https://infiradev.com/diwan/terms/thomas-algorithm.html},
+  urldate      = {2027-01-02},
+  note         = {مراجعة علمية: ديوان · تكليف المالك 2026-12-26 — العملية اليومية (بوابة كاملة)}
+}</pre>
+    <button type="button" class="cite-copy" data-copy="cite-bib">نسخ</button>
+  </div>
+</section>
+  <section class="related">
+    <h2 class="section-h">مصطلحات في المجال نفسه</h2>
+    <div class="grid"><article class="card">
+  <a class="card-link" href="../terms/monte-carlo-uncertainty.html">
+    <h3>نشر عدم اليقين بمونت كارلو: مليون تحققة افتراضيًّا وخمسة ملايين سقفًا ومجال 95% عند y ± 2u</h3>
+    <p class="clamp">بدل قانون نشر عدم اليقين الخطي، تسحب الطريقة عيّنات من توزيع كل مدخل وتُحسب دالة القياس على كل تحققة، فيخرج التوزيع الكامل لمقدار الخرج: متوسطه وانحرافه المعياري وفواصل تغطيته. آلة NIST تحسب افتراضيًّا مليون تحققة ولا تقبل فوق خمسة ملايين، ومجال y ± 2u(y) يعطي تغطية تقارب 95%.</p>
+  </a>
+  <div class="card-meta">
+    <span class="chip">الرياضيات</span>
+    <span class="src-count" title="عدد المصادر">المصادر: 2</span>
+  </div>
+</article>
+    <article class="card">
+  <a class="card-link" href="../terms/convergent-geometric-series.html">
+    <h3>المتسلسلة الهندسية: متى يتوقف الجمع؟</h3>
+    <p class="clamp">جمع لا نهائي يمكن أن يساوي عددًا منتهيًا إذا كان كل حد جزءًا ثابتًا من سابقه. 1 + 1/2 + 1/4 + … = 2، والصيغة العامة a ÷ (1 − r) تشترط |r| &lt; 1.</p>
+  </a>
+  <div class="card-meta">
+    <span class="chip">الرياضيات</span>
+    <span class="src-count" title="عدد المصادر">المصادر: 3</span>
+  </div>
+</article>
+    <article class="card">
+  <a class="card-link" href="../terms/definite-integral.html">
+    <h3>التكامل المحدّد: تراكم معدل على فترة</h3>
+    <p class="clamp">إذا عرفنا معدل الفقد في كل لحظة فلا بد من أداة تجمعه على المدة. هذه الأداة هي التكامل المحدّد: مساحة تحت المنحنى وحدتها معدل × زمن، وفي تبريد الكوب تساوي 59.1 كلفن.</p>
+  </a>
+  <div class="card-meta">
+    <span class="chip">الرياضيات</span>
+    <span class="src-count" title="عدد المصادر">المصادر: 3</span>
+  </div>
+</article></div>
+  </section>
+  
+  <p class="reviewline muted small">راجعه: ديوان · تكليف المالك 2026-12-26 — العملية اليومية (بوابة كاملة) · 2027-01-02 · آخر تحديث 2027-01-02</p>
+</article>
+</main>
+<footer class="site-foot">
+  <div class="wrap foot-in">
+    <div>
+      <b>ديوان المعرفة</b> — من المفهوم إلى التجربة
+      <div class="muted small">قسم علمي داخل انفراد · <a href="https://infiradev.com">infiradev.com</a> · <a href="mailto:info@infiradev.com">info@infiradev.com</a></div>
+    </div>
+    <div class="muted small">
+      <a href="../about.html">سياسة التحرير والمصادر</a> ·
+      <a href="../terms/">المصطلحات</a> ·
+      <a href="../lab/">المعمل الافتراضي</a>
+    </div>
+  </div>
+</footer>
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>

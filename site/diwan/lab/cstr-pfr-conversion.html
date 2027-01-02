@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>معمل المفاعلين: الخزان المخلوط والجريان السُدّي عند زمن مكوث واحد — ديوان المعرفة</title>
+  <meta name="description" content="معمل يحسب تحويل تفاعل من الرتبة الأولى في خزان مخلوط تامّ ومفاعل جريان سُدّي عند زمن المكوث نفسه: عند Da = 2.00 يبلغ الخزان 66.7% والسُدّي 86.5%، ويحتاج الخزان إلى 1.82 ضعف حجم السُدّي للمعدل ذاته." />
+  <link rel="stylesheet" href="../assets/css/tokens.css" />
+  <link rel="stylesheet" href="../assets/css/site.css" />
+
+  <link rel="canonical" href="https://infiradev.com/diwan/lab/cstr-pfr-conversion.html" />
+  <link rel="icon" href="https://infiradev.com/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" sizes="192x192" href="https://infiradev.com/assets/favicon-192.png" />
+  <link rel="apple-touch-icon" href="https://infiradev.com/assets/apple-touch-icon.png" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://infiradev.com/#organization","name":"INFIRAD","alternateName":["انفِراد","انفراد"],"url":"https://infiradev.com/","logo":{"@type":"ImageObject","url":"https://infiradev.com/assets/logo-bilingual.png","width":990,"height":320},"slogan":"من الفكرة إلى اليقين","foundingDate":"2025","email":"info@infiradeng.com","telephone":"+966557748982","address":{"@type":"PostalAddress","addressLocality":"Riyadh","addressCountry":"SA"},"sameAs":["https://www.linkedin.com/company/infirad/"],"knowsAbout":["Engineering services","Engineering Services Provider (ESP)","Process design","Process simulation","Computational fluid dynamics","Thermal analysis","Independent engineering review","Specialized AI agents","Workflow automation","Traffic simulation"]},{"@type":"WebPage","@id":"https://infiradev.com/diwan/lab/cstr-pfr-conversion.html#webpage","url":"https://infiradev.com/diwan/lab/cstr-pfr-conversion.html","name":"معمل المفاعلين: الخزان المخلوط والجريان السُدّي عند زمن مكوث واحد — ديوان المعرفة","description":"معمل يحسب تحويل تفاعل من الرتبة الأولى في خزان مخلوط تامّ ومفاعل جريان سُدّي عند زمن المكوث نفسه: عند Da = 2.00 يبلغ الخزان 66.7% والسُدّي 86.5%، ويحتاج الخزان إلى 1.82 ضعف حجم السُدّي للمعدل ذاته.","inLanguage":"ar","isPartOf":{"@id":"https://infiradev.com/#website"},"about":{"@id":"https://infiradev.com/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"انفراد","item":"https://infiradev.com/"},{"@type":"ListItem","position":2,"name":"ديوان المعرفة","item":"https://infiradev.com/diwan/"},{"@type":"ListItem","position":3,"name":"معمل المفاعلين: الخزان المخلوط والجريان السُدّي عند زمن مكوث واحد — ديوان المعرفة","item":"https://infiradev.com/diwan/lab/cstr-pfr-conversion.html"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+<header class="site-head">
+  <div class="wrap head-in">
+    <div class="brand-lockup">
+      <a class="brand" href="https://infiradev.com/" aria-label="انفراد، الموقع الرئيسي">
+        <img src="https://infiradev.com/assets/logo-bilingual.png" alt="انفراد · INFIRAD" width="990" height="320" />
+      </a>
+      <a class="diwan-name" href="../">ديوان المعرفة</a>
+    </div>
+    <nav class="nav" aria-label="أقسام ديوان المعرفة"><a href="../terms/">المصطلحات</a><a href="../articles/">مقالات</a><a href="../domains/">المجالات</a><a href="../lab/" aria-current="page">المعمل</a><a href="../about.html">عن الديوان</a></nav>
+    <nav class="head-actions" aria-label="الرجوع والموقع الرئيسي">
+      <a href="../" data-back><span aria-hidden="true">→</span> رجوع</a>
+      <a href="https://infiradev.com/">موقع انفراد الرئيسي</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<article class="wrap article experiment">
+  <a class="backlink" href="../lab/" data-back data-label="المعمل"><svg class="backlink-i" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>رجوع إلى المعمل</span></a>
+  <nav class="crumbs" aria-label="المسار"><a href="../lab/">المعمل</a> · <a href="../domains/engineering.html">الهندسة</a></nav>
+  <h1 class="page-h">معمل المفاعلين: الخزان المخلوط والجريان السُدّي عند زمن مكوث واحد</h1>
+  
+  <section class="lab-panel">
+  <p class="lede">حرّك ثابت معدل التفاعل وزمن المكوث وتركيز الداخل؛ يحسب المعمل عدد دامكولر وتحويل الخزان المخلوط وتحويل الجريان السُدّي ونسبة الحجمين والإنتاجية الحجمية لكل مفاعل.</p>
+  <div id="lab-root"></div>
+  <div class="lab-readout" id="lab-outputs"></div>
+  <div class="lab-gauge" id="lab-gauge"></div>
+  <figure class="lab-scene-fig">
+    <figcaption class="lab-scene-cap">المخطط يتحرّك مع المداخل: الخزان المخلوط يوحّد التركيز فورًا، والأنبوب السُدّي يراكم التحويل على طوله، والأرقام على الإطار تتبع الحالة.</figcaption>
+    <div id="lab-scene" class="lab-scene" role="group" aria-label="مشهد توضيحي متحرك"></div>
+  </figure>
+
+  <p><button class="lab-cta" type="button" id="lab-reset">إعادة الضبط</button></p>
+  <p class="muted small" id="lab-note">محاكاة تعليمية لا قياس فيزيائي: القيم تُحسب من معادلات التصميم لحظيًّا ولا تُقاس بأجهزة، والنموذج يفترض تفاعلًا من الرتبة الأولى بحجم ثابت وحالة مستقرة ومفاعلين مثاليين.</p>
+  <details open>
+    <summary>افتراضات النموذج والمصدر</summary>
+    <p class="lab-equation" dir="ltr">Da = k·τ · X_خزان = Da/(1 + Da) · X_سُدّي = 1 − e^(−Da) · V_خزان/V_سُدّي = Da/ln(1 + Da) · S = C₀·X/τ</p>
+    <p>تفاعل من الرتبة الأولى بحجم ثابت ومعدل r = k·C بلا تغيّر في الكثافة ولا في الحرارة</p><p>حالة مستقرة: التغذية والتركيز في المفاعل لا يتغيّران مع الزمن ولا تراكم</p><p>الخزان مخلوط تامًّا: تركيبه عند المخرج يساوي تركيبه في كل نقطة داخله</p><p>الجريان السُدّي بلا خلط محوري ولا تدرّج سرعة: كل مقطع يعمل كدفعة مصغّرة</p><p>المفاعلان عند التغذية نفسها (C₀) ودرجة الحرارة نفسها، والمقارنة عند زمن مكوث واحد</p><p><a href="https://rosenreview.cbe.princeton.edu/sites/g/files/toruqf6461/files/documents/reactor_design_guide1.pdf">Reactor Design — Andrew Rosen (مراجعة تصميم المفاعلات، أقسام 2.2.2 و2.2.3 و4.3.1 و4.5.3) — Princeton University, CBE</a></p><p><a href="https://ocw.mit.edu/courses/10-37-chemical-and-biological-reaction-engineering-spring-2007/lec05_02212007_g.pdf">10.37 Chemical and Biological Reaction Engineering, Spring 2007, Lecture 5: Continuous Stirred Tank Reactors (CSTRs) — MIT OpenCourseWare</a></p>
+  </details>
+  <noscript>فعّل JavaScript لتحريك المدخلات وحساب النتائج.</noscript>
+  <script type="application/json" id="lab-spec">{"controls":[{"id":"k","label_ar":"ثابت معدل التفاعل","unit":"ث⁻¹","min":0.05,"max":2,"step":0.05,"value":0.5,"decimals":2},{"id":"tau","label_ar":"زمن المكوث","unit":"ث","min":0.5,"max":30,"step":0.5,"value":4,"decimals":1},{"id":"ca0","label_ar":"تركيز الداخل","unit":"مول/ل","min":0.5,"max":5,"step":0.1,"value":2,"decimals":1}],"outputs":[{"id":"da","label_ar":"عدد دامكولر","unit":"بلا وحدة","decimals":2},{"id":"x_cstr","label_ar":"تحويل الخزان المخلوط","unit":"%","decimals":1},{"id":"x_pfr","label_ar":"تحويل الجريان السُدّي","unit":"%","decimals":1},{"id":"ratio","label_ar":"نسبة حجم الخزان إلى حجم السُدّي عند التحويل نفسه","unit":"بلا وحدة","decimals":2},{"id":"sty_cstr","label_ar":"الإنتاجية الحجمية للخزان","unit":"مول/(ل·ث)","decimals":2},{"id":"sty_pfr","label_ar":"الإنتاجية الحجمية للسُدّي","unit":"مول/(ل·ث)","decimals":2}],"gauge":{"id":"gauge_pfr","bind":"x_pfr","label":"تحويل الجريان السُدّي — المقياس من 0 إلى 100%","min":0,"max":100,"unit":"%","decimals":1},"scene":{"kind":"cstr-pfr-conversion","caption_ar":"المخطط يتحرّك مع المداخل: الخزان المخلوط يوحّد التركيز فورًا، والأنبوب السُدّي يراكم التحويل على طوله، والأرقام على الإطار تتبع الحالة."},"note_ar":"محاكاة تعليمية لا قياس فيزيائي: القيم تُحسب من معادلات التصميم لحظيًّا ولا تُقاس بأجهزة، والنموذج يفترض تفاعلًا من الرتبة الأولى بحجم ثابت وحالة مستقرة ومفاعلين مثاليين.","learning":{"question_ar":"عند أي زمن مكوث يبلغ تحويل الخزان المخلوط 90% عند ثابت معدل 0.5 ث⁻¹، وهل يسبقه السُدّي إلى ذلك؟","explanation_ar":"تحويل الخزان Da/(1+Da) لا يبلغ 90% إلا عند Da = 9، أي عند زمن مكوث 18 ث، بينما يكون السُدّي عنده قد بلغ فعليًّا 99.99% (يظهر مربعًا إلى 100.0% على المقياس). سبب الفارق أن الخزان يوزّع زمن المكوث توزيعًا أسّيًّا: جزء من التغذية يخرج قبل أن يتفاعل، وجزء يقيم أكثر من τ فيعوّض، والنتيجة تحويل عند متوسط أسوأ من التحويل التدريجي. أما السُدّي فيبدأ عنده التركيز عاليًا فلا يهدر شيئًا من الزمن المتاح.","input":"tau","output":"x_pfr","scenarios":[{"label_ar":"خفض زمن المكوث إلى 2 ث","values":{"tau":2}},{"label_ar":"مضاعفة زمن المكوث إلى 8 ث","values":{"tau":8}},{"label_ar":"رفع ثابت معدل التفاعل إلى 1.5 ث⁻¹","values":{"k":1.5}},{"label_ar":"رفع تركيز الداخل إلى 4 مول/ل","values":{"ca0":4}}]}}</script>
+  <script type="module" src="../assets/js/labs/cstr-pfr-conversion.mjs"></script>
+</section>
+  <div class="prose"><p>في مفاعلين مثاليين يتلقّيان التغذية نفسها بتركيز C₀ وزمن مكوث τ واحد، آخر ما يفرّق بينهما الخلط: الخزان المخلوط تامًّا يعرض كل ما يدخله للتفاعل بالتركيز النهائي نفسه، والمفاعل السُدّي يمرّ مكوثه تدريجيًّا على طول الأنبوب فيبدأ التركيز عاليًا عنده وينخفض مع الانسياب. لتفاعل من الرتبة الأولى بثابت معدل k، يظهر الأثر في عدد دامكولر Da = k·τ: تحويل الخزان X = Da/(1+Da) وتحويل السُدّي X = 1 − e^(−Da).</p><p>حرّك المداخل الثلاثة (ثابت معدل التفاعل وزمن المكوث وتركيز الداخل) وتحسب كل القيم لحظيًّا. في الحالة الافتراضية Da = 2.00: تحويل الخزان 66.7% وتحويل السُدّي 86.5%، أي أن السُدّي يسبق بمقدار عشرين نقطة تقريبًا عند الزمن نفسه. ولتحقيق التحويل ذاته يحتاج الخزان إلى حجم أكبر: V_خزان/V_سُدّي = 1.82 عند Da = 2.00. والإنتاجية الحجمية C₀·X/τ تعطي 0.33 مول/(ل·ث) للخزان مقابل 0.43 للسُدّي.</p><p>العلاقة بين النوعين ليست تفضيلًا لمفاعل على آخر، بل ثمن الخلط: الخزان يشتري خلطًا سريعًا وتوحيد تركيز، ويدفع من التحويل زمنًا لأنه يخفّف التغذية فورًا. ولذلك يُستبدل الخزان في بعض الصناعات بسلسلة خزانات أو بمفاعل أنبوبي مع تدفئة أو تبريد، حسب الحاجة إلى صرف حرارة التفاعل أو إلى تحويل أعلى في الحجم نفسه.</p></div>
+  <div class="depth" aria-label="شرح معمّق"><section class="depth-sec">
+    <h2>كيف تعمل الظاهرة؟</h2>
+    <p>آلية الفرق أن توزيع أزمنة المكوث في الخزان المخلوط هو توزيع أسّي واسع: جزء من التغذية يخرج بعد زمن قصير جدًّا قبل أن يتفاعل، وجزء يقيم أطول من τ، والتركيز عند المخرج يساوي تركيز كل نقطة داخل الخزان لأنه يُخلط فورًا. لذلك تُكتب موازنة المكوّن A بحجم ثابت في الحالة المستقرة V = F_A0·X/(−r_A) فتعطي X = Da/(1+Da). أما السُدّي فالموازنة تتراكم على طوله: F_A0·dX = (−r_A)·dV، وتكاملها للرتبة الأولى يعطي X = 1 − e^(−Da). فكل شريحة مائع تُستهلك بتركيز يتدرّج من C₀ إلى الخرج، فتعمل أغلب الشريحة عند تركيز أعلى من متوسط الخزان، وهذا هو مصدر الزيادة.</p>
+  </section><section class="depth-sec">
+    <h2>العلاقة بالأرقام</h2>
+    <p>المعادلة: Da = k·τ · X_خزان = Da/(1 + Da) · X_سُدّي = 1 − e^(−Da) · V_خزان/V_سُدّي = Da/ln(1 + Da) · S = C₀·X/τ. عند ثابت معدل التفاعل 0.50 ث⁻¹، زمن المكوث 4.0 ث، تركيز الداخل 2.0 مول/ل، يعطي الحساب: عدد دامكولر = 2.00 بلا وحدة؛ تحويل الخزان المخلوط = 66.7 %؛ تحويل الجريان السُدّي = 86.5 %؛ نسبة حجم الخزان إلى حجم السُدّي عند التحويل نفسه = 1.82 بلا وحدة؛ الإنتاجية الحجمية للخزان = 0.33 مول/(ل·ث)؛ الإنتاجية الحجمية للسُدّي = 0.43 مول/(ل·ث). حالة «خفض زمن المكوث إلى 2 ث» (ثابت معدل التفاعل 0.50 ث⁻¹، زمن المكوث 2.0 ث، تركيز الداخل 2.0 مول/ل): عدد دامكولر = 1.00 بلا وحدة؛ تحويل الخزان المخلوط = 50.0 %؛ تحويل الجريان السُدّي = 63.2 %؛ نسبة حجم الخزان إلى حجم السُدّي عند التحويل نفسه = 1.44 بلا وحدة؛ الإنتاجية الحجمية للخزان = 0.50 مول/(ل·ث)؛ الإنتاجية الحجمية للسُدّي = 0.63 مول/(ل·ث). حالة «مضاعفة زمن المكوث إلى 8 ث» (ثابت معدل التفاعل 0.50 ث⁻¹، زمن المكوث 8.0 ث، تركيز الداخل 2.0 مول/ل): عدد دامكولر = 4.00 بلا وحدة؛ تحويل الخزان المخلوط = 80.0 %؛ تحويل الجريان السُدّي = 98.2 %؛ نسبة حجم الخزان إلى حجم السُدّي عند التحويل نفسه = 2.49 بلا وحدة؛ الإنتاجية الحجمية للخزان = 0.20 مول/(ل·ث)؛ الإنتاجية الحجمية للسُدّي = 0.25 مول/(ل·ث). حالة «رفع ثابت معدل التفاعل إلى 1.5 ث⁻¹» (ثابت معدل التفاعل 1.50 ث⁻¹، زمن المكوث 4.0 ث، تركيز الداخل 2.0 مول/ل): عدد دامكولر = 6.00 بلا وحدة؛ تحويل الخزان المخلوط = 85.7 %؛ تحويل الجريان السُدّي = 99.8 %؛ نسبة حجم الخزان إلى حجم السُدّي عند التحويل نفسه = 3.08 بلا وحدة؛ الإنتاجية الحجمية للخزان = 0.43 مول/(ل·ث)؛ الإنتاجية الحجمية للسُدّي = 0.50 مول/(ل·ث). حالة «رفع تركيز الداخل إلى 4 مول/ل» (ثابت معدل التفاعل 0.50 ث⁻¹، زمن المكوث 4.0 ث، تركيز الداخل 4.0 مول/ل): عدد دامكولر = 2.00 بلا وحدة؛ تحويل الخزان المخلوط = 66.7 %؛ تحويل الجريان السُدّي = 86.5 %؛ نسبة حجم الخزان إلى حجم السُدّي عند التحويل نفسه = 1.82 بلا وحدة؛ الإنتاجية الحجمية للخزان = 0.67 مول/(ل·ث)؛ الإنتاجية الحجمية للسُدّي = 0.86 مول/(ل·ث). هذه أمثلة مولدة من دالة الحساب نفسها؛ وليست قياسات فعلية أو مواصفات لجهاز تجاري.</p>
+  </section><section class="depth-sec">
+    <h2>مفاهيم متقاربة</h2>
+    <p>لا يُقارن هذان المفاعلان عند حجم واحد؛ فالمقارنة العلمية عند زمن مكوث واحد أو عند تحويل واحد. عند الزمن نفسه يفوز السُدّي في التحويل دائمًا: الفرق X_سُدّي − X_خزان موجب لكل Da &gt; 0، وسببه أن السُدّي يعمل على تدرّج تركيز يبدأ عند C₀ وينخفض مع الطول، فمتوسط التركيز الذي يتعامل معه أعلى من تركيز الخزان المخلوط. وعند التحويل نفسه يفوز السُدّي في الحجم، فتساوي V_خزان/V_سُدّي = Da/ln(1+Da) أكبر من 1 لكل Da موجب، ويكبر الفرق مع Da. وليس عدد دامكولر عددًا لابُعديًّا يُقاس بجهاز بل مجموعة الخواص: k وτ، ويختلف معناه في الهندسة الكيميائية عن معناه في ميكانيكا الموائع (نسبة الزمن المميّز إلى زمن التوصيف).</p>
+  </section><section class="depth-sec">
+    <h2>حدود التطبيق</h2>
+    <p>النموذجان يفترضان مفاعلين مثاليين: الخزان مخلوط بلا إنفاق، والسُدّي بلا خلط محوري ولا تدرّج في السرعة ولا مقاومة انتقال كتلة إلى الجدار؛ والتفاعل من الرتبة الأولى عند ثبات الحجم والحرارة. في المفاعل الحقيقي انحراف عن المثالية: خزان فيه منطقة راكدة أو قناة تجاوز قصيرة يقارب سلوك مفاعل مختلط جزئيًّا (نموذج الأواني المتسلسلة)، وأنبوب فيه انتشار محوري أو تدرّج حراري كبير يقارب سلوك الخزان. وللرتبة الثانية أو الذاتية الحرارية (تفاعلات ماصّة أو ناشرة للحرارة) لا يبقى هذا التبسيط صالحًا، فتُحرَّك الحرارة مع الموازنة وقد ينشأ انفلات حراري لا يوفّره هذا النموذج.</p>
+  </section></div>
+  <section class="figures" aria-label="الرسوم التوضيحية">
+  <figure class="fig" id="fig-1">
+    <img class="fig-img" src="../assets/fig/fig-spec-cstr-pfr-conversion.svg" alt="منحنيان صاعدان من الأصل: الأسفل يبلغ 66.7% عند 4 ث و90.0% عند 18 ث، والأعلى يبلغ 86.5% عند 4 ث ويقترب من 100% بعد 18 ث، مع علامة عند 4 ث." loading="lazy" />
+    <figcaption><b>الشكل 1.</b> التحويل X% تبعًا لزمن المكوث τ (ث) عند k = 0.5 ث⁻¹: منحنى الخزان المخلوط يعلوه منحنى الجريان السُدّي، وعند τ = 4 ث: 66.7% مقابل 86.5%.
+      <span class="credit muted small">· ديوان المعرفة — حساب من معادلتي التصميم عند الحالة المستقرة لتفاعل من الرتبة الأولى</span>
+    </figcaption>
+  </figure>
+</section>
+  <table class="facts">
+  <caption>أرقام مسنَدة إلى مصادرها</caption>
+  <thead><tr><th scope="col">الكمية</th><th scope="col">القيمة</th><th scope="col">المصدر</th></tr></thead>
+  <tbody><tr>
+      <th scope="row">عدد دامكولر — الحالة الافتراضية</th>
+      <td>2.00 <span class="unit">بلا وحدة</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">تحويل الخزان المخلوط — الحالة الافتراضية</th>
+      <td>66.7 <span class="unit">%</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">تحويل الجريان السُدّي — الحالة الافتراضية</th>
+      <td>86.5 <span class="unit">%</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">نسبة حجم الخزان إلى حجم السُدّي عند التحويل نفسه — الحالة الافتراضية</th>
+      <td>1.82 <span class="unit">بلا وحدة</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">الإنتاجية الحجمية للخزان — الحالة الافتراضية</th>
+      <td>0.33 <span class="unit">مول/(ل·ث)</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr><tr>
+      <th scope="row">الإنتاجية الحجمية للسُدّي — الحالة الافتراضية</th>
+      <td>0.43 <span class="unit">مول/(ل·ث)</span></td>
+      <td><a class="ref" href="#src-1">[1]</a></td>
+    </tr></tbody>
+</table>
+  <section class="sources" aria-labelledby="src-h">
+  <h2 id="src-h">المصادر</h2>
+  <ol class="src-list"><li id="src-1">
+      <span class="src-num">1</span>
+      <span>Reactor Design — Andrew Rosen (مراجعة تصميم المفاعلات، أقسام 2.2.2 و2.2.3 و4.3.1 و4.5.3) — Princeton University, CBE.
+      <a href="https://rosenreview.cbe.princeton.edu/sites/g/files/toruqf6461/files/documents/reactor_design_guide1.pdf" rel="noopener nofollow" target="_blank">rosenreview.cbe.princeton.edu/sites/g/files/toruqf6461/files/documents/reactor_design_guide1.pdf</a>
+      <span class="muted small">· اطُّلع عليه 2027-01-02</span></span>
+    </li><li id="src-2">
+      <span class="src-num">2</span>
+      <span>10.37 Chemical and Biological Reaction Engineering, Spring 2007, Lecture 5: Continuous Stirred Tank Reactors (CSTRs) — MIT OpenCourseWare.
+      <a href="https://ocw.mit.edu/courses/10-37-chemical-and-biological-reaction-engineering-spring-2007/lec05_02212007_g.pdf" rel="noopener nofollow" target="_blank">ocw.mit.edu/courses/10-37-chemical-and-biological-reaction-engineering-spring-2007/lec05_02212007_g.pdf</a>
+      <span class="muted small">· اطُّلع عليه 2027-01-02</span></span>
+    </li></ol>
+</section>
+  
+  
+  <p class="reviewline muted small">راجعه: ديوان · تكليف المالك 2026-12-26 — العملية اليومية (بوابة كاملة) · 2027-01-02 · آخر تحديث 2027-01-02</p>
+  <a class="backlink backlink-end" href="../lab/" data-back data-label="المعمل"><svg class="backlink-i" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>رجوع إلى المعمل</span></a>
+</article>
+</main>
+<footer class="site-foot">
+  <div class="wrap foot-in">
+    <div>
+      <b>ديوان المعرفة</b> — من المفهوم إلى التجربة
+      <div class="muted small">قسم علمي داخل انفراد · <a href="https://infiradev.com">infiradev.com</a> · <a href="mailto:info@infiradev.com">info@infiradev.com</a></div>
+    </div>
+    <div class="muted small">
+      <a href="../about.html">سياسة التحرير والمصادر</a> ·
+      <a href="../terms/">المصطلحات</a> ·
+      <a href="../lab/">المعمل الافتراضي</a>
+    </div>
+  </div>
+</footer>
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>
